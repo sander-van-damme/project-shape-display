@@ -1,0 +1,78 @@
+{
+  "thread_and_guides_max_overlap_mm3": 0,
+  "index_gear_sweep_max_overlap_mm3": 0,
+  "index_bearings_max_overlap_mm3": 0,
+  "cone_and_cup_max_overlap_mm3": 0,
+  "available_bar_overtravel_mm": 0.61,
+  "cone_contact_at_0025_extra_stroke": {
+    "flank_overlap_mm3": 0.05341222073804416,
+    "lowest_contact_z": 26.07,
+    "tip_to_relieved_floor_mm": 0.239
+  },
+  "bar_guide_and_selector_checks": {
+    "0/-5.08": 0,
+    "0/0": 0,
+    "1.2/-5.08": 0,
+    "1.2/0": 0,
+    "2.4/-5.08": 0,
+    "2.4/0": 0
+  },
+  "flyby": {
+    "roller101": {
+      "guide_and_base_max_overlap_mm3": 8.227251345471753e-15,
+      "row_centre_surface_gaps_mm": [
+        -0.11,
+        1.62,
+        -0.11
+      ],
+      "whole_pass_off_clearance_lower_bound_mm": 1.619
+    },
+    "roller010": {
+      "guide_and_base_max_overlap_mm3": 7.0821170108925635e-15,
+      "row_centre_surface_gaps_mm": [
+        1.62,
+        -0.11,
+        1.62
+      ],
+      "whole_pass_off_clearance_lower_bound_mm": 1.619
+    },
+    "gear101": {
+      "guide_and_base_max_overlap_mm3": 3.777938248697432e-14,
+      "row_centre_surface_gaps_mm": [
+        -0.72,
+        1.01,
+        -0.72
+      ],
+      "whole_pass_off_clearance_lower_bound_mm": 1.008
+    },
+    "gear010": {
+      "guide_and_base_max_overlap_mm3": 3.0460802337515386e-14,
+      "row_centre_surface_gaps_mm": [
+        1.01,
+        -0.72,
+        1.01
+      ],
+      "whole_pass_off_clearance_lower_bound_mm": 1.008
+    }
+  },
+  "passing_gears_at_row_centre_overlap_mm3_by_phase": {
+    "0": 0.47945,
+    "2": 0.4601,
+    "4": 0.4011,
+    "6": 0.29634,
+    "8": 0.16989,
+    "10": 0.05837,
+    "12": 0,
+    "14": 0.00067,
+    "16": 0.07248,
+    "18": 0.18793,
+    "20": 0.31345,
+    "22": 0.41223,
+    "24": 0.46515
+  },
+  "aligned_passing_gears_over_axial_float_mm3": [
+    0,
+    0,
+    0
+  ]
+}

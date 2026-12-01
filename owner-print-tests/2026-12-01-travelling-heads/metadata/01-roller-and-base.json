@@ -1,0 +1,125 @@
+{
+  "studio": "02.08.02.61",
+  "project_sha256": "4ac2dfa889055088629f3e2cfc7580ecb1b6eff2238ba1a7a52c7661b8b9f1b3",
+  "reopened_same_settings": true,
+  "reopened_toolpath_identical": false,
+  "reopened_slicer": [
+    "model printing time: 5h 39m 51s; total estimated time: 5h 55m 30s",
+    "total filament length [mm] : 6658.73",
+    "total filament weight [g] : 19.86"
+  ],
+  "reopened_normalized_gcode_sha256": "eb779f68ebc2fdea389b64f11d029e9f43dd40e854ceda52e22e71a8f07e2f0c",
+  "normalized_gcode_sha256": "c2e3e8879bf402092c3ecdc476f45de06505edcfb12a79f070fc50f9c4f62165",
+  "slicer": [
+    "model printing time: 5h 39m 31s; total estimated time: 5h 55m 11s",
+    "total filament length [mm] : 6660.19",
+    "total filament weight [g] : 19.86"
+  ],
+  "objects": {
+    "guide-base-1": {
+      "part": "guide-base",
+      "xy": [
+        81.0,
+        96.0
+      ]
+    },
+    "bearing-L-1": {
+      "part": "bearing-L",
+      "xy": [
+        123.55,
+        96.0
+      ]
+    },
+    "bearing-R-1": {
+      "part": "bearing-R",
+      "xy": [
+        132.55,
+        96.0
+      ]
+    },
+    "handwheel-1": {
+      "part": "handwheel",
+      "xy": [
+        165.75,
+        87.2
+      ]
+    },
+    "travel-grip-1": {
+      "part": "travel-grip",
+      "xy": [
+        185.7325,
+        83.8
+      ]
+    },
+    "track-101-1": {
+      "part": "track-101",
+      "xy": [
+        81.0,
+        137.0
+      ]
+    },
+    "track-010-1": {
+      "part": "track-010",
+      "xy": [
+        123.45,
+        137.0
+      ]
+    },
+    "tyre-spindle-322-1": {
+      "part": "tyre-spindle-322",
+      "xy": [
+        157.55,
+        123.25
+      ]
+    },
+    "tyre-spindle-346-1": {
+      "part": "tyre-spindle-346",
+      "xy": [
+        181.85,
+        123.25
+      ]
+    },
+    "screw-dual-rim-1": {
+      "part": "screw-dual-rim",
+      "xy": [
+        72.65,
+        164.2717
+      ]
+    },
+    "screw-dual-rim-2": {
+      "part": "screw-dual-rim",
+      "xy": [
+        96.95,
+        164.2717
+      ]
+    },
+    "screw-dual-rim-3": {
+      "part": "screw-dual-rim",
+      "xy": [
+        121.25,
+        164.2717
+      ]
+    },
+    "pin-10-1": {
+      "part": "pin-10",
+      "xy": [
+        140.15,
+        164.25
+      ]
+    },
+    "pin-10-2": {
+      "part": "pin-10",
+      "xy": [
+        153.65,
+        164.25
+      ]
+    },
+    "pin-10-3": {
+      "part": "pin-10",
+      "xy": [
+        167.15,
+        164.25
+      ]
+    }
+  }
+}

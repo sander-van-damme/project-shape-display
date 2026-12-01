@@ -1,0 +1,83 @@
+{
+  "studio": "02.08.02.61",
+  "project_sha256": "aa0a9a4c1ec412bec02ba6caa7b6880d4ce8f46323ea19eff09568c5b14bdae1",
+  "reopened_same_settings": true,
+  "reopened_toolpath_identical": false,
+  "reopened_slicer": [
+    "model printing time: 2h 35m 44s; total estimated time: 2h 51m 23s",
+    "total filament length [mm] : 2936.45",
+    "total filament weight [g] : 8.76"
+  ],
+  "reopened_normalized_gcode_sha256": "4633b4ff92950e0e958fb9835d4353fb8ccba42772cfa34895f92cb0ce62c961",
+  "normalized_gcode_sha256": "2310e09031a8e5f29bf94d85ade416a1097564f49f1279276190dcc9e995b3fe",
+  "slicer": [
+    "model printing time: 2h 35m 58s; total estimated time: 2h 51m 37s",
+    "total filament length [mm] : 2935.88",
+    "total filament weight [g] : 8.76"
+  ],
+  "objects": {
+    "index-bridge-1": {
+      "part": "index-bridge",
+      "xy": [
+        86.0,
+        96.0
+      ]
+    },
+    "press-bar-1": {
+      "part": "press-bar",
+      "xy": [
+        120.85,
+        85.7
+      ]
+    },
+    "common-drive-1": {
+      "part": "common-drive",
+      "xy": [
+        142.28,
+        85.1746
+      ]
+    },
+    "return-fork-084-1": {
+      "part": "return-fork-084",
+      "xy": [
+        86.0,
+        131.65
+      ]
+    },
+    "return-fork-108-1": {
+      "part": "return-fork-108",
+      "xy": [
+        117.75,
+        131.65
+      ]
+    },
+    "cone-pinion-1": {
+      "part": "cone-pinion",
+      "xy": [
+        136.15,
+        123.2717
+      ]
+    },
+    "cone-pinion-2": {
+      "part": "cone-pinion",
+      "xy": [
+        160.45,
+        123.2717
+      ]
+    },
+    "selector-key-1": {
+      "part": "selector-key",
+      "xy": [
+        85.0,
+        148.6
+      ]
+    },
+    "selector-key-2": {
+      "part": "selector-key",
+      "xy": [
+        115.95,
+        148.6
+      ]
+    }
+  }
+}

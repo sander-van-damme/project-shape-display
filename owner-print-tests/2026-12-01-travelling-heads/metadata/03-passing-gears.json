@@ -1,0 +1,34 @@
+{
+  "studio": "02.08.02.61",
+  "project_sha256": "6e8f70440046ea06e12d9a552d3d452c12f9aa75e84950a46f293cb538b00afa",
+  "reopened_same_settings": true,
+  "reopened_toolpath_identical": false,
+  "reopened_slicer": [
+    "model printing time: 25m 51s; total estimated time: 41m 31s",
+    "total filament length [mm] : 382.16",
+    "total filament weight [g] : 1.14"
+  ],
+  "reopened_normalized_gcode_sha256": "2d6d1e9f0c90b37970c9b3295b5cf8a7919188a698bebbcc853c0cf3b906d055",
+  "normalized_gcode_sha256": "cb813e67031e6ce8f7c5cbc9b1356954cf85e4c1df01b718d067e02dc8086811",
+  "slicer": [
+    "model printing time: 25m 46s; total estimated time: 41m 25s",
+    "total filament length [mm] : 382.19",
+    "total filament weight [g] : 1.14"
+  ],
+  "objects": {
+    "gear-spindle-standard-1": {
+      "part": "gear-spindle-standard",
+      "xy": [
+        72.65,
+        83.1068
+      ]
+    },
+    "gear-spindle-relieved-1": {
+      "part": "gear-spindle-relieved",
+      "xy": [
+        96.95,
+        83.0952
+      ]
+    }
+  }
+}
