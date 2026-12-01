@@ -1,0 +1,49 @@
+{
+  "original": {
+    "largest_stl_vertex_error_mm": 2.92e-05,
+    "layers_with_model_extrusion": 175,
+    "thumbnails": [
+      "Metadata/plate_1.png",
+      "Metadata/plate_1_small.png"
+    ],
+    "support_extrusions": 0,
+    "sections": {
+      "gear-spindle-standard_teeth": {
+        "r_mm": 2.8850000000000002,
+        "z_mm": 1.2,
+        "tooth_centres_covered": 14,
+        "gaps_filled": 0,
+        "count": 14
+      },
+      "gear-spindle-relieved_teeth": {
+        "r_mm": 2.8850000000000002,
+        "z_mm": 1.2,
+        "tooth_centres_covered": 14,
+        "gaps_filled": 0,
+        "count": 14
+      }
+    }
+  },
+  "reopened": {
+    "largest_stl_vertex_error_mm": 2.92e-05,
+    "layers_with_model_extrusion": 175,
+    "thumbnails": [],
+    "support_extrusions": 0,
+    "sections": {
+      "gear-spindle-standard_teeth": {
+        "r_mm": 2.8850000000000002,
+        "z_mm": 1.2,
+        "tooth_centres_covered": 14,
+        "gaps_filled": 0,
+        "count": 14
+      },
+      "gear-spindle-relieved_teeth": {
+        "r_mm": 2.8850000000000002,
+        "z_mm": 1.2,
+        "tooth_centres_covered": 14,
+        "gaps_filled": 0,
+        "count": 14
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "original": {
+    "largest_stl_vertex_error_mm": 2.26e-05,
+    "layers_with_model_extrusion": 209,
+    "thumbnails": [
+      "Metadata/plate_1.png",
+      "Metadata/plate_1_small.png"
+    ],
+    "support_extrusions": 0,
+    "sections": {
+      "cone-pinion_teeth": {
+        "r_mm": 2.085,
+        "z_mm": 10.8,
+        "tooth_centres_covered": 10,
+        "gaps_filled": 0,
+        "count": 10
+      },
+      "common-drive_teeth": {
+        "r_mm": 4.885000000000001,
+        "z_mm": 10.8,
+        "tooth_centres_covered": 24,
+        "gaps_filled": 0,
+        "count": 24
+      }
+    }
+  },
+  "reopened": {
+    "largest_stl_vertex_error_mm": 2.29e-05,
+    "layers_with_model_extrusion": 209,
+    "thumbnails": [],
+    "support_extrusions": 0,
+    "sections": {
+      "cone-pinion_teeth": {
+        "r_mm": 2.085,
+        "z_mm": 10.8,
+        "tooth_centres_covered": 10,
+        "gaps_filled": 0,
+        "count": 10
+      },
+      "common-drive_teeth": {
+        "r_mm": 4.885000000000001,
+        "z_mm": 10.8,
+        "tooth_centres_covered": 24,
+        "gaps_filled": 0,
+        "count": 24
+      }
+    }
+  }
+}
