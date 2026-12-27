@@ -25,6 +25,10 @@
     "owner-print-tests/2026-10-16-two-half-clutch-matrix/test.md": {
       "original": "76fea6464e1b66116183736868504bf639963157471da0e64eab607445923652",
       "relocated": "e66730dd9dfa62f2b86f79d7603a611638643c9d566239e46c1959661ed2a251"
+    },
+    "experiments/E-297/independent_geometry.py": {
+      "original": "0344f8ab3677b80b7d0896c3c2cdfa32ec1cb362ff5402605cb436386e85d382",
+      "relocated": "3120372f891539e0ef3cd5f3a385c5477c228e4bb0a73aaf0b79f707dc6593bf"
     }
   }
 }

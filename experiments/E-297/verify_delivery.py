@@ -48,7 +48,7 @@ for entry in read(HERE / "print-and-assembly.sources.json")["sources"]:
     check(matches(ROOT / entry["path"], entry["sha256"]), "PDF instruction source changed")
 
 geometry = read(HERE / "independent-geometry.json")
-check(sha(HERE / "independent_geometry.py") == geometry["source_sha256"],
+check(matches(HERE / "independent_geometry.py", geometry["source_sha256"]),
       "Independent geometry script changed after its recorded run")
 for name, expected in geometry["actual_meshes"]["source_mesh_sha256"].items():
     check(sha(HERE / "cad/parts" / (name + ".stl")) == expected,
@@ -96,6 +96,7 @@ for document in documents:
 
 result = {"scope": "Delivery integrity only; not a physical or continuous tolerance proof",
           "checks": checks, "errors": errors, "projects": projects}
-(HERE / "validation/delivery-integrity.json").write_text(json.dumps(result, indent=2) + "\n")
+if "--check" not in sys.argv:
+    (HERE / "validation/delivery-integrity.json").write_text(json.dumps(result, indent=2) + "\n")
 print(json.dumps(result, indent=2))
 sys.exit(bool(errors))

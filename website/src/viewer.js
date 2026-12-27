@@ -76,7 +76,7 @@ export function viewer(root, mode, lookup, part) {
       <div class="tools"><button id="reset">Reset view</button><button id="full" aria-label="Fullscreen">⛶</button></div>
       <span id="hint">Loading geometry…</span><div id="key"></div>
       <div class="playbar" ${motion ? "" : "hidden"}>
-        <button id="play">▶ Play</button><button id="reverse" aria-label="Reverse playback">⇄</button>
+        <button id="play">▶︎ Play</button><button id="reverse" aria-label="Reverse playback">⇄</button>
         <input aria-label="Motion" type="range" min="0" max="10" step=".001" id="time" value="3.7">
         <output></output>
       </div>
@@ -233,7 +233,7 @@ export function viewer(root, mode, lookup, part) {
   function stop() {
     playing = false;
     cancelAnimationFrame(raf);
-    play.textContent = "▶ Play";
+    play.textContent = "▶︎ Play";
   }
   function tick(now) {
     if (!playing) return;
@@ -243,13 +243,15 @@ export function viewer(root, mode, lookup, part) {
     if (+time.value === (dir === 1 ? 10 : 0)) stop();
     else raf = requestAnimationFrame(tick);
   }
+  let firstPlay = true;
   function start() {
     if (explode.checked) {
       explode.checked = false;
       pose();
       fit();
     }
-    if (+time.value === (dir === 1 ? 10 : 0)) time.value = dir === 1 ? 0 : 10;
+    if (firstPlay || +time.value === (dir === 1 ? 10 : 0)) time.value = dir === 1 ? 0 : 10;
+    firstPlay = false;
     playing = true;
     play.textContent = "Ⅱ Pause";
     last = performance.now();
@@ -383,6 +385,7 @@ export function viewer(root, mode, lookup, part) {
         if (!playing) start();
       };
       time.oninput = () => {
+        firstPlay = false;
         stop();
         pose();
       };
