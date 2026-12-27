@@ -1,3 +1,6 @@
 __pycache__/
 *.py[cod]
 experiments/**/output/
+website/node_modules/
+website/dist/
+website/public/

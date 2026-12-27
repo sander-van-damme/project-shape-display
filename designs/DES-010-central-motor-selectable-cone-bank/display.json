@@ -1,0 +1,6 @@
+{
+  "title":"One motor, two clutches",
+  "motion":"bank",
+  "summary":"Both rotors turn. Only an engaged cone turns its screw, lifting the square pin above it. Retract both cones before sliding the bank to the next row.",
+  "evidence":"Proposed motion. Belt grip, clutch slip and neighbor isolation still need a bench test. The electromagnetic selector is a separate force test."
+}
