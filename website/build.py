@@ -1,4 +1,5 @@
 """Generate the searchable catalogue from canonical records and release packages."""
+import zipfile
 import hashlib, json, os, re, runpy, shutil, subprocess
 from pathlib import Path
 from thumbs import thumbnail
@@ -55,6 +56,16 @@ for r in records.values():
             preview=target.with_suffix('.webp')
             thumbnail(data,preview)
             used.add(preview)
+# Preserve pack paths and names inside a single download, including sibling instructions.
+for r in records.values():
+    if r['group'] != 'Print packs':
+        continue
+    target=assets/(r['id']+'.zip')
+    used.add(target)
+    with zipfile.ZipFile(target,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=2) as z:
+        for name in r['files']:
+            z.write(name,Path(name).relative_to('owner-print-tests'))
+    r['archive']='media/'+target.name
 for p in assets.iterdir():
     if p not in used:
         p.unlink()

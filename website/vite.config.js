@@ -1,1 +1,6 @@
-export default {base:'./',build:{rollupOptions:{output:{manualChunks:{geometry:['three']}}}}}
+export default {
+  base: "./",
+  build: {
+    rollupOptions: { output: { manualChunks: { geometry: ["three"] } } },
+  },
+};

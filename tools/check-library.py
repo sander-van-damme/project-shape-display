@@ -12,7 +12,7 @@ for name in files:
     if path.suffix=='.3mf':
         with zipfile.ZipFile(path) as z:
             assert z.testzip() is None,name
-    if path.suffix=='.md':
+    if path.suffix==".md":
         text=re.sub(r'`[^`\n]*`','',path.read_text())
         for target in re.findall(r'\[[^\]\n]+\]\(([^)#\n]+)',text):
             if ':' not in target:
