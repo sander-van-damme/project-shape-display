@@ -15,7 +15,7 @@ under deliberately generous material scenarios. This is not rejection of yaw
 release, shared manufacture, lower loads, longer returns or reinforced toes.
 
 Input main `01061a7`; LAB-333. Reproduce with
-`python3 experiments/E-206/checks/yaw_seat.py` (Python + NumPy;
+`python3 experiments/E-206/yaw_seat.py` (Python + NumPy;
 imports E-166). Evidence: generated finite sections/prisms, prescribed-motion
 checks, unilateral static equilibrium, linear-elastic necessary conditions and
 self-review. No fabricated CAD, physical measurements, calibrated process

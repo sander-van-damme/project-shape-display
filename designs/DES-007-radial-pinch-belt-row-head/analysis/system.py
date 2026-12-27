@@ -3,7 +3,7 @@
 import argparse, importlib.util, itertools, json, math
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[3]
-spec=importlib.util.spec_from_file_location('pv',ROOT/'experiments/E-258/checks/player_view.py')
+spec=importlib.util.spec_from_file_location('pv',ROOT/'experiments/E-258/player_view.py')
 pv=importlib.util.module_from_spec(spec);spec.loader.exec_module(pv)
 
 def motion(distance, speed, accel):

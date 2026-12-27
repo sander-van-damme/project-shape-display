@@ -14,7 +14,7 @@ low-friction yaw witness, so the short-guide failure does not reject this family
 Straight slider extraction remains obstructed, even with generous disassembly.
 
 Input main `ff9f972`; LAB-328. Reproduce:
-`OPENBLAS_NUM_THREADS=1 python3 experiments/E-201/checks/orthogonal.py`.
+`OPENBLAS_NUM_THREADS=1 python3 experiments/E-201/orthogonal.py`.
 Python + NumPy; imports retained E-198/199/200 source. Evidence: generated finite
 solids/envelopes, analytical bounds, linearized unilateral contact and self-review.
 No physical measurements, calibrated manufacturing distributions, nonlinear

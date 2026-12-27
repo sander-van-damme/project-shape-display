@@ -13,7 +13,7 @@ response/air-power tradeoff and unresolved terminal route prevent promotion. Thi
 is a scoped embodiment decision, not a fluid/escapement ban. No machine selected.
 
 Input main `5793835`; reproduce with Python 3 standard library:
-`python3 experiments/E-144/checks/local_release.py`.
+`python3 experiments/E-144/local_release.py`.
 Evidence: reduced state constraints, fluid/spring equilibrium, numerical pressure
 integration and deterministic uncertainty boxes; self-review. No finite assembly,
 contact dynamics, calibrated process prior, hardware or failure-rate claim.

@@ -14,7 +14,7 @@ floating beams or all rotary support. Compare changed addressing before another
 local cam/shoe variant; retain the distinct partial routing results of E-102.
 
 Input main `e7be7dd`. Replay:
-`python3 experiments/E-103/checks/retained_support.py`.
+`python3 experiments/E-103/retained_support.py`.
 Source imports E-102's geometric primitives. Evidence: generated finite solids,
 exact collision witnesses, inverse geometric bounds and reference elastic
 calculations; self-review. No CAD export, contact solver, sourced process prior,

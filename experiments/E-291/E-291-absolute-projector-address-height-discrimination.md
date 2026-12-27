@@ -7,7 +7,7 @@ builds-on: [E-290]
 
 **Absolute codes escape E-290's weak-reflection phase bias, conditionally; they
 do not identify which optical path is direct.** Run
-`python3 experiments/E-291/checks/E-291.py` (standard library).
+`python3 experiments/E-291/E-291.py` (standard library).
 This is a new source-address construction, not another periodic-carrier sweep.
 [Gupta et al., IJCV 2012 project](https://www.cs.cmu.edu/~ILIM/projects/IL/lightscan/lightscanindex.html)
 (accessed2026-10-14) documents conventional Gray-code failures under indirect

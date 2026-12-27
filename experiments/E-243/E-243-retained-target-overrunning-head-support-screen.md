@@ -13,7 +13,7 @@ uses **five selective binary masks per row**. Its broad-code case needs eight
 heads, 640 channels and **28.842 s / $815.80 assumed allocation**. Retaining a
 program is not inherently a reduction in physical programming traffic.
 
-Input main `c5fdd0f`. Reproduce: `python3 experiments/E-243/checks/screen.py`.
+Input main `c5fdd0f`. Reproduce: `python3 experiments/E-243/screen.py`.
 Evidence: **architecture hypotheses, ideal state replay and bounded calculations;
 self-review**. No finite CAD, contact dynamics, sourced prices, manufacturing
 priors or physical measurements. All dimensional, force, time and price values

@@ -18,7 +18,7 @@ Do not retune the miniature rail/window or request fabrication.
 Input main `651b97c`. Reproduce with NumPy:
 
 ```
-OPENBLAS_NUM_THREADS=1 python experiments/E-214/checks/compare.py
+OPENBLAS_NUM_THREADS=1 python experiments/E-214/compare.py
 ```
 
 Evidence: generated convex prisms, exact translational swept volumes, finite

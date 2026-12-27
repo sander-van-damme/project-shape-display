@@ -12,7 +12,7 @@ load lock. The straightforward disjoint dog/latch lane embedding fails pitch.
 Do not proceed to FEA or printing before packing and support proof are resolved.
 
 Input main `341114a`. Reproduce with
-`python3 experiments/E-069/checks/support_transfer.py`; `--all`
+`python3 experiments/E-069/support_transfer.py`; `--all`
 emits all 24 cases. Standard-library deterministic geometry/contact model;
 no random priors, physical measurements, calibrated sensor or strength model.
 This adds finite latch contacts, deposition and failed-proof consequences to

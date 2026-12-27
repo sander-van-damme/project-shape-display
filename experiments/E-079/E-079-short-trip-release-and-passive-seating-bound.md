@@ -17,7 +17,7 @@ stop fine-width tuning of this same-layer ramp and do not fabricate it.
 Recovered interrupted work at main `d62c48d`, then extended its model to include
 endpoint error, continuous synthesis and passive seating rather than inertial
 arrival alone. Reproduce:
-`python3 experiments/E-079/checks/short_trip.py`.
+`python3 experiments/E-079/short_trip.py`.
 Standard-library deterministic geometry/energy calculation; no random seed,
 contact/field solver, measurements, sourced process prior or printable CAD.
 Every dimension, friction and spring parameter is a **labelled bounded

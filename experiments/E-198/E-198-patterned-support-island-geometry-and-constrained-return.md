@@ -14,7 +14,7 @@ reset are different mechanisms; none is supplied by this result. No machine,
 material, print process or fabrication is selected.
 
 Input main `ceafa81`; LAB-325. Reproduce with
-`python3 experiments/E-198/checks/islands.py` (Python + NumPy).
+`python3 experiments/E-198/islands.py` (Python + NumPy).
 Evidence: finite solid/envelope generation, analytical beam/contact bounds,
 nonlinear compatibility solve and self-review. No physical measurements,
 calibrated distributions, full CAD/contact simulation or independent review.

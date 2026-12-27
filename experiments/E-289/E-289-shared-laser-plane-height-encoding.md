@@ -9,7 +9,7 @@ builds-on: [E-270, E-288]
 final verification.** A shared vertical light sheet changes the observable from
 matching passive texture to intersecting a calibrated plane. This is a distinct
 escape from the failed central-patch matcher, with no per-column marks, bores or
-witness parts. Reproduce `python3 experiments/E-289/checks/E-289.py`.
+witness parts. Reproduce `python3 experiments/E-289/E-289.py`.
 The original screen uses ideal projected coordinates and ray/box visibility.
 The extension below adds sampled one-dimensional stripe images and a decoder;
 neither establishes actual laser/PLA behavior or physical accuracy. No print is
@@ -115,7 +115,7 @@ sensor selection, purchase, print or full-machine qualification follows.
 ## Finite stripe and pixel decoder extension
 
 **A clean stripe shape does not establish a correct height.** Reproduce
-`python3 experiments/E-289/checks/E-289-stripe.py` (NumPy). This is a
+`python3 experiments/E-289/E-289-stripe.py` (NumPy). This is a
 forward radiometry calculation feeding a separate pixel-only decoder, not a
 full two-dimensional scene renderer or an empirical material model. Cap identity,
 exposure and an unobstructed central strip are granted; arbitrary cap segmentation,

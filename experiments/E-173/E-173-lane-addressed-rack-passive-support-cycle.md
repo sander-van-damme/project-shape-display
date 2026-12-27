@@ -15,7 +15,7 @@ rigid section supports arbitrary old/new pairs under declared bounds, but dog
 indexing, guides, readback and bank arrest are unbuilt. No printing or purchase.
 
 Input main `5bc2c23`; LAB-283. Reproduce with
-`python3 experiments/E-173/checks/lanes.py` (standard library; imports
+`python3 experiments/E-173/lanes.py` (standard library; imports
 E-172's unchanged scheduling source). Evidence: generated boxes, unilateral
 quasistatic contact, deterministic uncertainty bounds and conditional timing/cost;
 self-review only. No measured process prior, reliability probability, complete

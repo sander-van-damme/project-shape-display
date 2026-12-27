@@ -14,7 +14,7 @@ a small explicitly bounded error scenario. This is neither a machine selection
 nor a rejection of cantilevers, sliders or sliding contacts generally.
 
 Input main `fd45a5c`; LAB-327. Reproduce with
-`OPENBLAS_NUM_THREADS=1 python3 experiments/E-200/checks/sliding_tip.py`
+`OPENBLAS_NUM_THREADS=1 python3 experiments/E-200/sliding_tip.py`
 (Python + NumPy). Evidence: finite section/envelope generation, analytical beam
 calculation, unilateral spring/contact-cone feasibility and self-review. No
 measurements, sourced process distributions, nonlinear coupled beam/contact

@@ -13,7 +13,7 @@ underside access geometry as a conditional lead, not a supported interface or
 hardware pass. Failures are scoped to these embodiments.
 
 Input main `c29c477`; LAB-331. Reproduce with
-`python3 experiments/E-204/checks/orthogonal_service.py`.
+`python3 experiments/E-204/orthogonal_service.py`.
 Python standard library; imports retained E-203 collision primitives/control
 (and transitively E-202). Finite solids, exact translation sweeps, support-area
 reconstruction and analytical bounds; self-review only. No measurements,

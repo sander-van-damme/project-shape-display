@@ -15,7 +15,7 @@ is justified for the rejected circuit.
 
 Input main `43b06b7`; recovered interrupted E-066 source, then corrected release
 voltage accounting and integer-package costing. Reproduce with Python/NumPy:
-`python3 experiments/E-066/checks/contact_channels.py --check`.
+`python3 experiments/E-066/contact_channels.py --check`.
 `--all` emits every case/reason and logical transfer trace; do not retain JSON.
 Deterministic Cartesian enumeration, no random seed. Evidence is generated pad
 overlap, analytical electrostatics/quasistatic spring bounds, sourced circuit

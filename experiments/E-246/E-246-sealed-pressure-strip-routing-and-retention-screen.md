@@ -17,7 +17,7 @@ individual contact or unchanged-neighbor motion. No universal hydraulic or cost
 impossibility is claimed; no print is justified.
 
 Input main `d786fff`. Reproduce:
-`python3 experiments/E-246/checks/screen.py` (stdlib; imports E-236).
+`python3 experiments/E-246/screen.py` (stdlib; imports E-236).
 Evidence: **architecture hypotheses, deterministic calculations and model checks;
 self-review**. No CAD, calibrated process prior, sourced material/price selection,
 contact simulation or physical measurement. All numerical physical inputs below

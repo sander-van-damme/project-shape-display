@@ -7,7 +7,7 @@ builds-on: [E-273, E-272, E-271]
 
 **Park this friction-loop embodiment before tooth, clutch or selector refinement.** Circulation removes the straight rack's empty return, reducing coarse S50 swept X from838.93 to **452.85 mm** and conditional local waiting from40.99 to **29.80 s**. Favorable bought allocation is **$1,156**. However, fine-pitch band envelopes collide; coarse axial docking has only.10-mm bounded edge reserve; and drive tension makes the inherited axial selector inadequate in every tested friction/load scenario. Smooth drums also lack demonstrated preservation/recovery of rigid socket phases. The timing improvement is a model result, not an operable-machine pass.
 
-Reproduce `python3 experiments/E-274/checks/loop.py --check`; omit the flag for full workloads, sensitivities, geometry and allocations. Requires NumPy. Evidence: **calculation, bounded geometry and ideal replay**, self-reviewed. No measured belt, calibrated friction, process yield, rated speed, print or purchase. E-271/272/273 failures remain unchanged.
+Reproduce `python3 experiments/E-274/loop.py --check`; omit the flag for full workloads, sensitivities, geometry and allocations. Requires NumPy. Evidence: **calculation, bounded geometry and ideal replay**, self-reviewed. No measured belt, calibrated friction, process yield, rated speed, print or purchase. E-271/272/273 failures remain unchanged.
 
 ## Finite contact and selection
 

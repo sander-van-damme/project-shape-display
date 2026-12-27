@@ -24,8 +24,8 @@ De print moet sluiten vanuit verschillende stilstaande hoeken, beide pinnen bij 
 ## Oplevering en bewijsniveau
 
 - [Eén gedateerde test met geconfigureerd X1 Carbon/0,4-mm/PLA-project](../../owner-print-tests/2026-10-17-cone-friction-selector/test.md), vaste oriëntatie, supports en slicerpaden gecontroleerd; slicerraming **3 u 47 min 48 s / 10,48 g PLA**, geen nieuwe fysieke resultaten.
-- [Ontwerp en kracht-/tolerantieargumentatie](checks/design-report.md), [reproduceerbare CAD](checks/cad/generate.py) en [CAD-maatvoering](checks/cad/cad-guide.md).
-- [Onafhankelijke mechanische beoordeling](checks/review/mechanical-review.md), inclusief belaste sluiting, ontkoppelslagen, rotatie, concrete shimpose en actieve rasterkernen. Externe proefgrepen en paddle zijn geen uitgewerkte routering voor een volledig display.
+- [Ontwerp en kracht-/tolerantieargumentatie](design-report.md), [reproduceerbare CAD](cad/generate.py) en [CAD-maatvoering](cad/cad-guide.md).
+- [Onafhankelijke mechanische beoordeling](review/mechanical-review.md), inclusief belaste sluiting, ontkoppelslagen, rotatie, concrete shimpose en actieve rasterkernen. Externe proefgrepen en paddle zijn geen uitgewerkte routering voor een volledig display.
 - [Opgeslagen instellingen en slicerbewijs](../../owner-print-tests/2026-10-17-cone-friction-selector/bambu-settings.md), [korte montage/test-PDF](../../owner-print-tests/2026-10-17-cone-friction-selector/montage-en-test.pdf) en [leeg resultatenformulier](../../owner-print-tests/2026-10-17-cone-friction-selector/resultaten.md).
 
 **Stopconditie:** één zinvolle fysieke proef opgeleverd; geen aankopen, extra prints, automatische vervolgtaak of nieuwe fysieke claim. Passing, benodigde kracht, grip/slip, werkelijke gelijktijdige drukverdeling en ontkoppeling blijven onbekend tot de eigenaar die test.

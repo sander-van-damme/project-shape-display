@@ -13,7 +13,7 @@ reference full-width 2×8-mm, 30° track under the stated bounds. This starts a
 changed support/transmission investigation, not a qualified valve architecture.
 
 Input main `185231c`. Reproduce with
-`python3 experiments/E-100/checks/wedge_support.py`.
+`python3 experiments/E-100/wedge_support.py`.
 Evidence: quasistatic statics, work and axial-elastic calculations with explicit
 scenario bounds; self-review only. No contact geometry, sourced material/friction
 priors, fatigue, physical measurements or hardware qualification. JSON output

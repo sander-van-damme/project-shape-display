@@ -12,7 +12,7 @@ bought allocation$1128→$953.92. Ordinary ground fixed across physical maps req
 **50-mm total travel**, and changes map-pair deltas. This is distinct from the earlier
 paid initial flat, which leaves all target heights unchanged.
 
-Reproduce with `python3 experiments/E-257/checks/screen.py`;
+Reproduce with `python3 experiments/E-257/screen.py`;
 optional `--figure /path/comparison.svg` produces a zoomable standalone vector sheet.
 JSON and figure are disposable outputs. This extends the same canonical annotations
 and E-255 scheduler; no new map, CAD, physical trial or owner policy is inferred.

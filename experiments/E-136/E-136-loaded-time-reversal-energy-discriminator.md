@@ -15,7 +15,7 @@ physical principle, haptic focusing, or every possible inverse-filtered bus.
 No architecture, print, purchase or latch/CAD development is selected.
 
 Input main `50220e2`. Reproduce with Python 3 + NumPy:
-`OPENBLAS_NUM_THREADS=1 python3 experiments/E-136/checks/loaded_bus.py`.
+`OPENBLAS_NUM_THREADS=1 python3 experiments/E-136/loaded_bus.py`.
 JSON is reproducible output, not retained. Evidence: deterministic finite linear
 network, frequency-domain packet propagation, energy accounting, bounded
 parameter scenarios and self-review. No physical measurements, calibrated PLA

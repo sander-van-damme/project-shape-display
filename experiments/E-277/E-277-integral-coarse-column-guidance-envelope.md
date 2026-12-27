@@ -7,7 +7,7 @@ builds-on: [E-276, E-261, E-260, E-263, E-256]
 
 **Constant-section columns remove cap-yaw amplification, not guide lean.** The retained control has12.7-mm pitch,2.4-mm seams,80-mm guide span,136-mm stock/S50 and65.8% coverage. Its rigid separation bound is.459 mm under explicitly assumed errors. Printing and assembled-thread geometry remain unqualified.
 
-**Evidence:** self-reviewed calculations, finite CAD and actual slicer paths; no physical measurements, fit yield, safe speed or hardware qualification. `experiments/E-277/checks/` retains source; generated files stay in scratch.
+**Evidence:** self-reviewed calculations, finite CAD and actual slicer paths; no physical measurements, fit yield, safe speed or hardware qualification. `experiments/E-277/` retains source; generated files stay in scratch.
 
 ## Guide envelope and whole-machine control
 
@@ -58,7 +58,7 @@ cleanup,cure,scrap,commissioning.1024 screws/threads/roofs,2048 guide apertures,
 
 2026-10-14:OpenSCAD2023.09.11,PrusaSlicer2.7.2,numpy/trimesh/manifold3d/matplotlib; BOSL2`136e6367e65d52196a3ea51d03156f8b622c60fc`,$slop0,64facets. Comparison profile:.4 nozzle/.2 layer/.45 width,100% infill;not X1C or printer-ready.
 
-Run `python3 experiments/E-277/checks/slicing.py --bosl2 /path/to/BOSL2 --slicer /path/to/prusa-slicer --output "$PAPERCLIP_RUN_SCRATCH_DIR/e277-slicing"`; `--analyze-only` rechecks scratch.
+Run `python3 experiments/E-277/slicing.py --bosl2 /path/to/BOSL2 --slicer /path/to/prusa-slicer --output "$PAPERCLIP_RUN_SCRATCH_DIR/e277-slicing"`; `--analyze-only` rechecks scratch.
 
 Path witnesses:
 

@@ -13,7 +13,7 @@ screws and both intact guides; coarse access survives the tested bounds, fine ac
 Do not hollow screws merely to solve sensing. No camera, mechanism, process, print or purchase
 is selected; E-263's declined print offer remains retired.
 
-Reproduce `experiments/E-268/checks/{readback,support,structure,intact_routes,interstitial}.py`;
+Reproduce `experiments/E-268/{readback,support,structure,intact_routes,interstitial}.py`;
 last two accept `--check`. Evidence: **rays, fault witnesses, elastic calculations and schedules**.
 Self-review only; dimensions/loads/moduli/time/error scenarios are not measured priors or passes.
 

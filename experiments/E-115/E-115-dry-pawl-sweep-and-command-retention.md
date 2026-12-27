@@ -13,7 +13,7 @@ shared set/return coupling that stays selected through support proof. No complet
 architecture, affordable selector or hardware is established.
 
 Input main `0f5cec0`. Reproduce:
-`python3 experiments/E-115/checks/dry_support.py`.
+`python3 experiments/E-115/dry_support.py`.
 Deterministic standard-library geometry, inverse force bounds and abstract support
 logic; no random seed, measurements, contact solver, process prior or CAD release.
 The three support topologies are a translating crossbolt, rotating rigid pawl,

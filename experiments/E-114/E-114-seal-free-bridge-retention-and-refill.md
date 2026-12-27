@@ -13,7 +13,7 @@ or all fusible support. The nominal pass depends on liquid-interface behavior
 and does not close the generated cold-guide material cycle. ADR-019 records
 selection and reopening; no thermal tuning, fabrication or calibration request.
 
-Reproduce `python3 experiments/E-114/checks/retention.py`.
+Reproduce `python3 experiments/E-114/retention.py`.
 One generated topology, 18 deterministic uncertainty cases; no random seed.
 Units mm, N and Pa (solid stress MPa). Evidence is analytical geometry,
 quasistatic pressure/volume bounds and primary sources, not measurements or a

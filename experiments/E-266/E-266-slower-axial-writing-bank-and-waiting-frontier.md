@@ -16,7 +16,7 @@ Stop bank escalation after the four-bank control: its incomplete allocation
 already exceeds $1500 at both pitches. This is an economic stopping choice
 within the sampled architecture, not a universal cost floor or a 30-s rejection.
 
-Reproduce `python3 experiments/E-266/checks/frontier.py`; `--check`
+Reproduce `python3 experiments/E-266/frontier.py`; `--check`
 runs controls only. Standard library; JSON stdout is disposable. Evidence is
 **conditional scheduling, catalog facts and allocated costs**, not physical
 qualification, safe operating RPM, a finished-product price or owner preference.
@@ -24,7 +24,7 @@ E-263's optional manual article is unchanged; no print, purchase or head design.
 
 ## Reusable short-head extension
 
-Run `python3 experiments/E-266/checks/frontier.py --local-reveals`
+Run `python3 experiments/E-266/frontier.py --local-reveals`
 (add `--check` for controls). The implementation and detailed evidence remain
 in E-267 rather than duplicating its source. This compares 8/16/32 installed
 outputs on one XY head with full-row writers on identical physical-depression

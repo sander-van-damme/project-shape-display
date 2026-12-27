@@ -17,7 +17,7 @@ This does not reject thickened combs, flexures, alternate force/moment inputs,
 rocking seats or longer torsion returns.
 
 Input main `7183367`; LAB-334. Reproduce:
-`python3 experiments/E-207/checks/keyed_toe.py` (Python + NumPy;
+`python3 experiments/E-207/keyed_toe.py` (Python + NumPy;
 imports E-166). Evidence: finite prisms, quasistatic inextensible elastica,
 compressive-reaction existence, bounded scenarios and self-review. No physical
 measurements, fabrication CAD, process qualification, independent review,

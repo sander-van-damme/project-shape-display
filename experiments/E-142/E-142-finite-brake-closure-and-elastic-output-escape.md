@@ -10,7 +10,7 @@ remains a subsystem hypothesis.** Finite plate closure rebounds; the elastic out
 can escape after rotor arrest. No machine is selected or outage drop accepted.
 
 Input main `f5a9c31`. Reproduce with Python 3/NumPy:
-`python3 experiments/E-142/checks/closure.py` (disposable JSON).
+`python3 experiments/E-142/closure.py` (disposable JSON).
 Evidence: sourced screening, finite sections, lumped electrical/contact simulations
 and analytical energy bounds. **No assembly CAD, process calibration, physical
 measurements or independent review.** Dense routing remains a separate gate.

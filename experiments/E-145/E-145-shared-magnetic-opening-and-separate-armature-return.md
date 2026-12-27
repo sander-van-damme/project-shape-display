@@ -12,7 +12,7 @@ nominal force, not local-loss response or joint feasibility. No complete machine
 fabrication candidate is selected; no principle-level ban.
 
 Input main `cb24b85`; LAB-245. Reproduce (Python 3/NumPy): `OPENBLAS_NUM_THREADS=1
-python3 experiments/E-145/checks/shared_field.py`. Evidence: sourced
+python3 experiments/E-145/shared_field.py`. Evidence: sourced
 principles, calculations, finite magnetic networks, self-review. No FEM/contact CAD,
 calibrated prior, supplier BOM, physical or yield evidence. JSON is disposable.
 

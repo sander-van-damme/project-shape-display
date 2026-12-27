@@ -7,7 +7,7 @@ builds-on: [E-272, E-271, E-255]
 
 **A translating rack removes sixteen private motor/belt routes, but retains sixteen selective docking channels and adds substantial empty travel. Park this construction before gear/selector detail.** Its favorable coarse bought allocation is $1,116 versus E-271 bare16 $1,247, while the conditional worst four-square S50 reveal grows from E-270's 28.84 to **40.99 seconds**. Longer waits are permissible product tradeoffs; this modest saving with unresolved docking and a roughly 839-mm swept machine width does not currently earn development priority.
 
-Reproduce `python3 experiments/E-273/checks/rack.py --check`; omit the flag for all workloads, allocations and sensitivities. Evidence is **calculation, bounded envelope checks and ideal state replay**, self-reviewed. No measured gear, process margin, safe RPM, reader, purchase or print follows.
+Reproduce `python3 experiments/E-273/rack.py --check`; omit the flag for all workloads, allocations and sensitivities. Evidence is **calculation, bounded envelope checks and ideal state replay**, self-reviewed. No measured gear, process margin, safe RPM, reader, purchase or print follows.
 
 ## Changed physical construction
 

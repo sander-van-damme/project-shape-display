@@ -14,7 +14,7 @@ evidence, not a ban on positive locks, compliant preload or enlarged selectors.
 Do not refine its slot widths or propose a print.
 
 Input main `5b6151a`. Reproduce with
-`python3 experiments/E-096/checks/pickup_lock.py`.
+`python3 experiments/E-096/pickup_lock.py`.
 Evidence: generated axis-aligned solid boxes, deterministic geometry/error
 screens and independent interval bounds; self-review only. No contact forces,
 measured process distribution, material strength, real writer or hardware pass.

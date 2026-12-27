@@ -16,7 +16,7 @@ resolve the inherited flag's switching/reader-retention conflict in the tested
 5-V electrical envelope. No complete machine, field-isolation pass or print.
 
 Input main `dc1e1f6`. Reproduce:
-`python3 experiments/E-242/checks/screen.py` (stdlib, stdout only;
+`python3 experiments/E-242/screen.py` (stdlib, stdout only;
 imports E-241/E-239). **Evidence: calculations, ideal addressing replay and
 labelled competing bounds; self-review.** No CAD, new field solution, process
 probability or physical measurement. Five terrain levels remain a comparison

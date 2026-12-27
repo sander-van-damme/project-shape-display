@@ -12,7 +12,7 @@ member staying open. No embodiment earns a finite transient/contact build yet.
 This does not reject all shared releases or inexpensive motors. No machine selected.
 
 Input main `c7bbb97`; Python 3 standard library:
-`python3 experiments/E-143/checks/shared_release.py`.
+`python3 experiments/E-143/shared_release.py`.
 Evidence: deterministic analytical screens, exact kinematic constraints and sourced
 procurement examples; self-review. No generated assembly/contact geometry, physical
 measurement, qualified spring/friction/process prior or hardware-performance claim.

@@ -11,7 +11,7 @@ while increasing release travel; upward grip stays below preload. Stop unpreload
 braid, assumed self-resetting granular cartridges and bulk-packing-as-40-mm-memory.
 No arrest proof, fabrication, purchase or architecture selection.
 
-Input main `bbf5c5c`. Replay: `python3 experiments/E-159/checks/confinement.py`
+Input main `bbf5c5c`. Replay: `python3 experiments/E-159/confinement.py`
 (`--all` emits braid cases). Evidence: primary-source principles, derived limiting
 force/work models, finite helix kinematics and deterministic state witnesses;
 self-review only. No assembled CAD, contact/DEM simulation, calibrated X1C/material

@@ -12,7 +12,7 @@ aperture while that plate returns. This is new geometric and pullback evidence,
 not a complete selector, manufactured tolerance qualification or load rating.
 
 Input main `9aaf86a`; reproduce with
-`python3 experiments/E-077/checks/dog_route.py`.
+`python3 experiments/E-077/dog_route.py`.
 Standard-library exhaustive rectangular-section corners, no random seed. Source
 emits every survivor; output is reproducible and not retained. All dimensions
 and error boxes below are assumptions in mm, not sourced X1C process priors.
@@ -90,7 +90,7 @@ key contact geometry and finite y/z collision sweeps remain the next gate.
 ## Return-force window: shared stiffness does not guarantee jam isolation
 
 Continuation from main `cae1edf`; reproduce with
-`python3 experiments/E-077/checks/return_load.py`.
+`python3 experiments/E-077/return_load.py`.
 A separate deterministic linear-elastic calculation tests the necessary force
 window for the captive pullback. Assume a solid rectangular return beam,
 10 mm wide × 4 mm deep, simply supported at spans 406.4/80/40/20 mm; an

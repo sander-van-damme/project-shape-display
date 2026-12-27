@@ -17,7 +17,7 @@ Input main `18af4b1`; LAB-339. Evidence: finite convex-prism geometry, frictionl
 wrench algebra, elastic section and timing scenarios, **self-review only**.
 No physical measurements, qualified process priors, priced BOM, purchases or
 fabrication. Run `OPENBLAS_NUM_THREADS=1 python
-experiments/E-212/checks/capture.py` (NumPy; tested 1.26.4).
+experiments/E-212/capture.py` (NumPy; tested 1.26.4).
 Source imports E-208's geometry predicates. JSON output is reproducible and not
 retained. This is functional recombination of capture/access/load paths, not a
 claim of new fundamental physics or broad search saturation.

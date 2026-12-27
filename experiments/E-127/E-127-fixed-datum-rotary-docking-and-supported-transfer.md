@@ -16,7 +16,7 @@ the case; neither these failures nor an 8-mm gear diameter rejects A-025 general
 Input main `7f969cc`. Reproduce using Python 3 and NumPy:
 
 ```
-python3 experiments/E-127/checks/rotary_transfer.py
+python3 experiments/E-127/rotary_transfer.py
 ```
 
 Optional `--svg PATH` renders the same generated profiles. JSON/SVG are

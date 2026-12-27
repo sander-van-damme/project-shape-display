@@ -16,7 +16,7 @@ The tested rear stop obstructs commanded release. Positive seats remain useful;
 this failure does not reject flexure latches or shared-sheet assembly.
 
 Input main `85d7ede`; LAB-270. Reproduce with
-`python3 experiments/E-166/checks/probe.py` (Python + NumPy).
+`python3 experiments/E-166/probe.py` (Python + NumPy).
 Evidence: finite-section generation, quasistatic discrete-elastica/contact
 simulation, analytical holdout and self-review. No physical measurements,
 calibrated process priors, fabrication CAD or independent review. JSON output is

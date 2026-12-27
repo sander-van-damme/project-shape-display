@@ -13,7 +13,7 @@ resolved routing. All 79 unchanged columns in a one-cell row update still receiv
 a support handoff. No pawl, keeper, rack, cam, guide or print development follows.
 
 Input main `ae76bca`. Reproduce:
-`python3 experiments/E-248/checks/screen.py` (stdlib; imports E-243;
+`python3 experiments/E-248/screen.py` (stdlib; imports E-243;
 stdout only). Evidence: **ideal replay, finite enumeration and bounded
 calculations; self-review**. Hardware inputs are assumptions; no CAD, contact
 simulation, sourced prices, process priors or physical measurements. Five heights

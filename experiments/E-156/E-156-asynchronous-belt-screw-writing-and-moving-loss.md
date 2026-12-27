@@ -11,7 +11,7 @@ avoids a released sole support, but does not arrest the rotor. Relative slip dis
 synchronized belt motion does not. No complete survivor, selected machine, printing or
 purchase. Failure scope: this embodiment.
 
-Input `d4708bc`. Run `python3 experiments/E-156/checks/screen.py` (standard library;
+Input `d4708bc`. Run `python3 experiments/E-156/screen.py` (standard library;
 JSON disposable). Evidence: analytical dynamics/contact, exact elastic solution, finite axial
 envelopes and scenario bounds. Self-review only; no CAD, process prior or physical qualification.
 

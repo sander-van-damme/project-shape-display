@@ -7,7 +7,7 @@ builds-on: [E-277, E-279, E-280, E-278]
 
 **Retain batch-formed bodies as a conditional process alternative; do not develop individual hand-folded columns or a protruding lap seam.** Replacing the long printed channel can remove384.66 comparison print-hours/1024 sites. It does not remove the149-hour nut or61-hour bare-screw contribution. Hand folding exchanges printer occupancy for8192 manual operations and3072 joins. A viable continuation must demonstrate shared forming/cutting and end joining, not tune another local seam.
 
-Evidence: sourced process capabilities/cautions, analytical section and resource bounds, finite blank packing. Self-review; no formed part, CAD assembly, process qualification, supplier quote or measured fit. Run `python3 experiments/E-282/checks/forming.py`; checks run before JSON output. Generated output belongs in scratch.
+Evidence: sourced process capabilities/cautions, analytical section and resource bounds, finite blank packing. Self-review; no formed part, CAD assembly, process qualification, supplier quote or measured fit. Run `python3 experiments/E-282/forming.py`; checks run before JSON output. Generated output belongs in scratch.
 
 ## Changed construction and complete machine
 

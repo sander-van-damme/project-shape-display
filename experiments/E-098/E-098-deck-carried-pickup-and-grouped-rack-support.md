@@ -15,7 +15,7 @@ control. This is a scoped schedule/budget rejection, not impossibility of rack
 support or a priced cost rejection. No complete machine is accepted.
 
 Input main `58a4aa2`. Reproduce with
-`python3 experiments/E-098/checks/deck_rack.py`.
+`python3 experiments/E-098/deck_rack.py`.
 Evidence: generated rectangular prisms, rigid quasistatic contact, deterministic
 error boxes, executable schedule and self-review. No measured manufacturing
 prior, force/stiffness qualification, complete writer/retainer, hardware or

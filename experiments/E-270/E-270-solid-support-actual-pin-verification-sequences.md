@@ -10,8 +10,8 @@ Narrow local stereo reaches deep empty wells at both pitches. Two shared cameras
 actual image correspondence, calibration, acquisition rate and hidden-pin coverage remain unqualified. Contact probing is a slow
 diagnostic. No hardware selected.
 
-Reproduce with `python3 experiments/E-270/checks/verification.py --check`, `python3
-experiments/E-270/checks/shared_field.py --check` and `python3 experiments/E-270/checks/image_evidence.py
+Reproduce with `python3 experiments/E-270/verification.py --check`, `python3
+experiments/E-270/shared_field.py --check` and `python3 experiments/E-270/image_evidence.py
 --check`; omit flags for scenario tables. Python/numpy. Evidence: analytical bounds, ray/box calculations, synthetic images, fault
 witnesses and conditional schedules. Self-review, not physical validation or rated force/RPM, manufacturing yield or optical accuracy.
 

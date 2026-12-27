@@ -1,6 +1,6 @@
 {
   "project": "cone-friction-selector.3mf",
-  "contact_source": "experiments/E-299/checks/cad/tree-contacts.json (unchanged E-299 screw-tree)",
+  "contact_source": "experiments/E-299/cad/tree-contacts.json (unchanged E-299 screw-tree)",
   "brace_count": 20,
   "all_braces_have_at_least_one_deposited_connection": true,
   "brace_reviews": [

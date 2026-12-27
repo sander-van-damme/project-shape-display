@@ -19,6 +19,7 @@ jobs:
           python-version: "3.12"
       - run: python -m pip install numpy==2.3.5 Pillow==12.1.1
       - run: ./repo check
+      - run: python tools/check-library.py
       - run: npm ci && npm run build
         working-directory: website
       - uses: actions/upload-pages-artifact@v3

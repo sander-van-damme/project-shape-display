@@ -17,7 +17,7 @@ Do not resume the rejected shared-clearance-lift pair or request fabrication.
 Input main `9ffae1f`. Reproduce with standard-library Python:
 
 ```
-python3 experiments/E-191/checks/aisle.py
+python3 experiments/E-191/aisle.py
 ```
 
 Evidence: generated primitive material, exact angular extrema, continuous

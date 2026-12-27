@@ -12,7 +12,7 @@ permits writing, but near alignment no finite preload provides instantaneous sta
 capture. Finite dissipative arrest remains unresolved. No machine or fabrication selected.
 
 Input main `6792a3e`; LAB-262. Reproduce: Python 3 + NumPy,
-`python3 experiments/E-161/checks/screen.py` (roughly a minute).
+`python3 experiments/E-161/screen.py` (roughly a minute).
 Evidence: primary-source analogies, exact virtual work/nullspaces, assigned-parameter
 ODEs, independent quadrature and bounded scenarios; self-review. No assembly/contact
 CAD, calibrated manufacturing prior, impact model, measurements or hardware pass.

@@ -15,7 +15,7 @@ This is an exploration-allocation decision, not an impossibility or priced
 rejection of all shared lifting.
 
 Input main `7998420`. Reproduce:
-`python3 experiments/E-099/checks/grouping.py`.
+`python3 experiments/E-099/grouping.py`.
 Evidence: deterministic schedule synthesis, analytical partition bound and
 self-review. No new generated dispatch geometry, manufacturing measurements,
 priced components, qualified actuators or hardware. E-098's translational

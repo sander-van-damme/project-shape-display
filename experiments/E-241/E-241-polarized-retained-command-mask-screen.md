@@ -16,7 +16,7 @@ $531.59–573.35 for 50–200 turns before any qualified reader or power system.
 No blanket rejection of polarized masks, no selected machine and no print.
 
 Input main `9ba3669`. Reproduce with
-`python3 experiments/E-241/checks/screen.py` (stdlib; stdout only;
+`python3 experiments/E-241/screen.py` (stdlib; stdout only;
 imports E-240/E-239). **Evidence: calculations, ideal state enumeration, supplier
 observations and explicitly chosen bounds; self-review.** No field/contact FEA,
 CAD, process probability, winding transient, measured switching or hardware pass.

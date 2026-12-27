@@ -11,7 +11,7 @@ and disappear with an isolated drive, unlike E-145's still-live shared field.
 Neither excitation nor torque authenticates a correct command. No complete machine,
 miniature motor, physical qualification or fabrication is selected.
 
-Input main `5830eb0`; LAB-248. Run `python3 experiments/E-148/checks/integration.py`
+Input main `5830eb0`; LAB-248. Run `python3 experiments/E-148/integration.py`
 (standard library; JSON disposable). Evidence: sourced principles, signed force/work,
 connectivity and bounded state witnesses; self-review only. No assembly CAD, field/
 contact solution, calibrated manufacturing prior, measurement or yield inference.

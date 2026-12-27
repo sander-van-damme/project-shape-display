@@ -5,7 +5,7 @@ builds-on: [E-255]
 
 # Screw friction adjustment and loaded drive envelope
 
-Reproduce: `python3 experiments/E-256/checks/drive_envelope.py`.
+Reproduce: `python3 experiments/E-256/drive_envelope.py`.
 **Bounded calculations, not measurements or process priors.** Total moving masses
 5/20 g include pin plus assigned miniature load;100 g is a separate stress case.
 None is measured typical play. Weigh actual pieces and their support distribution;
@@ -82,7 +82,7 @@ change. Preserve the seat, measure the perpendicular arm, include holder tare an
 apparatus effects; a pulley is not calibrated by a known hanging mass.
 Finger turning is qualitative torque evidence only.
 
-`python3 experiments/E-256/checks/measurements.py --check` checks
+`python3 experiments/E-256/measurements.py --check` checks
 signed travel, ambiguous/resolved drift, torque endpoints, units and invalid inputs
 using **synthetic** controls. `--blank` emits an unmeasured JSON template;
 `--record FILE` requires observations, provenance, bounds and supported-mass interval.

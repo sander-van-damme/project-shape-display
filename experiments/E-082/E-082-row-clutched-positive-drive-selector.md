@@ -13,7 +13,7 @@ single-row width tuning. E-083 completes the banked addressing/mask comparison;
 ADR-014 retains only conditional reserves with explicit reopening gates.
 
 Input main `3a4688e`. Reproduce:
-`python3 experiments/E-082/checks/row_clutch.py`.
+`python3 experiments/E-082/row_clutch.py`.
 Standard-library deterministic section synthesis, corner enumeration, kinematic
 replay and analytical bounds. **All dimensions, friction, loads, modulus-free
 strength allowances and accelerations are epistemic scenarios**, not X1C priors,

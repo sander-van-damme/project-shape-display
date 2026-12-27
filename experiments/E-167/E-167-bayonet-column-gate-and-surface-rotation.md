@@ -13,7 +13,7 @@ extension below shows why this does not establish finer-height feasibility.
 No machine, physical qualification, print or procurement is selected.
 
 Original input main `1a3cb2e`; reproduce with standard Python:
-`python3 experiments/E-167/checks/probe.py`.
+`python3 experiments/E-167/probe.py`.
 Evidence: **generated rigid geometry, analytical bounds and self-review**; no CAD,
 contact dynamics, calibrated process priors, measurements or independent review.
 JSON is disposable. All dimensions, forces and speeds below are scenarios.
@@ -136,7 +136,7 @@ No rotary-head detail follows from this historical nominal path.
 ## Resolution extension: tops and gate consume the same height gap
 
 On input main `a2025e3`, run
-`python3 experiments/E-167/checks/resolution.py`.
+`python3 experiments/E-167/resolution.py`.
 **Calculation and reduced rigid geometry, self-review; no physical measurement.**
 Stage 02 specifies 40-mm travel, not a height increment. The five-level result
 cannot silently establish feasibility at finer resolution.

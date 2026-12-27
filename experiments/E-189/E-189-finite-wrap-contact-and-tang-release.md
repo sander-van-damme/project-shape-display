@@ -15,8 +15,8 @@ another coil. No purchase, printing or physical qualification is justified here.
 Input main `a66e00f`; LAB-311. Reproduce with Python 3, numpy 1.26.4 and scipy 1.14.1:
 
 ```
-python3 experiments/E-189/checks/check.py
-python3 experiments/E-189/checks/check.py --full
+python3 experiments/E-189/check.py
+python3 experiments/E-189/check.py --full
 ```
 
 JSON is disposable. Evidence: **nonlinear planar rod/contact simulation and analytical

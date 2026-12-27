@@ -12,7 +12,7 @@ retain individual positions. Flat-spacer exchange: **640 forks + 640 shuttles +
 25,600 tokens**. No selected machine, physical qualification, print or purchase.
 
 Input main `45bb21f`. Reproduce:
-`python3 experiments/E-222/checks/screen.py` (stdlib, stdout).
+`python3 experiments/E-222/screen.py` (stdlib, stdout).
 Evidence: **mechanism hypotheses, ideal state replay, necessary-condition
 calculations, labelled bounds and supplier listings**. Self-review; no finite
 assembly/contact CAD, calibrated process data or measurements. Five comparison

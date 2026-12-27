@@ -23,7 +23,7 @@ support packaging within the rack family, not a new complete architecture.
 
 ## Construction and reproducibility
 
-Run `python3 experiments/E-054/checks/side_cheeks.py`.
+Run `python3 experiments/E-054/side_cheeks.py`.
 Standard library; deterministic enumeration, no random seed. It imports E-052's
 twenty unequal five-state transition check. Pawl wings extend sideways in y;
 pairs of upper/lower shelves flank the rack's full vertical travel envelope.

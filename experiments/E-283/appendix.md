@@ -2,7 +2,7 @@
 
 **Retain the stock route conditionally; do not transfer its 850-rpm schedule into
 an operating claim.** `OPENBLAS_NUM_THREADS=1 python3
-experiments/E-283/checks/load_screen.py` applies E-262's existing
+experiments/E-283/load_screen.py` applies E-262's existing
 linear beam model to the changed moving body. This is a calculated sensitivity,
 not calibrated contact dynamics, measured material properties or a motor rating.
 No new bearing, thread, owner print or purchase is selected.

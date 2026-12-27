@@ -17,7 +17,7 @@ including ground-lock transfer, rather than another tendon or nominal tooth swee
 Input main `881f18f`. Reproduce:
 
 ```
-python3 experiments/E-123/checks/acquisition.py
+python3 experiments/E-123/acquisition.py
 ```
 
 Evidence: generated box solids, exact axis-translation sweeps, deterministic

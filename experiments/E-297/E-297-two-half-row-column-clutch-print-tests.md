@@ -11,9 +11,9 @@ De 2×2-opstelling behoudt **5,08 mm pitch**, **4,4-mm pinnen** en de fysiek soe
 
 - [Test A — koppelingspassing, meenemers en twee identieke nominale sets](../../owner-print-tests/2026-10-16-two-half-clutch-fit/test.md).
 - [Test B — werkelijke 2×2-selectie en beweging in beide richtingen](../../owner-print-tests/2026-10-16-two-half-clutch-matrix/test.md).
-- [Printbare montagehandleiding en resultaatformulieren](checks/print-and-assembly.pdf).
-- [Technisch verslag](checks/design-report.md), [tandkeuze en maatvoering](checks/tooth-design.md).
-- [Reproduceerbare CAD](checks/cad/generate.py), [exacte overname van E-295-draad](checks/validation/e295-source.json), [onafhankelijke geometriecontrole](checks/independent-geometry.json).
+- [Printbare montagehandleiding en resultaatformulieren](print-and-assembly.pdf).
+- [Technisch verslag](design-report.md), [tandkeuze en maatvoering](tooth-design.md).
+- [Reproduceerbare CAD](cad/generate.py), [exacte overname van E-295-draad](validation/e295-source.json), [onafhankelijke geometriecontrole](independent-geometry.json).
 
 **Aandrijving van de proef:** één afneembare handgreep draait beurtelings de vier inputassen **onder** de echte rij-/kolomkoppelingen. Iedere niet-geselecteerde input wordt eveneens gedraaid om de isolatie daadwerkelijk te toetsen. Dit is geen directe handaandrijving van vier schroeven als vervanging voor selectie, en geen kwalificatie van een gemeenschappelijke rotatiebus.
 

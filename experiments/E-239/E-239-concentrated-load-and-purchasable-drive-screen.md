@@ -20,7 +20,7 @@ hardware. Sampled catalog bare actuators already cost **$1,584–3,160**. No loc
 finger, brake tooth, smaller contact or print is justified.
 
 Input main `329e94e`. Reproduce:
-`python3 experiments/E-239/checks/screen.py` (stdlib, stdout only;
+`python3 experiments/E-239/screen.py` (stdlib, stdout only;
 imports E-236). Evidence: **calculations and bounded scenarios, dated supplier
 observations, self-review**. No measured loads/process priors, CAD/contact model,
 qualified BOM or physical performance. Product requirements remain unchanged;

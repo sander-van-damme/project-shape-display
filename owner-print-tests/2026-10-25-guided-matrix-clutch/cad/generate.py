@@ -11,10 +11,10 @@ import trimesh as tm
 import manifold3d as md
 from shapely.geometry import LineString, Polygon
 HERE=Path(__file__).resolve().parent; PACK=HERE.parent; ROOT=PACK.parents[1]
-ANA=ROOT/'experiments/E-304/checks/analysis';sys.path.insert(0,str(ANA))
+ANA=ROOT/'experiments/E-304/analysis';sys.path.insert(0,str(ANA))
 from flexure import solve
 OUT=PACK/'components'; OUT.mkdir(exist_ok=True)
-ENG=ROOT/'experiments/E-304/checks/cad';ENG.mkdir(exist_ok=True)
+ENG=ROOT/'experiments/E-304/cad';ENG.mkdir(exist_ok=True)
 P=5.08; S=P/2; RISE=1.4; Q=.6; M=.3; N=12; RP=M*N/2; PA=math.radians(25)
 PART={}; PRINT={}; SOL={}
 def box(x,y,z,dx,dy,dz):return cq.Solid.makeBox(dx,dy,dz,cq.Vector(x,y,z))
@@ -240,7 +240,7 @@ def main():
  for name,d in [('rotor',1.8),('rotor-loose',1.7),('rotor-tight',1.9)]:export(name,rotor(d),([1,0,0],180))
  export('rack',rack_shuttle());export('drive',drive())
  base=outputbase();cq.exporters.export(base,str(ENG/'output-interface.step'))
- source=ROOT/'experiments/E-297/checks/cad'
+ source=ROOT/'experiments/E-297/cad'
  thread=tm.load(source/'e295-thread.stl');thread.apply_translation([0,0,55])
  out=merge([mesh(base),thread]);export('output-screw',out,([1,0,0],180))
  export('pin',tm.load(source/'e295-pin.stl'),([1,0,0],180))

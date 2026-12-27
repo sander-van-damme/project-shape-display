@@ -17,7 +17,7 @@ This is a bounded exclusion, not impossibility of tendon machines.
 Input main `9916ce0`. Reproduce with standard-library Python:
 
 ```
-python3 experiments/E-121/checks/finite_routes.py
+python3 experiments/E-121/finite_routes.py
 ```
 
 Optional `--scad PATH --winding-scad PATH` exports reproducible primitive geometry;

@@ -11,7 +11,7 @@ individual resident locks but the explicit writer needs 256–1,280 setter lanes
 in sampled <30-s cases. Prioritize a different shared encoding/writer.
 
 Input main `375d168`. Reproduce with `python3
-experiments/E-216/checks/screen.py` (standard library; no files
+experiments/E-216/screen.py` (standard library; no files
 written). Evidence: **architecture hypotheses, deterministic logical replay,
 kinematic calculations and explicitly assumed bounds; self-review only**.
 No physical measurements, process distributions, finite CAD, purchased quotes

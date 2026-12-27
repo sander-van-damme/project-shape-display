@@ -12,7 +12,7 @@ more informative next geometry investigation, conditional on a finite flexible
 boundary and service creep.** Neither implementation passes a complete-machine
 gate. No new material properties, physical measurements or qualified seals.
 
-Reproduce: `python3 experiments/E-111/checks/material_cycle.py`;
+Reproduce: `python3 experiments/E-111/material_cycle.py`;
 `--all` includes all 81 deterministic strut parameter cases. These are one
 strut topology, not 81 architectures. Source retains generator, units, bounds,
 rejection reasons and verification; no random distributions or seed.

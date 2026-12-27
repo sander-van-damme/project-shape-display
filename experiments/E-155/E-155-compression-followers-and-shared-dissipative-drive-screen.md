@@ -13,7 +13,7 @@ self-locking support as different conditional leads, not a selected machine. No 
 Input main `b881ec0`. Reproduce with Python 3 and NumPy:
 
 ```
-python3 experiments/E-155/checks/screen.py
+python3 experiments/E-155/screen.py
 ```
 
 Evidence: analytical bounds, finite **planar** contacts, prescribed motion and cost/error

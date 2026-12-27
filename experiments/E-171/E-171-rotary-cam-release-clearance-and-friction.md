@@ -15,7 +15,7 @@ scoped necessary-condition failures, not rejection of rolling cams, smaller caps
 relative rotary collars or all shared power. No machine survivor or print follows.
 
 Input main `214ff9e`; LAB-280. Reproduce:
-`python3 experiments/E-171/checks/cam.py`.
+`python3 experiments/E-171/cam.py`.
 Evidence: finite rigid cap prisms, parametric finite helical contact surfaces,
 exact separating-axis translation intervals and quasistatic Coulomb balances;
 self-review only. No fabrication CAD, contact deformation/dynamics, calibrated

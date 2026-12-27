@@ -13,7 +13,7 @@ policy, full-depth extraction makes the 64-grid scene maxima38.95/45.51s at
 architecture alternative: side access could escape this specific obstruction.
 No new print, purchase, head selection or physical speed/support pass follows.
 
-Reproduce: `python3 experiments/E-264/checks/access.py` (`--check`
+Reproduce: `python3 experiments/E-264/access.py` (`--check`
 for controls). Standard library; JSON is disposable. Evidence is sourced mechanism
 principles, interval geometry, analytical bounds and scheduling; self-review only.
 No material/contact priors, mating CAD, measured reliability or cost quote is added.

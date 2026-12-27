@@ -23,9 +23,9 @@ De test bepaalt of de korte helling A voldoende kansrijk is voor de voorbereide 
 | B — point60 | vier: B1-paar en identiek B2-paar | 0,60 mm | 0° | Steilere geleiding, minder rechte flank |
 | C — point60skew | vier: C1-paar en identiek C2-paar | 0,60 mm | 12° | Asymmetrische geleiding; verplaatst dode fase |
 
-Iedere punt loopt zowel radiaal als in omtreksrichting sterk toe. De uiteindelijke kleine kroon en werkelijk geslicede puntlagen staan in [printbaarheid](../../experiments/E-298/checks/printability.md). De twee holtes zijn open sectorruimtes tussen de brede puntvoeten, zodat de tegenoverliggende punten kunnen zakken zonder een afgesloten supportgevulde pocket.
+Iedere punt loopt zowel radiaal als in omtreksrichting sterk toe. De uiteindelijke kleine kroon en werkelijk geslicede puntlagen staan in [printbaarheid](../../experiments/E-298/printability.md). De twee holtes zijn open sectorruimtes tussen de brede puntvoeten, zodat de tegenoverliggende punten kunnen zakken zonder een afgesloten supportgevulde pocket.
 
-[Onderdelen en plaatindeling](layout.json) · [CAD-montage](../../experiments/E-298/checks/cad/cad-guide.md). De objectnamen identificeren de delen; houd A/B/C en herhalingen apart in zes bakjes. De eerste vier rotoren zijn A, de volgende vier B, de laatste vier C, overeenkomstig de kaart/objectnamen. Een geïsoleerde rotor heeft geen geprinte letter.
+[Onderdelen en plaatindeling](layout.json) · [CAD-montage](../../experiments/E-298/cad/cad-guide.md). De objectnamen identificeren de delen; houd A/B/C en herhalingen apart in zes bakjes. De eerste vier rotoren zijn A, de volgende vier B, de laatste vier C, overeenkomstig de kaart/objectnamen. Een geïsoleerde rotor heeft geen geprinte letter.
 
 De rotoren staan op hun vlakke vangflens, punten omhoog. De blinde DD-boring is open aan de bedzijde en krijgt geen support. Meenemers staan op hun rug met beide bladen verticaal; handassen op hun brede voet. Verwijder alleen losse draadjes en eventuele expliciet aangegeven bedhechting, geen nabewerking aan de puntflanken.
 
@@ -35,7 +35,7 @@ De rotoren staan op hun vlakke vangflens, punten omhoog. De blinde DD-boring is 
 
 **Benodigd:** handen, pen, zes bakjes; liefst een aanwezige schuifmaat/liniaal en telefoon voor bovenaanzicht/video. Een reeds aanwezige keukenweegschaal is optioneel voor een grove krachtschatting. Geen aankoop nodig. Houd kleine scherpe delen van ogen weg en druk niet op de punten zelf.
 
-![Onderdelenkaart](../../experiments/E-298/checks/drawings/plate-fit.png)
+![Onderdelenkaart](../../experiments/E-298/drawings/plate-fit.png)
 
 ## 3. Montage, kracht en zelfuitlijning
 

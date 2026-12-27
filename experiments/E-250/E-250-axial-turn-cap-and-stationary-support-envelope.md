@@ -14,7 +14,7 @@ separate, conditional escape already demonstrated in E-167; neither route has
 an affordable supported writer. No fabrication or machine selection follows.
 
 Input main `522b34b`. Reproduce:
-`python3 experiments/E-250/checks/screen.py`.
+`python3 experiments/E-250/screen.py`.
 Standard Python; imports E-167's polygon SAT. Evidence: **analytical calculation,
 finite rigid geometry, deterministic error scenarios and self-review**. No CAD,
 physical measurement, sourced process prior, contact dynamics, priced BOM or

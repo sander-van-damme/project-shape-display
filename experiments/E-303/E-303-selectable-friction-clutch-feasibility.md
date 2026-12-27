@@ -11,12 +11,12 @@ builds-on: [E-295, E-296, E-297, E-298, E-299, E-300, E-301, E-302]
 
 ## Deliverables
 
-- [Owner decision summary](checks/decision-summary.md): seven requested answers and the smallest next physical test.
-- [Engineering report and reading route](checks/engineering-report.md): source evidence, load paths, magnetic/electrostatic physics, support and pitch constraints.
-- [A–H comparison](checks/comparison.md): moving functions, full component accounting, manufacturing, torque/power bounds, cost and recommendations.
-- [Reproducible calculations](checks/calculations.md): Python, 38 tests, readable tables, 16 CSV datasets and four plots.
-- [A magnetic concept](checks/concepts/a-magnetic-concept.svg) and [B floating-electrode concept](checks/concepts/B-floating-electrode.svg): dimensioned drawings, separate load supports and parametric CAD.
-- [Supplier prices and costs](checks/components-and-costs.md), [electrical addressing](checks/addressing.md), and [verification](checks/verification.md).
+- [Owner decision summary](decision-summary.md): seven requested answers and the smallest next physical test.
+- [Engineering report and reading route](engineering-report.md): source evidence, load paths, magnetic/electrostatic physics, support and pitch constraints.
+- [A–H comparison](comparison.md): moving functions, full component accounting, manufacturing, torque/power bounds, cost and recommendations.
+- [Reproducible calculations](calculations.md): Python, 38 tests, readable tables, 16 CSV datasets and four plots.
+- [A magnetic concept](concepts/a-magnetic-concept.svg) and [B floating-electrode concept](concepts/B-floating-electrode.svg): dimensioned drawings, separate load supports and parametric CAD.
+- [Supplier prices and costs](components-and-costs.md), [electrical addressing](addressing.md), and [verification](verification.md).
 - [One passive print test](../../owner-print-tests/2026-10-23-clutch-friction-screen/test.md): configured X1 Carbon/0.4-mm/PLA 3MF, seven parts, CAD/STL, assembly, measured-load protocol and blank results.
 
 ## Decision-changing findings

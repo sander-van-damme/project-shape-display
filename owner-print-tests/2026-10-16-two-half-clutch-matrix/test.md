@@ -18,7 +18,7 @@ De handgreep draait beurtelings de vier **inputassen onder de koppelingen**. Zij
 
 [**Printproject: clutch-matrix.3mf**](clutch-matrix.3mf) — één plaat met **36 delen**, 137,46 × 92,30 mm in het vlak. Bambu Studio raamt **4 uur 29 min 43 s en 17,85 g PLA**; dit zijn geen gemeten printwaarden. Gebruik de **nominale passing uit Test A**. Als die niet soepel schuift én positief meeneemt, print of monteer deze nominale matrix dan niet op goed geluk. De concrete slicerraming, exact opgeslagen instellingen en padcontrole staan in [bambu-settings.md](bambu-settings.md).
 
-![Onderdelenkaart Test B](../../experiments/E-297/checks/drawings/plate-b.png)
+![Onderdelenkaart Test B](../../experiments/E-297/drawings/plate-b.png)
 
 | Kaartnummers | Onderdelen |
 |---|---|
@@ -39,7 +39,7 @@ De buitenframes liggen op hun brede buitenwand, met registratiepennen omhoog. He
 
 ### Montage, vóór de functionele proef
 
-![Montageoverzicht](../../experiments/E-297/checks/drawings/assembly-exploded.png)
+![Montageoverzicht](../../experiments/E-297/drawings/assembly-exploded.png)
 
 1. Laat afkoelen; verwijder alleen buitenbrim en losse stringing. Inspecteer de acht dunne halzen, tanden, open boringen, framewebben en DD-staarten. Geen functionele profielen schuren of uitboren. Noteer iedere beschadiging; gebruik geen kromme schroef.
 2. Begin met het **middenframe**, met beide aslijnen aan de open linker- en rechterdeelvlakken bereikbaar. Bepaal de voorzijde van waaruit de open U-vorken over de flenzen zullen schuiven. Monteer eerst de **achterste rij**, dus de rij die het verst van deze invoerzijde ligt. Leg haar twee inputassen met kragen en losse onderste rotoren elk vanaf hun eigen open zijkant in de halve zittingen. Houd de onderdelen licht op hun plaats; er is nog geen buitenframe gesloten.
@@ -53,7 +53,7 @@ De buitenframes liggen op hun brede buitenwand, met registratiepennen omhoog. He
 
 Voor de eerste fysieke proef blijft de top **tussen ongeveer 2,5 en 5,5 mm boven het frame**: circa ±1,5 mm rond de middenstand. De CAD is over ±3 mm gecontroleerd, maar de extra ruimte blijft hier reserve voor hoogte-instelfout, axiale klik en fasezoeken. Controleer de bewegingsrichting met een kleine draai; vanaf onderen gezien rechtsom laat de pin dalen en linksom stijgen. Het opgenomen koppel kan bij omkeren eerst de vrije hoek moeten doorlopen.
 
-[Exacte maatvoering en volledige CAD-montagebeschrijving](../../experiments/E-297/checks/cad/cad-guide.md).
+[Exacte maatvoering en volledige CAD-montagebeschrijving](../../experiments/E-297/cad/cad-guide.md).
 
 ## 3. Bediening en functionele proef
 

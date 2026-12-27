@@ -16,9 +16,9 @@ embodiment exclusions, not impossibility of springs, belts or larger internals.
 Input main `1df8cb1`. Reproduce:
 
 ```
-python3 experiments/E-121/checks/finite_routes.py
-python3 experiments/E-122/checks/transmission.py
-python3 experiments/E-122/checks/transmission.py --population
+python3 experiments/E-121/finite_routes.py
+python3 experiments/E-122/transmission.py
+python3 experiments/E-122/transmission.py --population
 ```
 
 Evidence: generated sections, reduced elastic closure, finite witnesses and

@@ -15,7 +15,7 @@ of fresh web per arbitrary full map**. These are calculated scenarios, not a
 physical or economic impossibility theorem. No print or punch-tool development.
 
 Input main `e7c33f5`. Reproduce:
-`python3 experiments/E-235/checks/screen.py`.
+`python3 experiments/E-235/screen.py`.
 Evidence: **architecture hypothesis, deterministic finite information layout,
 inherited ideal support replay, and explicitly assumed dimensions/rates/costs**;
 self-review. No sourced process distribution, supplier quote, finite mechanism

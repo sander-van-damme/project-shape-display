@@ -13,7 +13,7 @@ strength optimization on this embodiment. A changed datum restraint or packing
 must first escape the failure below.
 
 Input main `beacd13`. Reproduce with
-`python3 experiments/E-070/checks/guide_packing.py`.
+`python3 experiments/E-070/guide_packing.py`.
 `--all` emits the rejected population and reasons; `--geometry` emits the
 upper-stage witness solids. Deterministic standard-library construction and
 exact axis-aligned swept boxes, all lengths in mm. No random seed, external

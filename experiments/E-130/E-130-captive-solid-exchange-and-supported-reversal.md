@@ -17,7 +17,7 @@ storage, every escapement, or every captive conveyor.
 Input main `0aad89e`. Reproduce (Python standard library):
 
 ```
-python3 experiments/E-130/checks/exchange.py
+python3 experiments/E-130/exchange.py
 ```
 
 Evidence: finite rigid sphere/seat/pad coordinates, bidirectional necessary-path

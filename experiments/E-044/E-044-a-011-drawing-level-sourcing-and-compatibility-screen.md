@@ -76,7 +76,7 @@ The old A-011 implementation is not selected under ADR-009. This consolidated co
 
 This is a retained historical planning comparison under ADR-009; it is not an active sourcing campaign. All catalogue prices, stock and lead times in this record are dated inherited observations, with no live availability verified. No supplier quote was obtained.
 
-The superseded alternative media/clamp/actuator screen calculated **$535.65 low and $684.97 base**. The earlier $654.97 base omitted a stated $30 service allowance. The corrected formula is `370+175+45+37.68+4.38+4.59+18.32+30=684.97`; the low formula is `370+75+20+13.36+4.38+4.59+18.32+30=535.65`. These scenarios do not replace the canonical reuse/fallback ranges above. Reproduce with `python3 experiments/E-044/checks/sourcing_arithmetic.py`.
+The superseded alternative media/clamp/actuator screen calculated **$535.65 low and $684.97 base**. The earlier $654.97 base omitted a stated $30 service allowance. The corrected formula is `370+175+45+37.68+4.38+4.59+18.32+30=684.97`; the low formula is `370+75+20+13.36+4.38+4.59+18.32+30=535.65`. These scenarios do not replace the canonical reuse/fallback ranges above. Reproduce with `python3 experiments/E-044/sourcing_arithmetic.py`.
 
 The inherited stainless cut tolerance ±0.127 mm leaves only 0.073 mm when numerically subtracted from 0.20 mm. This is not a complete error stack: datum error, transformation, burr, thickness/flatness, preload and reseating are additional contributors. A 0.76 mm catalogue sheet is not interchangeable with a 0.80 mm carrier. Catalogue capability cannot close the transformed/reseat gate.
 

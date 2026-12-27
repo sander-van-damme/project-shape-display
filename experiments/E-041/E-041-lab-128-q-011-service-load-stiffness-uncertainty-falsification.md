@@ -45,7 +45,7 @@ midspan beam and continuous solid shaft assumptions:
 Run:
 
 ```text
-python3 experiments/E-041/checks/q011_uncertainty_check.py
+python3 experiments/E-041/q011_uncertainty_check.py
 ```
 
 Expected decisive outputs are:

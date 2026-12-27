@@ -13,7 +13,7 @@
         7.200000000000004
       ]
     ],
-    "source": "experiments/E-300/checks/cad/parts/frame-back-print.stl"
+    "source": "experiments/E-300/cad/parts/frame-back-print.stl"
   },
   {
     "name": "frame-front",
@@ -29,7 +29,7 @@
         7.200000000000005
       ]
     ],
-    "source": "experiments/E-300/checks/cad/parts/frame-front-print.stl"
+    "source": "experiments/E-300/cad/parts/frame-front-print.stl"
   },
   {
     "name": "row-selector",
@@ -45,7 +45,7 @@
         15.15
       ]
     ],
-    "source": "experiments/E-300/checks/cad/parts/row-selector-print.stl"
+    "source": "experiments/E-300/cad/parts/row-selector-print.stl"
   },
   {
     "name": "column-selector",
@@ -61,7 +61,7 @@
         16.15
       ]
     ],
-    "source": "experiments/E-300/checks/cad/parts/column-selector-print.stl"
+    "source": "experiments/E-300/cad/parts/column-selector-print.stl"
   },
   {
     "name": "column-selector",
@@ -77,7 +77,7 @@
         16.15
       ]
     ],
-    "source": "experiments/E-300/checks/cad/parts/column-selector-print.stl"
+    "source": "experiments/E-300/cad/parts/column-selector-print.stl"
   },
   {
     "name": "male-rotor",
@@ -93,7 +93,7 @@
         6.7
       ]
     ],
-    "source": "experiments/E-300/checks/cad/parts/male-rotor-print.stl"
+    "source": "experiments/E-300/cad/parts/male-rotor-print.stl"
   },
   {
     "name": "male-rotor",
@@ -109,7 +109,7 @@
         6.7
       ]
     ],
-    "source": "experiments/E-300/checks/cad/parts/male-rotor-print.stl"
+    "source": "experiments/E-300/cad/parts/male-rotor-print.stl"
   },
   {
     "name": "female-rotor",
@@ -125,7 +125,7 @@
         9.21
       ]
     ],
-    "source": "experiments/E-300/checks/cad/parts/female-rotor-print.stl"
+    "source": "experiments/E-300/cad/parts/female-rotor-print.stl"
   },
   {
     "name": "female-rotor",
@@ -141,7 +141,7 @@
         9.21
       ]
     ],
-    "source": "experiments/E-300/checks/cad/parts/female-rotor-print.stl"
+    "source": "experiments/E-300/cad/parts/female-rotor-print.stl"
   },
   {
     "name": "input-shaft",
@@ -157,7 +157,7 @@
         13.0
       ]
     ],
-    "source": "experiments/E-300/checks/cad/parts/input-shaft-print.stl"
+    "source": "experiments/E-300/cad/parts/input-shaft-print.stl"
   },
   {
     "name": "input-shaft",
@@ -173,7 +173,7 @@
         13.0
       ]
     ],
-    "source": "experiments/E-300/checks/cad/parts/input-shaft-print.stl"
+    "source": "experiments/E-300/cad/parts/input-shaft-print.stl"
   },
   {
     "name": "hand-key",
@@ -189,7 +189,7 @@
         10.99
       ]
     ],
-    "source": "experiments/E-300/checks/cad/parts/hand-key-print.stl"
+    "source": "experiments/E-300/cad/parts/hand-key-print.stl"
   },
   {
     "name": "column-holder",
@@ -205,7 +205,7 @@
         3.0
       ]
     ],
-    "source": "experiments/E-300/checks/cad/parts/column-holder-print.stl"
+    "source": "experiments/E-300/cad/parts/column-holder-print.stl"
   },
   {
     "name": "column-holder",
@@ -221,7 +221,7 @@
         3.0
       ]
     ],
-    "source": "experiments/E-300/checks/cad/parts/column-holder-print.stl"
+    "source": "experiments/E-300/cad/parts/column-holder-print.stl"
   },
   {
     "name": "pin",
@@ -237,7 +237,7 @@
         18.0
       ]
     ],
-    "source": "experiments/E-300/checks/cad/parts/pin-print.stl"
+    "source": "experiments/E-300/cad/parts/pin-print.stl"
   },
   {
     "name": "pin",
@@ -253,7 +253,7 @@
         18.0
       ]
     ],
-    "source": "experiments/E-300/checks/cad/parts/pin-print.stl"
+    "source": "experiments/E-300/cad/parts/pin-print.stl"
   },
   {
     "name": "screw-tree",
@@ -269,6 +269,6 @@
         27.709999084472656
       ]
     ],
-    "source": "experiments/E-300/checks/cad/parts/screw-tree-print.stl"
+    "source": "experiments/E-300/cad/parts/screw-tree-print.stl"
   }
 ]

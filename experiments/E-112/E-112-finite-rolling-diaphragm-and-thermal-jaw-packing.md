@@ -13,7 +13,7 @@ material properties, calibrated manufacturing distribution or physical result
 are introduced. Keep the simple dry mechanical jaw as comparator; do not start
 thermal optimization on the strength of these kinematic survivors.
 
-Reproduce: `python3 experiments/E-112/checks/boundary.py`.
+Reproduce: `python3 experiments/E-112/boundary.py`.
 `--all` prints all 486 deterministic cases and rejection reasons. They vary
 parameters within one circular rolling-fold topology, not 486 architectures.
 The taut flat annular membrane is a separate analytical comparator.

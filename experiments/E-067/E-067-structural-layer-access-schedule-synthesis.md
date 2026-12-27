@@ -14,7 +14,7 @@ state. This removes one access obstruction without proving dog clearance,
 selection, load support or an affordable machine.
 
 Input main `b07fb0d`. Reproduce:
-`python3 experiments/E-067/checks/access_schedule.py` (standard
+`python3 experiments/E-067/access_schedule.py` (standard
 library); `--all` emits all protocols and first rejection witnesses. Evidence
 is exhaustive discrete synthesis and a motion-budget calculation, not CAD,
 contact simulation, physical measurement or manufacturing yield. No random seed.

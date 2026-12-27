@@ -11,7 +11,7 @@ friction grips/head, but its resident load-bearing media cannot fit adjacent
 5.08-mm rows. No complete machine is selected.
 
 Input main `693829e`. Reproduce with
-`python3 experiments/E-218/checks/exchange.py` (standard library,
+`python3 experiments/E-218/exchange.py` (standard library,
 stdout only). Evidence: **mechanism hypothesis, exact ideal contact-event replay,
 necessary geometric inequalities and calculations with labelled assumptions**.
 Self-review only; no CAD, measurements, quotes, prints or purchases. Five levels

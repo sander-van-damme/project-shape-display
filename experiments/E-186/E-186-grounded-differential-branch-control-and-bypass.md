@@ -10,7 +10,7 @@ builds-on: [E-185, E-082, E-137, E-156, E-142, M-008]
 Input main `42d8bd6`; LAB-305. Reproduce with Python 3 + NumPy:
 
 ```
-OPENBLAS_NUM_THREADS=1 python3 experiments/E-186/checks/branches.py
+OPENBLAS_NUM_THREADS=1 python3 experiments/E-186/branches.py
 ```
 
 Evidence: ideal gear constraints, signed lumped dynamics, deterministic uncertainty boxes and schedule calculations; self-review. No generated gear/brake CAD, contact qualification, calibrated manufacturing distribution or measurements. JSON is disposable.

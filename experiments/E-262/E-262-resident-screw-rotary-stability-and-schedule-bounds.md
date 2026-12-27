@@ -8,7 +8,7 @@ builds-on: [E-261, E-259]
 **Do not credit2000–3000rpm across travel yet.** The moving nut's support and
 unloaded overhang matter. Favorable scenarios permit speed, but no hardware
 qualification, CAD or purchase follows. Reproduce the linear beam/schedule model:
-`OPENBLAS_NUM_THREADS=1 python3 experiments/E-262/checks/stability.py`
+`OPENBLAS_NUM_THREADS=1 python3 experiments/E-262/stability.py`
 (Python/NumPy; `--check` for controls). JSON is disposable.
 
 ## Guidance, spans and what the nut constrains
@@ -178,7 +178,7 @@ discriminator, not a precision simulation or extra-bearing campaign.
 **Retain wider polymer stock conditionally; park the thin-shell metal core before
 CAD.** Neither earns2000rpm or another print. E-263's optional manual article
 remains the support/holding discriminator, without a deadline or research block.
-Reproduce `OPENBLAS_NUM_THREADS=1 python3 experiments/E-262/checks/sections.py`
+Reproduce `OPENBLAS_NUM_THREADS=1 python3 experiments/E-262/sections.py`
 (`--check` for controls). This extends the same model at1-mm travel sampling,
 P.2N, polymer E1000/ρ1400; these are scenarios, not process priors.
 

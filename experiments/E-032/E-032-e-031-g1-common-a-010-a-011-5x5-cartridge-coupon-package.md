@@ -210,7 +210,7 @@ decision remains conditional on later evidence.
 From repository root:
 
 ```sh
-python3 experiments/E-032/checks/common_coupon_check.py --check
+python3 experiments/E-032/common_coupon_check.py --check
 ./repo check
 git diff --check
 ```

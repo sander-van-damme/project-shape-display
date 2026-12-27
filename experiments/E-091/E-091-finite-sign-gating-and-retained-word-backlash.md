@@ -24,7 +24,7 @@ product specification. No complete mechanism, loaded release, time/cost pass,
 manufacturing yield or hardware performance is established.
 
 Input main `fefb372`. Reproduce:
-`python3 experiments/E-091/checks/retention_gate.py`.
+`python3 experiments/E-091/retention_gate.py`.
 Deterministic rigid polygon sections, exhaustive state/error corners, interval
 inversion and swept envelopes; no random seed, calibrated priors or physical
 measurements. Source imports E-090's convex-polygon checker. The checks are

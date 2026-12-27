@@ -14,7 +14,7 @@ route removes the setters or supplies ground support, keeper retention or arrest
 Keep both as conditional verification functions, not a selected machine.
 
 Input main `d9367eb`; LAB-295. Reproduce:
-`python3 experiments/E-180/checks/clearance.py` (standard library;
+`python3 experiments/E-180/clearance.py` (standard library;
 imports E-178 segment/box and motion routines). Evidence: finite rays and swept
 boxes, interval bounds, counterexamples, ideal elastic stability and conditional
 timing. Self-review only; no fabricated parts, optical rendering, contact dynamics,

@@ -9,9 +9,9 @@ builds-on: [E-295, E-076, E-082, E-118]
 
 15 oktober 2026; basis `origin/main` **9ce8648**. Dit is analyse, engineering-CAD en reproduceerbare botsingscontrole, **geen fysieke werking, FDM-vrijgave of productiekwalificatie**. Geen issues, aankopen of automatische vervolgproeven.
 
-**Oplevering:** [volledig ontwerprapport, vergelijkingen en fysieke proef](checks/design-report.md), [CAD / reproductie](checks/CAD-README.md), [gemengde 2×2 STEP](checks/cad/matrix_R10_C10.step), [fasegeblokkeerde STEP](checks/cad/matrix_phase_blocked.step), [onafhankelijke review](checks/review.md).
+**Oplevering:** [volledig ontwerprapport, vergelijkingen en fysieke proef](design-report.md), [CAD / reproductie](CAD-README.md), [gemengde 2×2 STEP](cad/matrix_R10_C10.step), [fasegeblokkeerde STEP](cad/matrix_phase_blocked.step), [onafhankelijke review](review.md).
 
-![Vier mechanische toestanden](checks/figures/01-four-states.png)
+![Vier mechanische toestanden](figures/01-four-states.png)
 
 ## Mechanisme en keuze
 
@@ -54,4 +54,4 @@ B1 voegt per pin een huls en veer toe: **12.800 lokale extra delen** bij 6.400 p
 
 Doorgaan alleen bij zacht volledig zetten, onafhankelijke op/neerbeweging, vrijblijvende halfselecties en positieve terugkeer zonder buurbeweging boven de genoteerde meetresolutie. Stop bij vastlopen, schade, tipmeeloop zonder seating of false engagement. Bij falen volgt een keuze tussen de uitgewerkte alternatieven, geen automatische onderzoeksketen.
 
-Nieuwste fysieke onderbouwing: [eigenaarresultaat compact-five-pairs](../../owner-print-tests/2026-10-15-compact-screw-fit/test.md), 5/5 handpassingen positief; geen koppelingstest. De volledige bronnen, beperkingen, exacte bestanden en reproductiecommando's staan in het [ontwerppakket](checks/CAD-README.md). **Stopconditie bereikt: concrete keuze, gecontroleerde CAD en één afgebakend fysiek experiment; geen fysieke succesclaim.**
+Nieuwste fysieke onderbouwing: [eigenaarresultaat compact-five-pairs](../../owner-print-tests/2026-10-15-compact-screw-fit/test.md), 5/5 handpassingen positief; geen koppelingstest. De volledige bronnen, beperkingen, exacte bestanden en reproductiecommando's staan in het [ontwerppakket](CAD-README.md). **Stopconditie bereikt: concrete keuze, gecontroleerde CAD en één afgebakend fysiek experiment; geen fysieke succesclaim.**

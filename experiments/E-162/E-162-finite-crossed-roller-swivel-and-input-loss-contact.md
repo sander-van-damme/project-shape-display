@@ -6,7 +6,7 @@ builds-on: [E-161, E-148]
 # A grounded swivel can stall before crossed rolling support is restored
 
 Input main `43c2a5a`; LAB-263. Reproduce with Python 3 + NumPy:
-`python3 experiments/E-162/checks/probe.py --suite nominal`;
+`python3 experiments/E-162/probe.py --suite nominal`;
 also `--suite bounds` and `--suite convergence`. JSON is disposable.
 Evidence: finite primitive contact geometry, rigid-body generalized coordinates,
 compliant-normal/Coulomb impulse simulation, independent analytical bounds and

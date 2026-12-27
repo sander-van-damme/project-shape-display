@@ -15,7 +15,7 @@ capacity or rejection of quarter-turn locks. Reducing cap width to 4.6 mm avoids
 that exclusion but leaves bearing, powered capture and input-loss arrest open.
 
 Input main `10acee3`; LAB-274. Reproduce with standard Python:
-`python3 experiments/E-168/checks/guidance.py`.
+`python3 experiments/E-168/guidance.py`.
 Source imports retained E-167 polygon primitives. Output JSON is disposable.
 Evidence: generated rigid geometry, deterministic pose bounds, elastic energy
 upper bounds and self-review. No fabrication CAD, calibrated process priors,

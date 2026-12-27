@@ -53,8 +53,8 @@ fabrication performance. A-010 remains unintegrated.
 From the repository root:
 
 ```sh
-python3 experiments/E-039/checks/a010_e038_rejection_check.py
-openscad --export-format binstl -o /dev/null experiments/E-035/checks/a010_bounded_carriage.scad
+python3 experiments/E-039/a010_e038_rejection_check.py
+openscad --export-format binstl -o /dev/null experiments/E-035/a010_bounded_carriage.scad
 ./repo check
 git diff --check
 ```

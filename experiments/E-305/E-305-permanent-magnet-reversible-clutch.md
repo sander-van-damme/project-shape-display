@@ -13,13 +13,13 @@ Numbering corrected to **E-305** after pulling `main` at `75bd60c5f9f7642a687b8d
 
 ## Deliverables
 
-- [Concise decision report](checks/decision.md): all owner questions and focused comparison with E-303, row/column couplings and DES-009.
-- [Materials,stock prices and remagnetization](checks/materials.md): NdFeB, ferrite, AlNiCo, SmCo and measured steel hysteresis; initial magnetization versus maintenance/reversal.
-- [Engagement geometry and complete load paths](checks/engagement.md): full angular-domain analysis, positive/friction/hybrid candidates, torque/release/obstruction and counted support.
-- [Actuator,electronics and array accounting](checks/actuator-and-array.md): force-position curves, core limitations, neighbors, addressing, power and component costs.
-- [Reproducible calculations](checks/analysis/model.py),[generated data](checks/analysis/results/winding.json),[dimensioned section](checks/images/concept-section.svg),[exploded assembly](checks/images/concept-exploded.svg),[flux diagram](checks/images/flux.svg),[parametric concept CAD](checks/cad/concept.scad).
+- [Concise decision report](decision.md): all owner questions and focused comparison with E-303, row/column couplings and DES-009.
+- [Materials,stock prices and remagnetization](materials.md): NdFeB, ferrite, AlNiCo, SmCo and measured steel hysteresis; initial magnetization versus maintenance/reversal.
+- [Engagement geometry and complete load paths](engagement.md): full angular-domain analysis, positive/friction/hybrid candidates, torque/release/obstruction and counted support.
+- [Actuator,electronics and array accounting](actuator-and-array.md): force-position curves, core limitations, neighbors, addressing, power and component costs.
+- [Reproducible calculations](analysis/model.py),[generated data](analysis/results/winding.json),[dimensioned section](images/concept-section.svg),[exploded assembly](images/concept-exploded.svg),[flux diagram](images/flux.svg),[parametric concept CAD](cad/concept.scad).
 - [One illustrated force test](../../owner-print-tests/2026-10-25-reversible-magnet-force/test.md): actual STLs, parametric CAD, genuine configured X1C Bambu3MF, low-voltage wiring, purchased-parts list and blank results. **6 parts /3.63 g /about 50 min.**
-- [Provenance and verification](checks/verification.md).
+- [Provenance and verification](verification.md).
 
 ## Decision-changing findings
 

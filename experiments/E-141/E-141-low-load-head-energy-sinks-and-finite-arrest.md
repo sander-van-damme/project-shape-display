@@ -11,7 +11,7 @@ millisecond closure actually exist. A faster case escapes 40 mm. Fluid closure l
 elastic rebound; leakage defeats indefinite holding. Centrifugal limiting never holds,
 and an overspeed stop can trigger too late. No outage displacement is product-approved.
 
-Input main `22cb4ca`. Reproduce: `python3 experiments/E-141/checks/arrest.py`
+Input main `22cb4ca`. Reproduce: `python3 experiments/E-141/arrest.py`
 (Python 3/NumPy; disposable JSON). Evidence: sourced principles, analytical bounds,
 exact piecewise dynamics, 72 spring/24 fluid/24 governor scenarios. No assembly CAD,
 process calibration, physical measurements or independent review.

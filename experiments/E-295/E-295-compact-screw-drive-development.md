@@ -32,7 +32,7 @@ De externe dunne printvoeten verankeren de korte holle staafjes zonder materiaal
 - **Nieuwe resultaten:** gesloten CAD-meshes, botsingsberekeningen en echte slicerpaden. Passing, hechting, sterkte en buurvrijloop blijven fysiek onbekend. Handmatig koppelen bewijst nog geen automatische uitlijning.
 - **Aandrijfstudie:** technische bronnen en reproduceerbare scenario's, geen gemeten machinesnelheden of leveranciersgaranties.
 
-Details: [compacte geometrie](checks/research/compact-geometry.md), [onafhankelijke review](checks/research/independent-review.md), [bestaande fysieke resultaten](../../owner-print-tests/2026-10-14-short-thread-fit/test.md). Historische experimenten zijn niet herschreven.
+Details: [compacte geometrie](research/compact-geometry.md), [onafhankelijke review](research/independent-review.md), [bestaande fysieke resultaten](../../owner-print-tests/2026-10-14-short-thread-fit/test.md). Historische experimenten zijn niet herschreven.
 
 ## Aandrijvingen op systeemniveau
 
@@ -46,7 +46,7 @@ Details: [compacte geometrie](checks/research/compact-geometry.md), [onafhankeli
 | Volledig globale bus/reset | Alle aangesloten schroeven; veilige reset vraagt lokale slip in iedere krachttak. | Centrale motorbegrenzer beschermt een geblokkeerde tak niet. Gezamenlijk draaien is geen homing. |
 | Magnetische/Jacquardachtige selectie | Magneten of selectiefuncties bij iedere pin, tenzij meegenomen op een bank. | Relevante inspiratie; nog geen bewijs van eenvoud of buurvrijloop op 5,08 mm. |
 
-Krachtroutes, steunvlakken, toleranties, motorverdeling en kleine falsificatieproeven staan in [XY-aandrijving](checks/research/xy-drive.md) en [gedeelde/globale aandrijving](checks/research/shared-global-drive.md). Primaire bronnen omvatten schroefautomaten, boorkoppen, printerkoppelingen, schroefvijzels, Jacquardselectie en slipbegrenzers. Hun functies zijn relevant; catalogusmaten worden niet als passende 5-mm onderdelen voorgesteld.
+Krachtroutes, steunvlakken, toleranties, motorverdeling en kleine falsificatieproeven staan in [XY-aandrijving](research/xy-drive.md) en [gedeelde/globale aandrijving](research/shared-global-drive.md). Primaire bronnen omvatten schroefautomaten, boorkoppen, printerkoppelingen, schroefvijzels, Jacquardselectie en slipbegrenzers. Hun functies zijn relevant; catalogusmaten worden niet als passende 5-mm onderdelen voorgesteld.
 
 ### Waarom een hybride zinvol kan zijn
 
@@ -56,7 +56,7 @@ Veilige reset vereist per aangesloten tak een aantoonbaar venster **normaal loop
 
 ## Realistische tijd- en kostenvergelijking
 
-De [reproduceerbare systeemstudie](checks/research/hybrid-systems.md) onderscheidt volledige scènes, lokale veranderingen en neutraalvoorbereiding. De onderstaande **synthetische scenario's zijn geen gemeten D&D-gebruik of machinesnelheid**. Planningsaannames: spoed 3 mm, 600 rpm, XY 150 mm/s met 1.500 mm/s², 0,75 s volledige aankoppel-/ontkoppelhandeling, motorversnelling en verwachte herpogingen. De bankwaarden tellen stoppen van de gedeelde motor, afzonderlijk terugtrekken en opnieuw starten bij iedere verschillende doelhoogte. Tegengestelde richtingen krijgen afzonderlijke aankoppelpasses. De selectie zelf is nog onbewezen; continu loslaten zonder eerst te stoppen is alleen een apart optimistisch scenario.
+De [reproduceerbare systeemstudie](research/hybrid-systems.md) onderscheidt volledige scènes, lokale veranderingen en neutraalvoorbereiding. De onderstaande **synthetische scenario's zijn geen gemeten D&D-gebruik of machinesnelheid**. Planningsaannames: spoed 3 mm, 600 rpm, XY 150 mm/s met 1.500 mm/s², 0,75 s volledige aankoppel-/ontkoppelhandeling, motorversnelling en verwachte herpogingen. De bankwaarden tellen stoppen van de gedeelde motor, afzonderlijk terugtrekken en opnieuw starten bij iedere verschillende doelhoogte. Tegengestelde richtingen krijgen afzonderlijke aankoppelpasses. De selectie zelf is nog onbewezen; continu loslaten zonder eerst te stoppen is alleen een apart optimistisch scenario.
 
 | Wijziging | Eén XY-kop | Vier zelfstandige XY-gebieden | Bank met 16 koppen |
 |---|---:|---:|---:|
@@ -71,7 +71,7 @@ Voor 6.400 cellen liggen de voorlopige **ontwerpbudgetten, geen offertes**, op c
 
 ## Speeloppervlak en mechanische grenzen
 
-[Het gedimensioneerde bovenaanzicht en de doorsnede](checks/research/playable-envelope.md) behouden vijf pinnen per D&D-vak. 80×80 op 5,08 mm is 406,4×406,4 mm; het is geen exact 400-mm veld. Een 4,88-mm top zou de naad tot 0,20 mm verkleinen, maar past niet automatisch bij de toegestane verdraaiing en zijwaartse speling. De demonstratie houdt daarom 4,4-mm vierkante toppen; een vrijwel doorlopend eindoppervlak is een expliciete resterende ontwerpbeslissing.
+[Het gedimensioneerde bovenaanzicht en de doorsnede](research/playable-envelope.md) behouden vijf pinnen per D&D-vak. 80×80 op 5,08 mm is 406,4×406,4 mm; het is geen exact 400-mm veld. Een 4,88-mm top zou de naad tot 0,20 mm verkleinen, maar past niet automatisch bij de toegestane verdraaiing en zijwaartse speling. De demonstratie houdt daarom 4,4-mm vierkante toppen; een vrijwel doorlopend eindoppervlak is een expliciete resterende ontwerpbeslissing.
 
 Een 0,8-mm muur op de vakgrenzen laat 24,6 mm vrije corridorbreedte. Dat past niet automatisch rond een 25-mm miniatuurbasis. Werkelijke bases en plaatsingsmarge moeten worden gecontroleerd. Voor deze fase ligt een losse muur met voet boven het terrein, en wordt verwijderd vóór beweging van de pinnen onder die voet. De wand steekt niet door een te smalle pinnaad en kan de onderliggende kop niet blokkeren.
 
@@ -92,5 +92,5 @@ De eigenaar kan de volgende richting kiezen op basis van printspreiding, merkbar
 
 - Volledige bronnen en gebruiksinstructies staan naast de geleverde STL's in `owner-print-tests/`.
 - Compacte CAD: tien gesloten lichamen; 305 nominale montagestanden zonder volumetrische botsing; verkeerde draairichting levert botsing als negatieve controle. De geometriecontrole meet geen wrijving.
-- De [onafhankelijke review](checks/research/independent-review.md) documenteert exacte STL-hashes, gebruikte slicer/profielen, wandpaden, laagondersteuning, bruggen en resterende onzekerheden. PrusaSlicer is een expliciete vergelijking, geen nagebootste Bambu Studio-validatie.
-- [XY-geometriescript](checks/research/xy_geometry.py), [timing/kostenscript](checks/hybrid_timing_cost.py) en [vlak/doorsnedebron](checks/playable_envelope.py) behouden aannames en reproduceerbare resultaten.
+- De [onafhankelijke review](research/independent-review.md) documenteert exacte STL-hashes, gebruikte slicer/profielen, wandpaden, laagondersteuning, bruggen en resterende onzekerheden. PrusaSlicer is een expliciete vergelijking, geen nagebootste Bambu Studio-validatie.
+- [XY-geometriescript](research/xy_geometry.py), [timing/kostenscript](hybrid_timing_cost.py) en [vlak/doorsnedebron](playable_envelope.py) behouden aannames en reproduceerbare resultaten.

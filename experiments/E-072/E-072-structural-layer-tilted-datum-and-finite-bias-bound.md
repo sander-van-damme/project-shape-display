@@ -14,7 +14,7 @@ memory or every possible datum arrangement. Stop refining these local guides;
 no FEA or print is justified for them.
 
 Input main `33cef17`. Reproduce with
-`python3 experiments/E-072/checks/tilted_datum.py`; `--all` emits
+`python3 experiments/E-072/tilted_datum.py`; `--all` emits
 48 scenarios and collision pairs. Standard library, deterministic rigid geometry
 and beam calculations; units mm and N. No physical measurements, process priors,
 random sampling, yield estimate or hardware acceptance.

@@ -13,7 +13,7 @@ assumed self-holding pump, **not all peristaltic machines**. No selection, fabri
 purchase or seal-coefficient fitting.
 
 Input main `e3f052f`. Replay:
-`python3 experiments/E-157/checks/occlusion.py`.
+`python3 experiments/E-157/occlusion.py`.
 Evidence: exact connection intervals, generated radial-gap section, conservation,
 analytical dynamics and deterministic bounds. Self-review; no complete CAD/contact
 solution, calibrated tubing/FDM prior or measurement. JSON is disposable. Downward

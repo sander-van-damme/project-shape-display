@@ -13,7 +13,7 @@ single-plane routing does not fit the parallelism its timing requires. This is
 new conditional motion topology, not a selected architecture or print proposal.
 
 Input main `05c5d0e`. Reproduce:
-`python3 experiments/E-247/checks/screen.py` (stdlib, stdout only).
+`python3 experiments/E-247/screen.py` (stdlib, stdout only).
 Evidence: **ideal state replay, analytical geometry and scenario calculations;
 self-review**. All numerical hardware inputs are labelled assumptions; no CAD,
 contact simulation, sourced prices, calibrated process distributions or physical

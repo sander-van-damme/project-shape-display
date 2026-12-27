@@ -15,7 +15,7 @@ qualification. No fabrication is justified by this screen.
 
 Input main `4118863`; E-064's previously allocated empty scaffold was recovered
 from the abandoned pressure task. Reproduce with Python 3 and NumPy:
-`python experiments/E-064/checks/pressure_cell.py --all`.
+`python experiments/E-064/pressure_cell.py --all`.
 JSON output is reproducible and not retained. Source records exhaustive grids,
 rejection reasons, inverse generator and numerical checks. No random sampling,
 measured process priors, FEA, yield or fatigue-life estimate is claimed.

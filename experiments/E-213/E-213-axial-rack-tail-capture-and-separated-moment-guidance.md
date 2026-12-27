@@ -17,7 +17,7 @@ Input main `f22e1a8`; LAB-340. Evidence: generated convex prisms, exact axis swe
 prescribed rocking samples, rigid contact limits, elastic and timing scenarios;
 **self-review only**. No measured process priors, priced BOM, fabrication or
 hardware qualification. Run `OPENBLAS_NUM_THREADS=1 python
-experiments/E-213/checks/tail.py` (Python/NumPy). E-212/E-208 provide
+experiments/E-213/tail.py` (Python/NumPy). E-212/E-208 provide
 rack/frame geometry and collision predicates. JSON is disposable. This is
 functional recombination, not new fundamental physics or broad search saturation.
 E-124/E-125 already expose remote guide-play and retained-cup failures; new

@@ -8,7 +8,7 @@ ROOT=Path(__file__).resolve().parents[3]
 def source(name, path):
     s=importlib.util.spec_from_file_location(name,ROOT/path);m=importlib.util.module_from_spec(s);s.loader.exec_module(m);return m
 des=source('des007','designs/DES-007-radial-pinch-belt-row-head/analysis/system.py')
-mask=source('mask083','experiments/E-083/checks/bank_schedule.py')
+mask=source('mask083','experiments/E-083/bank_schedule.py')
 
 def move(d,v=150,a=1500):
     d=abs(d)

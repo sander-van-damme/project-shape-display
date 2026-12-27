@@ -17,7 +17,7 @@ Input main `6e0c268`; LAB-337. Evidence: local quasistatic elastic/contact
 simulation, deterministic dimensional bounds and self-review. No physical
 measurement, calibrated manufacturing distribution, material qualification,
 independent reviewer, purchase or fabrication. Reproduce with Python, NumPy and
-SciPy using `OPENBLAS_NUM_THREADS=1 python experiments/E-210/checks/contact.py`.
+SciPy using `OPENBLAS_NUM_THREADS=1 python experiments/E-210/contact.py`.
 Generated JSON is disposable. Tested numerical package versions: NumPy 2.5.4,
 SciPy 1.18.1; dependencies were installed only in run scratch.
 

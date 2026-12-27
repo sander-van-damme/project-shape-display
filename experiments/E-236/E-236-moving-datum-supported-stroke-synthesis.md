@@ -15,7 +15,7 @@ drive allocation gives $503, without qualified force, transmission or arrest.
 No machine, local mechanism, print or procurement is selected.
 
 Input main `ea72022`. Reproduce with
-`python3 experiments/E-236/checks/screen.py` (stdlib, stdout only;
+`python3 experiments/E-236/screen.py` (stdlib, stdout only;
 imports E-229/E-228). Evidence: **exhaustive finite synthesis, ideal support
 replay and calculations under explicitly assumed physical bounds; self-review**.
 No CAD, contact simulation, sourced prices/process priors or physical measurements.

@@ -15,7 +15,7 @@ A-015–A-023 define causal machines and their missing implementation evidence;
 this result supplies the shared calculations and compact comparative landscape.
 
 Input main `81c72cd`; Python standard library:
-`python3 experiments/E-063/checks/landscape.py`.
+`python3 experiments/E-063/landscape.py`.
 Use `--all` for full generated populations/rejection reasons. JSON is reproducible
 and not retained. Deterministic exhaustive grids, no random seed or invented
 yield probabilities. Sources were accessed 2026-10-08. Evidence is literature,

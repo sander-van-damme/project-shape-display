@@ -14,7 +14,7 @@ the bounded A-022 access/guide campaign with no supported machine survivor; it
 does not disprove binary structural memory or every shared-frame implementation.
 
 Input main `8ae6d06`. Run
-`python3 experiments/E-073/checks/slotted_frame.py`.
+`python3 experiments/E-073/slotted_frame.py`.
 Standard-library constructive boxes, exact straight sweeps, and a piecewise
 Euler–Bernoulli beam calculation; units mm/N. No sourced process prior, random
 sampling, physical measurement, finite-element solution or qualified CAD.

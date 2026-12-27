@@ -14,7 +14,7 @@ travel**, including engagement and adverse manufacturing/alignment errors. A
 schedules, not manufacturing capability or a selected machine. The old $441.40
 allocation also owes a roughly 1.30-kN shared drive and local arrest.
 
-Input main `12e3063`. Reproduce: `python3 experiments/E-237/checks/screen.py`.
+Input main `12e3063`. Reproduce: `python3 experiments/E-237/screen.py`.
 Evidence: **architecture construction at state/kinematic level, exhaustive finite
 mask replay and calculations with labelled assumptions; self-review**. No finite
 CAD, measured friction, process priors, sourced prices, force-rated hardware or

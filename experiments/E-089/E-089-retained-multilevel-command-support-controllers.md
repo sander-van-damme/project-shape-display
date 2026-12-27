@@ -14,7 +14,7 @@ remain. This is a conditional workload advantage, **not** a physical decoder,
 30-s machine, manufacturing yield or affordable purchased channel.
 
 Input main `a8fcb78`. Reproduce with
-`python3 experiments/E-089/checks/retained_controller.py`;
+`python3 experiments/E-089/retained_controller.py`;
 `--trace` emits the mixed `(2,0,1) → (0,2,1)` support history. Deterministic
 standard-library coordinate synthesis, discrete support replay and a separate
 one-dimensional slot calculation; no randomness, contact solver, CAD, measured

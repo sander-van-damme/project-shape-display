@@ -1,0 +1,30 @@
+{
+  "baseline": "b403d801ad346805fb8e5bcb14ca7ff7d7742922",
+  "scope": "Path and documentation migration only. Original evidence hashes retained. No CAD or print requalification.",
+  "paths": {
+    "experiments/E-297/drawings.py": {
+      "original": "282f6ef801462ab2aa440b60edc8d90be8989ac5071937a98ab9c8650e0e09f7",
+      "relocated": "ec13d181d88536fef678729f871e407a6099ceedee7832353e3cdb0aaa46b857"
+    },
+    "experiments/E-297/cad/generate.py": {
+      "original": "8e578fbeaf1f003d32a789253a4df19da2ecb4d11908c73c81b5cd8d7951df78",
+      "relocated": "3fcaa266ff65efb0296f9c93085adc53df7749fd3b1b89c01972d8a5ffa83b39"
+    },
+    "owner-print-tests/2026-10-16-two-half-clutch-fit/layout.json": {
+      "original": "f961fe9ea413ae465a594542c91fa45764082fd81ded7e1ecbcf8b50f6127b74",
+      "relocated": "de93f8e099d3fbefd66b1e50b04de11ef84997bb42b37a2709bc91e33aff02e5"
+    },
+    "owner-print-tests/2026-10-16-two-half-clutch-matrix/layout.json": {
+      "original": "e433f858d43a9d52014a5ecd25a69818bee856dbb75100b4abb9f5e8cdf5dd6f",
+      "relocated": "bb49b74fa48d58795308aa273b59e9c88f116bda678c289c9ab44541018dbddc"
+    },
+    "owner-print-tests/2026-10-16-two-half-clutch-fit/test.md": {
+      "original": "fc8179aba54dfd05a4d166b516506f47d984084d0a6b64c46df90f1aafe93238",
+      "relocated": "5fb9e6f42c820caacf989e092e440c4ee58f2a357b8d0c011b2a650466be6cf8"
+    },
+    "owner-print-tests/2026-10-16-two-half-clutch-matrix/test.md": {
+      "original": "76fea6464e1b66116183736868504bf639963157471da0e64eab607445923652",
+      "relocated": "e66730dd9dfa62f2b86f79d7603a611638643c9d566239e46c1959661ed2a251"
+    }
+  }
+}

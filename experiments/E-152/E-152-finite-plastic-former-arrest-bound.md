@@ -13,7 +13,7 @@ This is stronger than E-151's 5.435-N mean-loss calculation. The nominal 12.5-N 
 neither fails 10 N nor establishes holding. These loads remain scenarios, not product
 requirements; **do not reject plastic memory generally or claim a selected machine**.
 
-Input main `8411e9f`; reproduce `python3 experiments/E-152/checks/former.py`
+Input main `8411e9f`; reproduce `python3 experiments/E-152/former.py`
 (Python standard library, ~4 s; emitted JSON is disposable). Evidence: analytical
 counterexample, generated finite wall/strip coordinates and constitutive quadrature;
 self-review. **No contact-force solution, time integration, parked-state simulation,

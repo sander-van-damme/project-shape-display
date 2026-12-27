@@ -18,7 +18,7 @@ Input main `89404eb`. Analytical interval optimization and rigid equilibrium;
 no measurements, calibrated manufacturing priors, compliant contact solution,
 or complete mechanism implementation. This is parameter/contact-placement
 comparison within A-013, not a new architecture. Run:
-`python3 experiments/E-057/checks/pad_bound.py`.
+`python3 experiments/E-057/pad_bound.py`.
 
 ## Geometry and optimum
 

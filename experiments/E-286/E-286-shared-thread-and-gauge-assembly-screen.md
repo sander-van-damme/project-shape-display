@@ -7,7 +7,7 @@ builds-on: [E-285, E-277, E-279, E-280]
 
 **Park the separate hand-fed station; retain installed run-in and separate bottom
 thrust as conditional controls.** Neither qualifies support, process yield, torque,
-speed or repair. `experiments/E-286/checks/E-286.py` preserves observation
+speed or repair. `experiments/E-286/E-286.py` preserves observation
 cases, force windows, labor/startup replays and service-access bounds. Evidence is
 self-reviewed analytical identities and allocated operations, not contact simulation
 or hardware measurements. 

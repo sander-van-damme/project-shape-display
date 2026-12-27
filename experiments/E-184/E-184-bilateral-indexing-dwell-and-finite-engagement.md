@@ -11,7 +11,7 @@ and its clearance/backlash tradeoff. Nominal geometry admits overlap; coherent
 errors can erase it. Even a perfect dwell lock grounds output torque without
 stopping the input from initiating another index. No machine or fabrication selected.
 
-Input main `465513f`. Reproduce: `python3 experiments/E-184/checks/indexing.py`.
+Input main `465513f`. Reproduce: `python3 experiments/E-184/indexing.py`.
 Evidence: finite circular-pin/straight-slot sections, parked contact normals,
 analytical energy bounds and deterministic synthesis. Self-review only. No complete
 relieved locking-disk geometry, contact dynamics, process calibration, physical

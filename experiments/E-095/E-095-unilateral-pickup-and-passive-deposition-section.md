@@ -15,7 +15,7 @@ need for a physically settable load-bearing stop. No complete machine survives
 yet. E-094's timing is not improved by silently deleting its proof allowances.
 
 Input main `f057b4d`. Reproduce
-`python3 experiments/E-095/checks/pickup_contact.py`.
+`python3 experiments/E-095/pickup_contact.py`.
 Evidence: generated planar rectangles, contact-state calculation and deterministic
 error corners; rigid quasistatic gravity only. No measured X1C prior, contact
 strength, dynamic separation, load-bearing setter, 3D assembly or hardware test.

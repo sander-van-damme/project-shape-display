@@ -12,7 +12,7 @@ Prewritten targets do not provide old-height release. The screened stop memories
 also add substantial programming, load-contact and routing burdens. No CAD or print.
 
 Input main `063fa 01`. Reproduce:
-`python 3 experiments/E-232/checks/screen.py` (stdlib, stdout only).
+`python 3 experiments/E-232/screen.py` (stdlib, stdout only).
 Evidence: **architecture hypotheses, ideal replay and bounded calculations;
 self-review**. No measurements, sourced prices, calibrated X 1C distributions,
 contact simulation or constructed routing. Non-product numbers are assumptions.

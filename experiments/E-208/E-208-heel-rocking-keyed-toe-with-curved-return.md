@@ -15,7 +15,7 @@ This is a changed release topology, not a new fundamental operating principle,
 complete writer, reliability pass or architecture selection.
 
 Input main `88c44f5`; LAB-335. Reproduce with
-`OPENBLAS_NUM_THREADS=1 python3 experiments/E-208/checks/rocking.py`
+`OPENBLAS_NUM_THREADS=1 python3 experiments/E-208/rocking.py`
 (Python + NumPy; imports E-207/E-166). Evidence: finite extruded polygons,
 constrained planar rod equilibria, analytical key bounds and self-review.
 No physical measurements, calibrated process distribution, independent review,

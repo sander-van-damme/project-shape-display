@@ -15,7 +15,7 @@ follows. This is a new reciprocal interference / loaded-bearing discriminator
 within the E-167/E-168 topology, not discovery of a new mechanism family.
 
 Input main `7ef15a1`; LAB-276. Run:
-`python3 experiments/E-169/checks/bearing.py`.
+`python3 experiments/E-169/bearing.py`.
 Standard library, deterministic enumeration and exact geometry/contact integrals;
 JSON is disposable. Evidence: rigid geometry, explicit bounded scenarios,
 ideal elastic foundation calculation and self-review. No calibrated material or

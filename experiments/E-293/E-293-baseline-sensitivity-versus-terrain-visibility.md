@@ -8,7 +8,7 @@ builds-on: [E-292, E-291]
 **Geometric/direct-image calculations, not measured accuracy.** A diagonal90-mm
 pair retains a useful clear patch at12.7-mm pitch with~.5-mm projector bins;
 finite-camera and reference models do not establish a working reader.
-Reproduce with `python3 experiments/E-293/checks/E-293.py`,
+Reproduce with `python3 experiments/E-293/E-293.py`,
 `E-293-camera.py` and `E-293-reference.py` in that directory (NumPy).
 
 ## Geometry and independent checks
@@ -131,7 +131,7 @@ separate diagnostic. No new print; E-281 remains optional and unperformed.
 
 ## Shared-reference identification and transported datum
 
-Run `python3 experiments/E-293/checks/E-293-reference.py` (NumPy).
+Run `python3 experiments/E-293/E-293-reference.py` (NumPy).
 **Algebraic identification and bounded endpoint scenarios, not image calibration.**
 Model the rectified disparity as `d(z)=b/(D-z)+a`, adding one common angular
 offset a to the earlier baseline b and height origin D. Grant known reference

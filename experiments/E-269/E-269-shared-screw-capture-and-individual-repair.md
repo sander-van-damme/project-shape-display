@@ -11,8 +11,8 @@ fixed downward load paths. Fine-pitch optical cutouts disconnect retaining patch
 full-span frame ribs block a required raised-target stereo view. An opaque frame is a control,
 not a qualified machine or reader. No print, purchase or selected head; E-263 remains retired.
 
-From the repository root run `python3 experiments/E-269/checks/capture.py --check`
-and `python3 experiments/E-269/checks/frame.py --check`; omit flags for scenarios.
+From the repository root run `python3 experiments/E-269/capture.py --check`
+and `python3 experiments/E-269/frame.py --check`; omit flags for scenarios.
 Python + numpy. Evidence:
 **bounded geometry, ideal service replay and linear statics**, self-reviewed; no process
 measurements, force rating, safe speed, reliability or manufacturing qualification.

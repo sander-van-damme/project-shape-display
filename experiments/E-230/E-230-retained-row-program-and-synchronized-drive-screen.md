@@ -15,7 +15,7 @@ common plane at their old heights, then retire them onto resident supports at
 target heights during descent. The ideal replay below establishes this alternative
 without an old-height capture array; safe membership writing remains unresolved.
 
-Input main `15cf99c`. Run `python3 experiments/E-230/checks/screen.py`.
+Input main `15cf99c`. Run `python3 experiments/E-230/screen.py`.
 Evidence: **architecture hypotheses, ideal state replay and bounded calculations;
 self-review**. All non-product numbers are unqualified assumptions: prices,
 motion, load, mass, material, errors and proof times. No sourced prices/process

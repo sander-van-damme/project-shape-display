@@ -1,0 +1,1 @@
+{"summary": "A gantry writes binary latches. A second pass reads their state and retries missed changes."}

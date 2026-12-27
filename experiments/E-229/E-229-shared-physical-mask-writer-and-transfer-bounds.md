@@ -13,7 +13,7 @@ Next change the transaction: **retain one signed-displacement program per row
 and decode it through all six strokes**, rather than rewriting each pulse mask.
 This is a hypothesis, not a selected machine.
 
-Input main `adcb870`. Run `python3 experiments/E-229/checks/screen.py`.
+Input main `adcb870`. Run `python3 experiments/E-229/screen.py`.
 Evidence: **architecture hypotheses, ideal state replay and bounded calculations;
 self-review**. All non-product numerical inputs are assumptions, including
 prices, motion, force, errors and proof time. No CAD, process prior, measurements,

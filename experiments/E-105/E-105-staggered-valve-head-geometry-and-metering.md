@@ -15,7 +15,7 @@ budget and 2-ms response; .3/.5-mm budgets survive this timing calculation.
 None is a product accuracy requirement or qualified control capability.
 
 Input main `d063b8f`. Replay:
-`python3 experiments/E-105/checks/finite_head.py`.
+`python3 experiments/E-105/finite_head.py`.
 Evidence: generated primitive solids, deterministic reduced physics/control
 calculations and self-review. No CAD kernel/contact dynamics, purchased actuator,
 calibrated fluid, manufacturing distribution, independent review or measurement.

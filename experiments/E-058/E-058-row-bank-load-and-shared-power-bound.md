@@ -13,7 +13,7 @@ move every cell against 10 N: doing so changes the product workload.
 
 Input main `0ca5c32`. Analytical necessary-condition screen, not motor selection,
 contact simulation, measured friction or hardware qualification. Reproduce with
-`python3 experiments/E-058/checks/power_bound.py`.
+`python3 experiments/E-058/power_bound.py`.
 This extends one architecture's system model, not topology search. No printing.
 
 ## Model and bounded uncertainty

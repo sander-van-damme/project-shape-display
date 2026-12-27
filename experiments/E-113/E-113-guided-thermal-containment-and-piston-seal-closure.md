@@ -12,7 +12,7 @@ establishes a repeated process or cost advantage over a dry mechanical stop.
 This excludes the studied implementations, not thermal support in general.
 No thermal optimization, fabrication or procurement follows.
 
-Reproduce: `python3 experiments/E-113/checks/containment.py`.
+Reproduce: `python3 experiments/E-113/containment.py`.
 Two topologies; deterministic bounds, no random seed. Units: mm, N, MPa, s.
 Evidence: analytical geometry, reduced quasistatic calculations and sources;
 no measurements, nonlinear film/contact solution or hardware qualification.

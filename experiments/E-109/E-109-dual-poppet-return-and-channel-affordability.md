@@ -15,7 +15,7 @@ principles or all possible cheap actuators. E-108's conditional schedule remains
 useful; it is not a machine survivor.
 
 Input main `a9320a0`. Replay:
-`python3 experiments/E-109/checks/dual_poppet.py`.
+`python3 experiments/E-109/dual_poppet.py`.
 Evidence: finite primitive-solid subset, analytical force/volume accounting,
 81 explicit parameter scenarios, supplier specifications/prices and self-review.
 No contact dynamics, complete CAD, calibrated manufacturing, measurement or

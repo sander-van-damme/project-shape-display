@@ -14,7 +14,7 @@ rigid-completion mechanism; it does not establish safe capture, settling or
 withdrawal. No architecture, material property or fabrication is qualified.
 
 Input main `6a8842c`. Reproduce with
-`python3 experiments/E-086/checks/compliant_fork.py`;
+`python3 experiments/E-086/compliant_fork.py`;
 optional `--svg PATH` exports nominal fork solids in x–z. Standard-library finite
 box intersections, deterministic map replay, interval corners, beam-energy
 calculations and itinerary accounting. All dimensions, uncertainties, mechanical

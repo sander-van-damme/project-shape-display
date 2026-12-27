@@ -13,7 +13,7 @@ an amplitude-only threshold is insufficient. These counts are chosen scenarios,
 not process yield, field-solver results or fabricated switching evidence.
 
 Input main `bc4126d`; reproduce with
-`python3 experiments/E-074/checks/flag_barrier.py`.
+`python3 experiments/E-074/flag_barrier.py`.
 The complete population, bounds and rejection windows are emitted. Deterministic
 standard-library scalar optimization, 100 golden-section iterations; no random
 seed. Source is retained; generated output is not.

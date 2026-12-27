@@ -17,7 +17,7 @@ solid-length exchange, not another roller angle, brake size or dog tolerance swe
 Input main `6855760`. Reproduce:
 
 ```
-python3 experiments/E-129/checks/no_back.py
+python3 experiments/E-129/no_back.py
 ```
 
 Python 3 + NumPy; imports E-128/E-127. Disposable JSON: 81 seated-force scenarios,

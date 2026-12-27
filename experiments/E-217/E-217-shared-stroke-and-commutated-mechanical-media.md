@@ -12,7 +12,7 @@ remove those bits but exchange them for gates, contact acceleration and scan
 length. Neither supplies a competitive complete E-216 row-head machine.
 Rejection is scoped to these couplings.
 
-Input main `12024b9`. Run `python3 experiments/E-217/checks/programming.py`
+Input main `12024b9`. Run `python3 experiments/E-217/programming.py`
 (standard library; imports E-216; stdout only). Evidence: **mechanism hypotheses,
 logical replay and calculations using assumed bounds; self-review only**.
 No CAD, measurements, quotes, process distributions or physical qualification.

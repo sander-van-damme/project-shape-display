@@ -3,7 +3,7 @@
 **Status:** DEFERRED — 25 oktober 2026: het huidige eigenaarsverzoek geeft voorrang aan het [minimale schroefframe en de buurgeleidingsproef](../2026-10-25-minimal-friction-screw-frame/test.md). Bestaande CAD, slicercontrole en resultaten blijven behouden; dit is geen nieuwe mechanische afkeur.
 **Prioriteit:** geen; het eerdere printaanbod is geparkeerd om binnen maximaal drie READY-printjobs te blijven. Geen vervolgwerk ingepland.
 **Datum:** 17 oktober 2026  
-**Technische bron:** [E-299 ontwerpkeuzes](../../experiments/E-299/checks/design-report.md), voortbouwend op de volledige fysieke E-298-feedback. Bestaande proeven en resultaten zijn ongewijzigd.
+**Technische bron:** [E-299 ontwerpkeuzes](../../experiments/E-299/design-report.md), voortbouwend op de volledige fysieke E-298-feedback. Bestaande proeven en resultaten zijn ongewijzigd.
 
 ## 1. Wat deze ene proef beslist
 
@@ -21,7 +21,7 @@ Open **[two-cell-selector.3mf](two-cell-selector.3mf) als project**. Bambu Lab X
 
 **18 printobjecten, na het losmaken 19 mechanische onderdelen:** twee framehelften, één rijselector, twee kolomselectors, vier identieke rotoren, twee inputassen, één draaisleutel, één grote U-rijhouder, twee grote kolomhouders, twee pinnen en één printframe met twee schroeven. Het printframe wordt afval; de houders blijven nodig bij het testen.
 
-![Plaatkaart](../../experiments/E-299/checks/drawings/plate-map.png)
+![Plaatkaart](../../experiments/E-299/drawings/plate-map.png)
 
 Leg identieke rotoren en gelijke kolomdelen per soort bij elkaar. De nummers op de kaart komen overeen met de objectnamen in Bambu Studio; de miniatuurrotoren zelf hebben geen opgedrukte cijfers.
 
@@ -40,7 +40,7 @@ Oriëntatie: framehelften op hun vlakke deelvlak, de rijselector op haar brede r
 
 ## 4. Montage — inleggen, dan sluiten
 
-![Samenstelling en open frame](../../experiments/E-299/checks/drawings/assembly.png)
+![Samenstelling en open frame](../../experiments/E-299/drawings/assembly.png)
 
 **A = links, B = rechts**, gezien vanaf de framezijde met de twee afzonderlijke kolombedientabs. Houd die kant bij de hele test als voorkant.
 

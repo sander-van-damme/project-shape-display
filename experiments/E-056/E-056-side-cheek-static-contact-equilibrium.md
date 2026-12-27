@@ -20,7 +20,7 @@ replace restraint during unloaded travel. No fabrication is justified.
 Input main `79ebcd1`. Analytical rigid unilateral contact, deterministic bounded
 scenarios; no physical measurements, process priors, dynamic/contact simulation
 or independent external review. Run:
-`python3 experiments/E-056/checks/contact_equilibrium.py`.
+`python3 experiments/E-056/contact_equilibrium.py`.
 
 ## Contact reconstruction and force balance
 

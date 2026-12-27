@@ -14,7 +14,7 @@ bounded rectangular aperture and discrete-transition calculation, not a complete
 cam selector, contact simulation, printable CAD or physical evidence.
 
 Input main `d81222c`. Reproduce:
-`python3 experiments/E-076/checks/shutter_gate.py`.
+`python3 experiments/E-076/shutter_gate.py`.
 Standard library, deterministic exhaustive enumeration, no seed. Full survivor
 population and failure witnesses are emitted; generated output is not retained.
 

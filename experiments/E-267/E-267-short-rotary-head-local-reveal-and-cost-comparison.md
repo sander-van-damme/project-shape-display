@@ -5,7 +5,7 @@ builds-on: [E-266]
 
 # Reusing fewer rotary channels on one XY head
 
-Reproduce `python3 experiments/E-267/checks/screen.py` (`--check`
+Reproduce `python3 experiments/E-267/screen.py` (`--check`
 for controls). **Retain16 outputs/coarse pitch as a lower-cost demonstrator
 comparator**, not a fast full-map product or qualified machine.
 Evidence: executable scheduling/calculation, catalog inputs and cost allocations;

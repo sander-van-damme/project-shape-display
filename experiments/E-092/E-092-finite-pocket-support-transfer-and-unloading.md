@@ -16,7 +16,7 @@ compensated query plus retained selection or a separate stationary reader dwell.
 An energy cam driven directly from instantaneous equality is not a complete path.
 
 Input main `24f9ee4`. Reproduce with
-`python3 experiments/E-092/checks/support_transfer.py`.
+`python3 experiments/E-092/support_transfer.py`.
 Evidence: deterministic finite rectangle sweeps, quasistatic spring/contact
 calculation, interval synthesis and E-090 polygon counterexamples. No measured
 process priors, yield, dynamic simulation, manufactured parts or physical

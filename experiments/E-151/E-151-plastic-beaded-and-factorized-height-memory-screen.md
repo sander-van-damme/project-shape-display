@@ -10,7 +10,7 @@ forming through a stationary guide for a finite-path discriminator.** Irreversib
 material work changes E-133's elastic-front physics, but hysteresis proves neither
 static hold nor input-loss arrest. No machine, material or print selected.
 
-Input main `09022de`. Run `python3 experiments/E-151/checks/memory.py`
+Input main `09022de`. Run `python3 experiments/E-151/memory.py`
 (standard library, about 5 s; JSON disposable). Evidence: sourced analogies,
 constitutive calculation, algebraic counterexamples and bounded scenarios;
 self-review. No complete CAD, contact dynamics, calibrated X1C prior, measurements,

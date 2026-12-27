@@ -17,7 +17,7 @@ No machine, timing/cost survivor, fabrication or purchase is admitted.
 Input main `b8843b9`. Reproduce:
 
 ```
-python3 experiments/E-124/checks/capture.py
+python3 experiments/E-124/capture.py
 ```
 
 Evidence: deterministic generated box solids, continuous axis sweeps, finite

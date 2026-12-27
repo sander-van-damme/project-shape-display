@@ -14,7 +14,7 @@ an unchanged neighboring guide. These are distinct failures; neither is repaired
 by making the deployed links stiffer. No machine or fabrication is selected.
 
 Input main `8884b78`. Reproduce with standard-library Python:
-`python3 experiments/E-134/checks/front.py`.
+`python3 experiments/E-134/front.py`.
 Evidence: constructed rigid-link coordinates, finite circular stop contacts,
 slot/arm/guide geometry, exact potential and force balance, deterministic bounds.
 No full assembly CAD, dynamics, contact-stress solution, process calibration,

@@ -17,7 +17,7 @@ different, costly control rather than an automatic fallback.
 Input main `71e1e36`. Reproduce with standard-library Python:
 
 ```
-python3 experiments/E-193/checks/portal.py
+python3 experiments/E-193/portal.py
 ```
 
 Evidence: finite solid envelopes, annular material clipping, continuous rigid

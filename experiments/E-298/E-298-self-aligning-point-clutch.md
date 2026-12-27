@@ -21,9 +21,9 @@ De nieuwe hellingen kosten rechte flank: nominale overlap **0,48 mm** voor A, **
 
 - [Test A — 18 delen, drie vormen en identieke herhalingen](../../owner-print-tests/2026-10-16-self-aligning-point-fit/test.md), [X1C-project](../../owner-print-tests/2026-10-16-self-aligning-point-fit/point-fit.3mf).
 - [Test B — 37 delen, geïntegreerde 2×2](../../owner-print-tests/2026-10-16-self-aligning-point-matrix/test.md), [X1C-project](../../owner-print-tests/2026-10-16-self-aligning-point-matrix/point-matrix.3mf). **DEFERRED** tot kansrijke fysieke A-uitkomst; bestand vooraf concreet voorbereid.
-- [Technisch verslag](checks/design-report.md), [contactberekening](checks/contact-analysis.md), [onafhankelijke review](checks/review.md).
-- [Parametrische CAD, maatvoering en montage](checks/cad/cad-guide.md), [generator](checks/cad/generate.py), [printbaarheid en echte slicercontrole](checks/printability.md).
-- [Printbare instructies en resultaatformulieren](checks/print-and-assembly.pdf), [pakketcontrole](checks/validation/delivery-integrity.json).
+- [Technisch verslag](design-report.md), [contactberekening](contact-analysis.md), [onafhankelijke review](review.md).
+- [Parametrische CAD, maatvoering en montage](cad/cad-guide.md), [generator](cad/generate.py), [printbaarheid en echte slicercontrole](printability.md).
+- [Printbare instructies en resultaatformulieren](print-and-assembly.pdf), [pakketcontrole](validation/delivery-integrity.json).
 
 De hoofdproef houdt alle vier inputs stil met een verwijderbare reactiehulp en sluit meerdere koppelingen met verschillende outputfases via dezelfde staven. Handmatig fasezoeken telt niet als zelfuitlijning. De toegestane pinverplaatsing wordt vóór/na selecteren geregistreerd: bij 3-mm lead is 30° schroefrotatie 0,25 mm. Daarna worden volledige zetting, beide koppeldraairichtingen, beide terugtrekroutes en niet-geselecteerde buren afzonderlijk gecontroleerd.
 

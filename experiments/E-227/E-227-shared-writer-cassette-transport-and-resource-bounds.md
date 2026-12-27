@@ -16,7 +16,7 @@ not a feasible machine. A finite-buffer FIFO replay first meets 30 s at a
 sampled allocation. No sourced BOM, complete routed assembly or hardware pass.
 
 Input main `0145b15`. Reproduce:
-`python3 experiments/E-227/checks/transport.py`.
+`python3 experiments/E-227/transport.py`.
 Evidence: **constructed transport topology, finite interval calculations,
 resource bounds and discrete-event simulation with explicitly assumed timings
 and cost allocations**. No calibration, physical measurements or independent

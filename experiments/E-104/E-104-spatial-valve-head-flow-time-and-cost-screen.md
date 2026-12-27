@@ -14,7 +14,7 @@ split envelope; a shared 20% speed loss makes it 32.266 s. No actual actuator,
 pump, seal, reader, affordable channel or hardware performance is established.
 
 Input main `de049d3`. Replay:
-`python3 experiments/E-104/checks/valve_head_screen.py`.
+`python3 experiments/E-104/valve_head_screen.py`.
 Evidence: deterministic conservation/timing model, exact ideal flow events,
 inverse budgets and self-review. No stochastic priors, sourced component data,
 CAD/contact/CFD, calibration or physical measurement. Numerical design and error

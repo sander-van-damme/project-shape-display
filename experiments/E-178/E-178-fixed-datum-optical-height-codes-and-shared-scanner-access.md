@@ -13,7 +13,7 @@ E-176's 320 setters, its pickup-state proofs or their access problem. No complet
 architecture, price advantage, printing or purchase is accepted.
 
 Input main `cb58cd1`; LAB-291. Reproduce with
-`python3 experiments/E-178/checks/readback.py` (standard library;
+`python3 experiments/E-178/readback.py` (standard library;
 JSON disposable). Evidence: ideal specular rays through finite apertures and
 opaque solids, exhaustive binary-code faults, analytical error and motion bounds;
 self-review only. No optical render, diffraction/contrast model, fabricated marks,

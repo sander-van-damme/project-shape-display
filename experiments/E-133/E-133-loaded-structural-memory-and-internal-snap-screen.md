@@ -13,7 +13,7 @@ not a survivor: endpoint compatibility supplies neither a loaded barrier nor a
 controlled transition. No architecture, material, printing or purchasing is selected.
 
 Input main `023e0e9`. Reproduce with Python standard library:
-`python3 experiments/E-133/checks/structural.py`.
+`python3 experiments/E-133/structural.py`.
 Evidence: primary-source analogies, exact elastic-truss energy calculations,
 finite spoke coordinates/envelope bounds, bounded sensitivity and abstract
 support-state replay. No shell FEA, contact dynamics, complete CAD, calibrated

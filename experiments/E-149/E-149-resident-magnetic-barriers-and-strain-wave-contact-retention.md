@@ -14,7 +14,7 @@ local isolation. The screw control retains friction/speed/routing failures.
 No machine, printing or purchase selected; no whole physical principle rejected.
 
 Input main `2282b42`; LAB-249. Reproduce with Python + NumPy:
-`OPENBLAS_NUM_THREADS=1 python3 experiments/E-149/checks/retention.py`.
+`OPENBLAS_NUM_THREADS=1 python3 experiments/E-149/retention.py`.
 JSON is disposable. Evidence: sourced principles, fixed-magnetization field
 calculation, conservative board bounds, generated runner/contact envelopes,
 prescribed-ellipse Coulomb quadrature and analytical limits. Self-review only;

@@ -15,7 +15,7 @@ Stop this embodiment before writer routing, powered-pawl comparison or machine
 economics. This is a scoped negative result, not rejection of all dog couplings.
 
 Input main `f8fa8f8`. Reproduce:
-`python3 experiments/E-118/checks/dog_disconnect.py`.
+`python3 experiments/E-118/dog_disconnect.py`.
 Standard-library finite boxes, slot planes, continuous translation events and
 quasistatic planar contact calculations. No random seed, sourced process prior,
 measurement, dynamics, CAD release or hardware qualification. Dimensions,

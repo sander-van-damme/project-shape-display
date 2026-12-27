@@ -16,7 +16,7 @@ themselves close input arrest. No architecture is selected.
 Input main `679617b`. Reproduce with Python standard library:
 
 ```
-python3 experiments/E-131/checks/grounded.py
+python3 experiments/E-131/grounded.py
 ```
 
 Evidence: sourced principles, analytical bounds and a finite rigid prism/shoe

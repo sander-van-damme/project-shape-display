@@ -18,7 +18,7 @@ by actual geometry, with materially changed terminals; not another foil section.
 Input main `41bd3f6`. Reproduce (Python 3 + NumPy; disposable JSON, optional SVG):
 
 ```
-OPENBLAS_NUM_THREADS=1 python3 experiments/E-195/checks/local_routes.py
+OPENBLAS_NUM_THREADS=1 python3 experiments/E-195/local_routes.py
 ```
 
 Evidence: finite curve/solid envelopes, a reduced quasi-static obstacle beam,

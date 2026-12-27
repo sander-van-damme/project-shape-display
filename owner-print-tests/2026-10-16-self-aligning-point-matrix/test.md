@@ -18,7 +18,7 @@ Deze proef behoudt de twee axiaal bewegende helften, rij omhoog / kolom omlaag, 
 
 [**point-matrix.3mf**](point-matrix.3mf) — één geconfigureerd X1 Carbon-project. **37 delen:** drie framedelen, vier gedeelde selectors, acht A/point48-rotoren, vier inputassen, vier integrale schroeven, vier pinnen, één handgreep, acht stopstukjes en één vierpuntsreactieplaat. Alle functionele draad zit werkelijk in de meshes. Het STEP-aanbod bevat de puntrotoren en andere CAD-onderdelen; de schroef/pin-STL's behouden de originele functionele draad.
 
-[Onderdelenkaart/manifest](layout.json) · [maatvoering en montage](../../experiments/E-298/checks/cad/cad-guide.md) · [gecontroleerde Bambu-instellingen, tijd en materiaal](bambu-settings.md).
+[Onderdelenkaart/manifest](layout.json) · [maatvoering en montage](../../experiments/E-298/cad/cad-guide.md) · [gecontroleerde Bambu-instellingen, tijd en materiaal](bambu-settings.md).
 
 **Slicerraming:** 6 uur 41 min 51 s totaal / 18,28 g PLA; modelprinttijd 6 uur 28 min 34 s.
 
@@ -28,7 +28,7 @@ Open als project en behoud instellingen en oriëntatie. Buitenframes liggen op d
 
 **Verder nodig:** enkele stukjes gewone tape voor de externe framevoegen, pen/liniaal, eventueel aanwezige schuifmaat en camera. Geen aanvullende hardware of aankopen.
 
-![Onderdelenkaart](../../experiments/E-298/checks/drawings/plate-matrix.png)
+![Onderdelenkaart](../../experiments/E-298/drawings/plate-matrix.png)
 
 ## 3. Montage
 

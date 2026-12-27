@@ -119,8 +119,8 @@ force capacity is calculated because those inputs are absent.
 Run from the repository root:
 
 ```sh
-python3 experiments/E-033/checks/a010_insert_gate_check.py
-openscad --export-format binstl -o /dev/null experiments/E-033/checks/a010_insert_gate.scad
+python3 experiments/E-033/a010_insert_gate_check.py
+openscad --export-format binstl -o /dev/null experiments/E-033/a010_insert_gate.scad
 ./repo check
 git diff --check
 ```

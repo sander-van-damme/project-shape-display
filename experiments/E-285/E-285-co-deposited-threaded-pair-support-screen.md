@@ -21,7 +21,7 @@ writer remain unchanged. Co-deposition does not construct those shared supports,
 qualify retention, or provide height verification. Screw phase/contact and
 finite-clearance deposition would still need checking before manufacture.
 
-`experiments/E-285/checks/E-285.py` calculates exact support-plane extrema
+`experiments/E-285/E-285.py` calculates exact support-plane extrema
 of the retained body corner and circular collar rim for a tilt toward the U's
 retained wall. The collar is below the journal and thread envelopes throughout
 0–90°; its socket does not remove the extremal rim. Thus these extrema do not

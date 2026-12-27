@@ -16,7 +16,7 @@ speed lower bounds. No selected architecture or justified print.
 
 Fetched input main `a51ae54` (engineering unchanged from `666efe6`; the new
 advice was assessed during integration). Reproduce:
-`python3 experiments/E-252/checks/screen.py` (stdlib; imports E-251).
+`python3 experiments/E-252/screen.py` (stdlib; imports E-251).
 Evidence: **mechanism hypothesis, ideal support replay, finite enumeration and
 calculations under explicitly labelled bounds**. Self-review, not independent
 validation. No finite head assembly, measured friction, FDM prior, circuit/BOM,

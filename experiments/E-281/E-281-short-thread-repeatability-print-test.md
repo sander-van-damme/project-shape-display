@@ -72,7 +72,7 @@ Z=.8 mm. Removing that chamfer restores the existing plain E-277 nut opening;
 no extra fit feature or support-cleanup duty was introduced. This scoped failure
 is preserved here; old generated meshes remain disposable scratch.
 
-Reproduce with `python3 experiments/E-281/checks/check.py --bosl2
+Reproduce with `python3 experiments/E-281/check.py --bosl2
 /path/to/BOSL2 --slicer /path/to/prusa-slicer --output <scratch> --deliverables
 <scratch-pack>` (one shell line). Python dependencies: numpy, trimesh,
 manifold3d, matplotlib and networkx. `--reuse-cad` only reuses unchanged SCAD
@@ -108,6 +108,6 @@ The 5.08 mm/~6400-cell, 40 mm, ~30 s/~$500 reference and coarser S40/S50 raised-
 ~$1000 finished /$1000–1500 demonstrator comparisons remain unchanged. Neither
 optional printing nor a favorable fit supplies a purchase or product decision.
 
-Source: `experiments/E-281/checks/check.py` and `coupon.scad` reuse
+Source: `experiments/E-281/check.py` and `coupon.scad` reuse
 E-277's pinned BOSL2/profile/parser. Generated CAD, G-code, plots and numerical
 outputs remain scratch; only the owner-ready STL is retained. Self-review only.

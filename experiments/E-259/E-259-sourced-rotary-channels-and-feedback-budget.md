@@ -12,7 +12,7 @@ leaves only$.12/output. The later2-mm-lead screen removes the prior30-s margin
 at2000rpm; compare drive ratio before adding heads. No hardware selection,
 physical test, print or purchase follows from these calculations.
 
-Reproduce `python3 experiments/E-259/checks/channel_screen.py`,
+Reproduce `python3 experiments/E-259/channel_screen.py`,
 `concurrency.py` and `lead_sensitivity.py` (same directory). JSON stdout is
 reproducible output, not retained evidence. Supplier inputs were checked2026-10-12;
 711/3297 were rechecked2026-10-13. These are catalog facts, deterministic
@@ -159,7 +159,7 @@ Self-review; no independent validation or physical qualification.
 
 ## Lead, gearing and head-count sensitivity — 2026-10-13
 
-Reproduce: `python3 experiments/E-259/checks/lead_sensitivity.py`
+Reproduce: `python3 experiments/E-259/lead_sensitivity.py`
 (`--check` for verification). **Conditional calculations:** E-256's rough owner
 estimate motivates 2 versus historical 3 mm/turn, not calibrated bounds or CAD
 identification. The reported 1-mm play is not a lead correction. Retain the same

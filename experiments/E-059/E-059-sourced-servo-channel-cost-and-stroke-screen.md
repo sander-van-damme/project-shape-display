@@ -13,7 +13,7 @@ comparator exclusion, not rejection of all servos, independent actuation or
 shared-elevator programming. No purchase or print release.
 
 Input main `2bc0732`. Reproduce with
-`python3 experiments/E-059/checks/servo_screen.py`.
+`python3 experiments/E-059/servo_screen.py`.
 Evidence: supplier listing, manufacturer nominal specifications and analytical
 calculation; no measurement, geometry simulation or qualified force–speed curve.
 

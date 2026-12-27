@@ -12,7 +12,7 @@ inserts and low-load capillarity remain conditional alternatives, with rearming
 unbuilt. No architecture, material, print or purchase selected.
 
 Input main `7f2f067`. Reproduce with Python standard library:
-`python3 experiments/E-153/checks/barriers.py`.
+`python3 experiments/E-153/barriers.py`.
 Evidence: primary-source operating analogies, exact conservative energy/path
 calculations, favorable pressure/flow bounds and deterministic scenarios;
 self-review, no independent review. No constructed cam contact solids, fluid

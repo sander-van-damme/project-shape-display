@@ -17,7 +17,7 @@ Input main `633292b` (includes E-191 after this task's original `9ffae1f` input)
 Reproduce with standard-library Python:
 
 ```
-python3 experiments/E-192/checks/grounded.py
+python3 experiments/E-192/grounded.py
 ```
 
 Evidence: generated polygon/box geometry, exact planar clipping of finite solids,

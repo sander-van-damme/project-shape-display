@@ -15,7 +15,7 @@ That comparator assumes regulation which E-105 has not implemented or priced.
 This is a controller discrimination, not family rejection or hardware acceptance.
 
 Input main `20179f9`. Replay:
-`python3 experiments/E-106/checks/pressure_control.py`.
+`python3 experiments/E-106/pressure_control.py`.
 Evidence: deterministic reduced hydraulic/event simulation, necessary pressure
 bounds and self-review. No new sourced component data, calibrated distributions,
 physical measurements or independent review. Uses E-105's serial-port inertial

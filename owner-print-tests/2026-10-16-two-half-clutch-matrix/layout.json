@@ -13,7 +13,7 @@
         13.260000000000003
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/frame-left-print.stl"
+    "source": "experiments/E-297/cad/parts/frame-left-print.stl"
   },
   {
     "name": "frame-right",
@@ -29,7 +29,7 @@
         13.260000000000005
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/frame-right-print.stl"
+    "source": "experiments/E-297/cad/parts/frame-right-print.stl"
   },
   {
     "name": "frame-center",
@@ -45,7 +45,7 @@
         5.080000000000004
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/frame-center-print.stl"
+    "source": "experiments/E-297/cad/parts/frame-center-print.stl"
   },
   {
     "name": "row-selector",
@@ -61,7 +61,7 @@
         4.599999904632568
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/row-selector-print.stl"
+    "source": "experiments/E-297/cad/parts/row-selector-print.stl"
   },
   {
     "name": "row-selector",
@@ -77,7 +77,7 @@
         4.599999904632568
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/row-selector-print.stl"
+    "source": "experiments/E-297/cad/parts/row-selector-print.stl"
   },
   {
     "name": "row-selector",
@@ -93,7 +93,7 @@
         4.599999904632568
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/row-selector-print.stl"
+    "source": "experiments/E-297/cad/parts/row-selector-print.stl"
   },
   {
     "name": "row-selector",
@@ -109,7 +109,7 @@
         4.599999904632568
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/row-selector-print.stl"
+    "source": "experiments/E-297/cad/parts/row-selector-print.stl"
   },
   {
     "name": "rotor",
@@ -125,7 +125,7 @@
         8.600000381469727
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/rotor-print.stl"
+    "source": "experiments/E-297/cad/parts/rotor-print.stl"
   },
   {
     "name": "rotor",
@@ -141,7 +141,7 @@
         8.600000381469727
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/rotor-print.stl"
+    "source": "experiments/E-297/cad/parts/rotor-print.stl"
   },
   {
     "name": "rotor",
@@ -157,7 +157,7 @@
         8.600000381469727
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/rotor-print.stl"
+    "source": "experiments/E-297/cad/parts/rotor-print.stl"
   },
   {
     "name": "rotor",
@@ -173,7 +173,7 @@
         8.600000381469727
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/rotor-print.stl"
+    "source": "experiments/E-297/cad/parts/rotor-print.stl"
   },
   {
     "name": "rotor",
@@ -189,7 +189,7 @@
         8.600000381469727
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/rotor-print.stl"
+    "source": "experiments/E-297/cad/parts/rotor-print.stl"
   },
   {
     "name": "rotor",
@@ -205,7 +205,7 @@
         8.600000381469727
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/rotor-print.stl"
+    "source": "experiments/E-297/cad/parts/rotor-print.stl"
   },
   {
     "name": "rotor",
@@ -221,7 +221,7 @@
         8.600000381469727
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/rotor-print.stl"
+    "source": "experiments/E-297/cad/parts/rotor-print.stl"
   },
   {
     "name": "rotor",
@@ -237,7 +237,7 @@
         8.600000381469727
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/rotor-print.stl"
+    "source": "experiments/E-297/cad/parts/rotor-print.stl"
   },
   {
     "name": "input-shaft",
@@ -253,7 +253,7 @@
         10.719999999999999
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/input-shaft-print.stl"
+    "source": "experiments/E-297/cad/parts/input-shaft-print.stl"
   },
   {
     "name": "input-shaft",
@@ -269,7 +269,7 @@
         10.719999999999999
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/input-shaft-print.stl"
+    "source": "experiments/E-297/cad/parts/input-shaft-print.stl"
   },
   {
     "name": "input-shaft",
@@ -285,7 +285,7 @@
         10.719999999999999
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/input-shaft-print.stl"
+    "source": "experiments/E-297/cad/parts/input-shaft-print.stl"
   },
   {
     "name": "input-shaft",
@@ -301,7 +301,7 @@
         10.719999999999999
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/input-shaft-print.stl"
+    "source": "experiments/E-297/cad/parts/input-shaft-print.stl"
   },
   {
     "name": "screw",
@@ -317,7 +317,7 @@
         26.31999969482422
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/screw-print.stl"
+    "source": "experiments/E-297/cad/parts/screw-print.stl"
   },
   {
     "name": "screw",
@@ -333,7 +333,7 @@
         26.31999969482422
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/screw-print.stl"
+    "source": "experiments/E-297/cad/parts/screw-print.stl"
   },
   {
     "name": "screw",
@@ -349,7 +349,7 @@
         26.31999969482422
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/screw-print.stl"
+    "source": "experiments/E-297/cad/parts/screw-print.stl"
   },
   {
     "name": "screw",
@@ -365,7 +365,7 @@
         26.31999969482422
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/screw-print.stl"
+    "source": "experiments/E-297/cad/parts/screw-print.stl"
   },
   {
     "name": "pin",
@@ -381,7 +381,7 @@
         18.0
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/pin-print.stl"
+    "source": "experiments/E-297/cad/parts/pin-print.stl"
   },
   {
     "name": "pin",
@@ -397,7 +397,7 @@
         18.0
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/pin-print.stl"
+    "source": "experiments/E-297/cad/parts/pin-print.stl"
   },
   {
     "name": "pin",
@@ -413,7 +413,7 @@
         18.0
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/pin-print.stl"
+    "source": "experiments/E-297/cad/parts/pin-print.stl"
   },
   {
     "name": "pin",
@@ -429,7 +429,7 @@
         18.0
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/pin-print.stl"
+    "source": "experiments/E-297/cad/parts/pin-print.stl"
   },
   {
     "name": "hand-key",
@@ -445,7 +445,7 @@
         10.99
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/hand-key-print.stl"
+    "source": "experiments/E-297/cad/parts/hand-key-print.stl"
   },
   {
     "name": "stop-spacer",
@@ -461,7 +461,7 @@
         2.4
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/stop-spacer-print.stl"
+    "source": "experiments/E-297/cad/parts/stop-spacer-print.stl"
   },
   {
     "name": "stop-spacer",
@@ -477,7 +477,7 @@
         2.4
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/stop-spacer-print.stl"
+    "source": "experiments/E-297/cad/parts/stop-spacer-print.stl"
   },
   {
     "name": "stop-spacer",
@@ -493,7 +493,7 @@
         2.4
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/stop-spacer-print.stl"
+    "source": "experiments/E-297/cad/parts/stop-spacer-print.stl"
   },
   {
     "name": "stop-spacer",
@@ -509,7 +509,7 @@
         2.4
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/stop-spacer-print.stl"
+    "source": "experiments/E-297/cad/parts/stop-spacer-print.stl"
   },
   {
     "name": "stop-spacer",
@@ -525,7 +525,7 @@
         2.4
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/stop-spacer-print.stl"
+    "source": "experiments/E-297/cad/parts/stop-spacer-print.stl"
   },
   {
     "name": "stop-spacer",
@@ -541,7 +541,7 @@
         2.4
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/stop-spacer-print.stl"
+    "source": "experiments/E-297/cad/parts/stop-spacer-print.stl"
   },
   {
     "name": "stop-spacer",
@@ -557,7 +557,7 @@
         2.4
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/stop-spacer-print.stl"
+    "source": "experiments/E-297/cad/parts/stop-spacer-print.stl"
   },
   {
     "name": "stop-spacer",
@@ -573,6 +573,6 @@
         2.4
       ]
     ],
-    "source": "experiments/E-297/checks/cad/parts/stop-spacer-print.stl"
+    "source": "experiments/E-297/cad/parts/stop-spacer-print.stl"
   }
 ]

@@ -1,0 +1,70 @@
+{
+  "baseline": "b403d801ad346805fb8e5bcb14ca7ff7d7742922",
+  "scope": "Path and documentation migration only. Original evidence hashes retained. No CAD or print requalification.",
+  "paths": {
+    "owner-print-tests/2026-10-16-self-aligning-point-fit/test.md": {
+      "original": "1a09b9d71e374031c79ad24d51ef5a29e6d6dbb188f3ef971c2bd7df3e5ec016",
+      "relocated": "aa889c6c1e1df99ca6e1d3daf1cdee085f179412451ec9220ad6c22d2fe908d4"
+    },
+    "owner-print-tests/2026-10-16-self-aligning-point-matrix/test.md": {
+      "original": "322f380a06dbecd6b170f222c0aa67812b8f9002917ec9adea7fe9085aee1725",
+      "relocated": "4624ecc9351171391c021f7679bd856fc5e1969f58c19d82185b76e216645341"
+    },
+    "experiments/E-298/E-298-self-aligning-point-clutch.md": {
+      "original": "82fa3033de3cd4ca599f3a015adca9b528fad0bfb400ce39d31fdaa69ffdea9c",
+      "relocated": "b9b48d0edfe188099282bc3ac52b5771d23a601191e44fae66317f6928a88c1c"
+    },
+    "owner-print-tests/2026-10-16-self-aligning-point-fit/layout.json": {
+      "original": "b6db3d0ab66767050cca107cc7ba90ab7b3b6553b651514c3d4bfa37bea8ca4a",
+      "relocated": "7366119b665c62f1046153a1e52fc631d951810197f49a50079bdd355ef2ea10"
+    },
+    "owner-print-tests/2026-10-16-self-aligning-point-matrix/layout.json": {
+      "original": "5061603242a388507904299ab7455fb40c4605037eda2fb9af1d54b236f49058",
+      "relocated": "8d08e4d0885bb03bb5e44b35b48aebe93a4e6cb53af825add9a3ad9fc3d9fae9"
+    },
+    "experiments/E-298/cad/cad-guide.md": {
+      "original": "5a6b96b612d372d41e18d2f44264789c3638915d12323fad53054f9eb5549555",
+      "relocated": "9fe52ddba1754632dfcd1a5c7be658649a2dbd87ef53c90aceda3d1bbcb2e3c9"
+    },
+    "experiments/E-298/cad/generate.py": {
+      "original": "4405beed78faf9bf031b4bef9e431affa39b869fb5dae7c2243c8886a64bef27",
+      "relocated": "a4c301c5c0556b4f168d897d385b463470d54a660661fa106dde77499a43391c"
+    },
+    "experiments/E-298/design-report.md": {
+      "original": "81d488e019ce6ecba4a10d92737d4ed12c6953faf25543f87d9ddd78c2c2d17d",
+      "relocated": "70e5546da45df7089d9bfbf5e92658df78d51d1bda9758160cfd0dfd66ac2bc2"
+    },
+    "experiments/E-298/drawings/source-manifest.json": {
+      "original": "6558f4d1d0820a865ca0aca7fe9eff1a6322baf4b3d24a6a777a9733fe8b243d",
+      "relocated": "d84418c15a668daa5f8ac6062c4f3b2c61d95c7251ae3c9a1670b524071fa852"
+    },
+    "experiments/E-298/independent_review.py": {
+      "original": "38386125c09d585ee44f2f903efe0b3a06936d3701e2aa7eafeb62dc4b38948d",
+      "relocated": "b824dc2be36fe7544a4dd6ef918eaf17450ec0180d05ca19943a14c5cfd00458"
+    },
+    "experiments/E-298/independent_review_archives.py": {
+      "original": "a450caf464c92b3ae26db143e597baee2ec98a8ea9935a7233f1934adaf5bbe5",
+      "relocated": "0d7803015f446f7dab00a51fca3d83f23bd5b9a8970cd10dd739c70c022fc70e"
+    },
+    "experiments/E-298/make_manual.py": {
+      "original": "7b10e7e670da41e6ac8e3ad89c1675f9344a9b390a0e0aca93b7d535fc6cfd6a",
+      "relocated": "3443b6a7263aa74e977b9718b8cd6f4397da2d29514a7591e9d3c58149f9043d"
+    },
+    "experiments/E-298/printing/build-project.py": {
+      "original": "2495ece3f09cd4cd9f568fdd349a41dea3e71c564e27a827e507a7ac97d16d1d",
+      "relocated": "fa60b0b5d2f7bb433126296f4f0200f7b941c72c05c2ca2cec1f7bb5ee6b07fe"
+    },
+    "experiments/E-298/printing/check-brim.py": {
+      "original": "a60936c46339870953d9a6f4b6b5c8248ee46ff282677065bc1d2386a6bf6152",
+      "relocated": "1f0334a97469c47eb53dbc4bdf6913fadc978d02a60fdd5257f86e733b5a14ec"
+    },
+    "experiments/E-298/validation/repository-check.json": {
+      "original": "e505db1bf9de0c0ee4fcb70489dd26d21e16aa377ca3fe1da9431b985231bf0e",
+      "relocated": "371d4d079c839fca8560b566bc1ecd8129ae454043db6d430f5d4cc7d834ede0"
+    },
+    "experiments/E-298/verify_delivery.py": {
+      "original": "fa33fb1d359f22063290eec7227a4a31d7196ce5094bb8c077f63308be4d08de",
+      "relocated": "4ce063c874985676eb97b0c1775e5a506f2046f2ced532430c25ec468d0d2f17"
+    }
+  }
+}

@@ -22,7 +22,7 @@ insertion bar also fails mixed matches: one blocked neighbor arrests the selecte
 probe. Independent probe travel is required in this implementation.
 
 Input main `4ff89e9`. Reproduce:
-`python3 experiments/E-090/checks/finite_trip.py`.
+`python3 experiments/E-090/finite_trip.py`.
 The retained source generates finite convex contact sections and enumerates
 **645,504 state/width/error corner cases across 24 bounded scenarios**, with 198
 independent polygon-contact holdouts and 19,848 finite-face state/error checks. No random seed, physical measurements,

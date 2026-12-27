@@ -14,7 +14,7 @@ corrections**. Its resident pad needs .95 mm compression inside a section allowi
 only .54 mm pad thickness. It is not a feasible machine or a fabrication selection.
 
 Engineering input main `cd37c14`; reconciled review through `63d893e`. Reproduce:
-`python3 experiments/E-245/checks/screen.py` (stdlib; imports E-236).
+`python3 experiments/E-245/screen.py` (stdlib; imports E-236).
 Evidence: **architecture hypotheses, ideal support replay and deterministic
 force/geometry/schedule calculations; self-review**. All new physical inputs are
 labelled scenario bounds, not sourced process priors, material selections, CAD,

@@ -15,7 +15,7 @@ carrier or yaw. This is worse than E-236's 400 selectors, despite solving a
 separate unchanged-support problem. No selected machine or justified print.
 
 Fetched input main `f23d6d3` (engineering unchanged from `8b35644`). Reproduce:
-`python3 experiments/E-251/checks/screen.py` (stdlib; imports E-236
+`python3 experiments/E-251/screen.py` (stdlib; imports E-236
 and E-167). Evidence: **finite synthesis, analytical geometry, ideal support
 replay and assumed timing/cost/error scenarios; self-review only**. No fabricated
 article, contact dynamics, calibrated FDM prior, priced BOM or independent validation.

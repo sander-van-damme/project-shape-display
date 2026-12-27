@@ -13,7 +13,7 @@ wider lower wing. A spring writer also amplifies all-blocked reaction, rather
 than maintaining E-076's illustrative constant preload.
 
 Input main `895476d`. Reproduce with
-`python3 experiments/E-078/checks/ramp.py`.
+`python3 experiments/E-078/ramp.py`.
 Standard-library deterministic corner enumeration and quasistatic force bounds;
 no seed, measurements, sourced process priors, contact solver or printable CAD.
 All dimensions, friction and spring parameters below are **labelled epistemic

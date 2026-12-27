@@ -14,7 +14,7 @@ its row allocation exceeds 5.08 mm, most shared-jam force scenarios still fail,
 and no head, supported cassette removal or outage arrest is implemented.
 
 Input main `271dcce`; LAB-329. Reproduce:
-`python3 experiments/E-202/checks/taper_transfer.py`.
+`python3 experiments/E-202/taper_transfer.py`.
 Standard-library Python, deterministic finite geometry and analytical contact
 bounds; no process distributions, measurements, contact dynamics, hardware
 qualification or independent review. Verification is self-review. JSON is

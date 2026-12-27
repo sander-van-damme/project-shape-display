@@ -19,7 +19,7 @@ an affordable, durable writer or select rocking.
 Input main `aaf3417`; LAB-338. Evidence: deterministic finite convex prisms,
 frictionless local elastic/contact calculations and self-review. No physical
 measurements, process distribution, independent reviewer, purchases or fabrication.
-Run `OPENBLAS_NUM_THREADS=1 python experiments/E-211/checks/fit.py`
+Run `OPENBLAS_NUM_THREADS=1 python experiments/E-211/fit.py`
 with NumPy/SciPy; `--suite released|sequence|fit|verify|holdouts` runs a subset.
 Tested NumPy 2.5.4/SciPy 1.18.1, installed in disposable run scratch. JSON is
 reproducible output, not retained evidence. E-210 gains only a default-compatible

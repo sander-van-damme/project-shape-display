@@ -11,7 +11,7 @@ leakage, release/cut behavior, selection and joint cost/time. Published miniatur
 EPM costs fail even with free pole pieces; latched-open EPMs remain open after cut.
 This is not a universal MR rejection. No assumed zero-leak plug repairs the failures.
 
-Input main `b683b89`. Replay: `python3 experiments/E-158/checks/yield_plug.py`
+Input main `b683b89`. Replay: `python3 experiments/E-158/yield_plug.py`
 (`--all` emits all 2,916 grid cases). Evidence: primary literature, analytical
 conservation/rheology, deterministic sensitivity and self-review. No CAD, field/contact
 solution, calibrated process/material distribution, new measurement or hardware pass.

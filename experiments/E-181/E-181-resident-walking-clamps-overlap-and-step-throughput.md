@@ -14,7 +14,7 @@ acceleration bound raises these to 1,600/915. No selected
 machine, physical qualification, purchase or printing follows.
 
 Input main `0ce734e`; LAB-297. Reproduce with standard-library Python:
-`python3 experiments/E-181/checks/walk.py`.
+`python3 experiments/E-181/walk.py`.
 Evidence: sourced operating analogies, prescribed compliant-contact schedules, finite
 pad/runner sections, exact hybrid fault witness and analytical timing. Self-review;
 no actuator dynamics, manufactured spring/guide geometry, calibrated process prior,

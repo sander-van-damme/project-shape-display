@@ -13,7 +13,7 @@ No fabrication route, fixture, pair yield or four-day complete build is qualifie
 
 Evidence: **conditional calculations and primary process guidance**, self-reviewed;
 no new CAD, physical measurements, supplier quotation, print job or purchase.
-Reproduce `python3 experiments/E-260/checks/manufacture.py`;
+Reproduce `python3 experiments/E-260/manufacture.py`;
 `--check` verifies the model. All labor, defect and detection inputs below are
 explicit scenarios, **not X1C/PLA priors**. E-255's positive owner holding observation
 remains valid but unquantified; the historical trial5 dependency mismatch remains.

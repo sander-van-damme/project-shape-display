@@ -15,7 +15,7 @@ measurements, calibrated priors, quotes or validated CAD are used.
 Initial input `73ec9eb`, checkpoint `5f30a98`: adding acceleration, row-index
 travel and support/section checks changes optimistic rack time from 24 to
 29.350 s. Run Python 3 standard-library sources
-`experiments/E-050/checks/row_screen.py` and `joint_envelope.py`.
+`experiments/E-050/row_screen.py` and `joint_envelope.py`.
 They emit exhaustive cases as JSON; reproducible output is not retained. No
 random seed, probabilistic yield or mesh-convergence claim applies.
 
@@ -120,7 +120,7 @@ load-dependent motion and implemented support transitions first.
 
 ## Joint row-bank timing, recovery and purchased-cost extension
 
-Input `dc19a58`, with the initial E-058 result from `ada308f` consolidated here; `python3 experiments/E-050/checks/joint_envelope.py`
+Input `dc19a58`, with the initial E-058 result from `ada308f` consolidated here; `python3 experiments/E-050/joint_envelope.py`
 couples the previously separate timing and budget screens. This is deterministic
 system accounting within A-013, not a new mechanism or supplier BOM. It enumerates
 1–80 complete rows of independent heads (80–6,400 channels), three inherited

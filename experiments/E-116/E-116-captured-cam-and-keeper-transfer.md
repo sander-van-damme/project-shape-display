@@ -13,7 +13,7 @@ keeper and cam slots. A conditional tight-bound section also lacks a shared
 No support, selector, complete machine or fabrication release is selected.
 
 Input main `55827bd`. Reproduce:
-`python3 experiments/E-116/checks/captured_transfer.py`.
+`python3 experiments/E-116/captured_transfer.py`.
 Deterministic standard-library finite polygons, interval transfers, support
 sweeps and force bounds; no random sampling, process priors, measurements,
 contact dynamics or physical qualification. All dimensions, errors, strengths

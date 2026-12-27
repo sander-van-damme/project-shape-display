@@ -14,7 +14,7 @@ A simple separated-depth bay allocation has a best sampled time of **85.001 s**.
 No complete machine, fabrication or local mechanism development is selected.
 
 Input main `4828ca4`. Reproduce with
-`python3 experiments/E-226/checks/horizontal.py`.
+`python3 experiments/E-226/horizontal.py`.
 Evidence: **new transaction hypothesis, ideal state replay, finite bar-envelope
 calculations, and explicitly assumed force/time/cost bounds**. Self-review; no
 physical measurements, process distributions, assembly CAD, reader or sourced

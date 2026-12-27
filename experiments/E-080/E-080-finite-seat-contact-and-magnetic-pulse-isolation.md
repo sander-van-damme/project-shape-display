@@ -13,7 +13,7 @@ noncrossing cases only as conditional model comparators, not accepted selectors.
 Finite-contact investigation of A-016's signed dipole flag, continuing E-075
 instead of tuning E-079's narrow mechanical ramp. This is a contact-model
 refinement within one topology, not a new architecture family. Input main `c0292aa`.
-Reproduce with `python3 experiments/E-080/checks/finite_seat.py`
+Reproduce with `python3 experiments/E-080/finite_seat.py`
 (Python, NumPy and a C++17 compiler). Deterministic bounded ODE scenarios; no seed, sourced
 manufacturing prior, field solution, printable CAD or physical measurements.
 

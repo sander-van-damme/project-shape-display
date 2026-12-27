@@ -17,7 +17,7 @@ Input main `97ea127`; LAB-336. Evidence: constrained planar elastic-rod
 simulation, finite extruded geometry, analytical contact-wrench bounds and
 self-review. No measurements, fabrication CAD, calibrated manufacturing prior,
 independent review, purchase or print. Reproduce using Python/NumPy:
-`OPENBLAS_NUM_THREADS=1 python experiments/E-209/checks/return_path.py`.
+`OPENBLAS_NUM_THREADS=1 python experiments/E-209/return_path.py`.
 JSON output is reproducible and disposable.
 
 ## Construction and bounded uncertainty

@@ -14,7 +14,7 @@ programmers. Neither earns geometry refinement or printing. This is a transport
 constraint and a scoped architecture rejection, not rejection of continuous media.
 
 Input main `954f124`. Reproduce:
-`python3 experiments/E-223/checks/carrier.py`.
+`python3 experiments/E-223/carrier.py`.
 Evidence: **mechanism hypotheses, exact material-coordinate constraints, ideal
 kinematic replay and labelled allocation bounds**; self-review, no finite assembly
 CAD, calibrated process distributions, dynamic arrest or physical measurements.

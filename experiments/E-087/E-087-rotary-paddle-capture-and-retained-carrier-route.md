@@ -12,7 +12,7 @@ A stationary setter with one returning carrier separates by bank but pays a
 round trip per row word. No complete machine is selected or qualified.
 
 Input main `63b3ca6`. Reproduce:
-`python3 experiments/E-087/checks/rotary_carrier.py`.
+`python3 experiments/E-087/rotary_carrier.py`.
 Standard-library polygons, convex clipping, state replay, interval corners and
 analytical force/time accounting. Every new dimension, error, friction,
 acceleration, proof slot and cost reserve is an **explicit assumed scenario**,

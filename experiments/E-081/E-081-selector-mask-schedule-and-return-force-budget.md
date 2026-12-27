@@ -14,7 +14,7 @@ useful workload-dependent alternative; neither controller rescues the tested
 E-079 writer for arbitrary 21-height maps.
 
 Input `beaefef`; reproduce with
-`python3 experiments/E-081/checks/mask_schedule.py`.
+`python3 experiments/E-081/mask_schedule.py`.
 Deterministic standard-library kinematic replay and analytical bounds; no random
 seed, process distributions, measurements, CAD or qualified mechanism. This
 canonical revision replaces the original ideal reset assignment with one

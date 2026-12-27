@@ -17,10 +17,10 @@ Brede afgeschuinde honden, stijvere 1,60-mm selectorbladen en 3,00-mm slag verva
 
 ## Controle en bewijsgrens
 
-- [Ontwerpkeuzes en compromissen](checks/design-report.md), [parametrische CAD](checks/cad/generate.py), [onderdelen en maatvoering](checks/cad/parameters.json).
-- [Onafhankelijke geometriecontrole](checks/review/mechanical-review.md): 7.180 booleans, 173 poses, nul onverwachte botsingen; geen paren uitgesloten. Acht maskers, slagen, tweerichtingsaandrijving, montagepad en voorgeschreven fasezoekroute; tevens continue selector/frame-enveloppen.
+- [Ontwerpkeuzes en compromissen](design-report.md), [parametrische CAD](cad/generate.py), [onderdelen en maatvoering](cad/parameters.json).
+- [Onafhankelijke geometriecontrole](review/mechanical-review.md): 7.180 booleans, 173 poses, nul onverwachte botsingen; geen paren uitgesloten. Acht maskers, slagen, tweerichtingsaandrijving, montagepad en voorgeschreven fasezoekroute; tevens continue selector/frame-enveloppen.
 - [Opgeslagen Bambu-instellingen en heropen/slice-controle](../../owner-print-tests/2026-10-17-two-cell-supported-selector/bambu-settings.md): Bambu Studio 02.08.02.61, twee succesvolle slices, instellingen behouden. Werkelijke extrusiepaden, open boringen, rotorhalzen, tanden, bedcontact en alle twintig steunverbindingen onderzocht. Framebruggen en dunne draadwanden blijven expliciete fysieke inspectiepunten.
 - [Montage/testinstructies](../../owner-print-tests/2026-10-17-two-cell-supported-selector/test.md), [resultatenformulier](../../owner-print-tests/2026-10-17-two-cell-supported-selector/resultaten.md).
-- [Historische integriteit](checks/review/history-integrity.json): alle 1.257 bestaande tracked bestanden SHA-256 gelijk aan de opgehaalde broncommit.
+- [Historische integriteit](review/history-integrity.json): alle 1.257 bestaande tracked bestanden SHA-256 gelijk aan de opgehaalde broncommit.
 
 **Resultaat:** een nieuwe afgebakende, gecontroleerde fysieke testprint is klaar; geen nieuwe fysieke uitslagen. Werkelijke passing, invang, stijfheid, steunverwijdering, buurisolatie en montagegemak zijn nog onbekend. Geen motorbelasting, volledige matrixkwalificatie, arraybetrouwbaarheid, levensduur, aankopen, nieuwe issues of automatische vervolgexperimenten. Stop bij deze oplevering.

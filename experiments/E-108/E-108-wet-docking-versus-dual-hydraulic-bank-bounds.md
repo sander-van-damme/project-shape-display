@@ -15,7 +15,7 @@ two banks. Chunking avoids that modeled failure and gives a conservative
 passage optimization is performed; E-107's .6-mm × 40-mm round passage is fixed.
 
 Input main `301aa30`. Replay:
-`python3 experiments/E-108/checks/bank_docking.py` (`--all` includes
+`python3 experiments/E-108/bank_docking.py` (`--all` includes
 216 pressure-volume scenarios). Evidence: analytical bounds, deterministic event
 simulation, logical sequencing and self-review. No geometry/contact/CFD,
 process calibration, sourced prices, measurement or independent review.

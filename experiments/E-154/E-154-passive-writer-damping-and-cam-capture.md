@@ -13,9 +13,9 @@ machine, printing or purchase selected.
 Input main `74b1235`. Reproduce with Python standard library:
 
 ```
-python3 experiments/E-154/checks/capture.py --sweep
-python3 experiments/E-154/checks/capture.py --low-load-check
-python3 experiments/E-154/checks/geometry.py
+python3 experiments/E-154/capture.py --sweep
+python3 experiments/E-154/capture.py --low-load-check
+python3 experiments/E-154/geometry.py
 ```
 
 Evidence: equations, deterministic simulations, finite implicit solids, stress/cost bounds and

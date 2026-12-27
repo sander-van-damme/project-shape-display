@@ -12,7 +12,7 @@ hydraulic actuation. Require a pressure-history/compliance bound or a true
 chamber-side coincidence valve before geometry refinement. No fabrication.
 
 Input main `3e1bc0c`. Reproduce with
-`python3 experiments/E-060/checks/hydraulic_bound.py`.
+`python3 experiments/E-060/hydraulic_bound.py`.
 Evidence is conservation and a linear compliance model; no CFD, generated
 contact geometry, sourced fluid properties, calibrated manufacturing priors
 or physical measurements. All numerical material/process inputs below are

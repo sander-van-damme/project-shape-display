@@ -39,7 +39,7 @@ rejects the represented A-010 five-state load-path claim.
 Run from the repository root:
 
 ```text
-python3 experiments/E-041/checks/q011_uncertainty_check.py
+python3 experiments/E-041/q011_uncertainty_check.py
 ./repo check
 ```
 

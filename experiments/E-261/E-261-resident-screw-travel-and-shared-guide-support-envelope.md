@@ -13,7 +13,7 @@ screw restraint must be budgeted together; an unspecified enclosure is no cure.
 Evidence: **axial interval geometry, small-angle rigid-guide calculations and
 ideal elastic-column sensitivity**, self-reviewed. No new CAD, measurements,
 process qualification, print request or purchase. Reproduce with
-`python3 experiments/E-261/checks/support_envelope.py`; `--check`
+`python3 experiments/E-261/support_envelope.py`; `--check`
 tests independent interval, statics, linear-program and elastic-column anchors.
 All new dimensions/material/load inputs below are explicit scenarios, not
 X1C/PLA priors or selected production dimensions.

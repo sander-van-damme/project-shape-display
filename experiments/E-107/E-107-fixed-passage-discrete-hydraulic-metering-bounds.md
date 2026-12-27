@@ -16,7 +16,7 @@ requirement**. The best tested 1-mm case nearly meets the two-workload gate;
 small changes can reopen it. No hardware, seal or economic acceptance follows.
 
 Input main `8c479c2`. Replay:
-`python3 experiments/E-107/checks/fixed_passage.py`.
+`python3 experiments/E-107/fixed_passage.py`.
 Use `--all` for individual primary population results/rejection reasons.
 Evidence: deterministic reduced hydraulic/event simulation and self-review;
 no CFD, generated valve solids, measurement, process priors or independent review.

@@ -14,7 +14,7 @@ and slower updates. Unloaded screw stops duplicate a friction-sensitive control.
 These findings reject embodiments/boundaries, not the underlying principles.
 
 Input main `5fd6150`, E-174; LAB-285. Reproduce:
-`python3 experiments/E-175/checks/selectors.py`.
+`python3 experiments/E-175/selectors.py`.
 Standard library; imports unchanged E-173/E-172 schedule functions. Evidence:
 finite rigid sections/boxes, static force balance, affine error bounds and
 conditional schedules. Self-review only; **no assembled loaded trajectory**, CAD,

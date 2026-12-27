@@ -15,7 +15,7 @@ slower under whole-bank readback. No surviving ground keeper, complete machine,
 fabrication or purchase follows. This does not reopen E-175's failed lane-key or vertical-stop packages.
 
 Input main `2e0d44c`; LAB-287. Reproduce:
-`python3 experiments/E-176/checks/reset.py`.
+`python3 experiments/E-176/reset.py`.
 Source imports unchanged E-173/E-172 controls. Evidence: exhaustive finite-state
 synthesis, rigid rectangular sections, bounded scenarios and conditional schedule
 calculations; self-review only. No physical measurements, calibrated priors,

@@ -21,12 +21,12 @@ unqualified.
 
 ## Finite release reconstruction
 
-`experiments/E-280/checks/release.py` and `release.scad` construct
+`experiments/E-280/release.py` and `release.scad` construct
 actual finite solids, subtract exact cavities, and calculate solid intersections.
 Use the E-277 pinned BOSL2 revision, OpenSCAD, numpy, trimesh and manifold3d:
 
 ```sh
-python experiments/E-280/checks/release.py \
+python experiments/E-280/release.py \
   --bosl2 /path/to/BOSL2 --output /path/to/scratch
 ```
 

@@ -14,7 +14,7 @@ apparent low-bank-count advantage of E-084. Retain the generated geometry and
 failure witnesses; no whole mechanism or product is accepted.
 
 Input main `57734bd`. Reproduce with
-`python3 experiments/E-085/checks/flying_cam.py`.
+`python3 experiments/E-085/flying_cam.py`.
 Optional `--svg PATH` exports the actual two-station polygons. Standard-library
 polygon clipping, extruded-section reasoning, deterministic state replay and
 analytical timing. **Every new dimension, error, acceleration and proof time is

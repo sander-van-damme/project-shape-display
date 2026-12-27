@@ -12,7 +12,7 @@ allocation**. A physical write matrix reduces wires, not retained output actuato
 its optimistic $563.50 case still needs 400 actuators. Do not refine fingers,
 keepers, cam lands or coils. No printing is justified.
 
-Input main `57e6d4a`. Run `python3 experiments/E-231/checks/screen.py`.
+Input main `57e6d4a`. Run `python3 experiments/E-231/screen.py`.
 Evidence: **architecture hypotheses, ideal finite-state replay, routing inequalities
 and scenario calculations; self-review**. No CAD, sourced prices, calibrated
 process distributions, measurements or physical qualification. All non-product

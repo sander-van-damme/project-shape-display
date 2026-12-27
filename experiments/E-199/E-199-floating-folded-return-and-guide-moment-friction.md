@@ -15,7 +15,7 @@ threshold or rejection of folded suspensions generally. Retain shared manufactur
 as an assembly option, without selecting a machine or fabrication process.
 
 Input main `90b8939`; LAB-326. Reproduce with
-`python3 experiments/E-199/checks/folded.py` (Python + NumPy).
+`python3 experiments/E-199/folded.py` (Python + NumPy).
 Evidence: generated finite envelopes, variational beam calculation, unilateral
 contact equilibrium and self-review. No physical measurements, process priors,
 3D contact/plate simulation, dynamic return or independent review. JSON output

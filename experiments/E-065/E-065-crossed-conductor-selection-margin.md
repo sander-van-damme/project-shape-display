@@ -16,7 +16,7 @@ A-016, not a ferromagnetic field solution or a working magnetic flag. Evidence:
 analytical magnetostatics, generated finite loop geometry and bounded scenario
 calculations; no measurements, manufactured tolerance priors or validated CAD.
 
-Run `OPENBLAS_NUM_THREADS=1 python3 experiments/E-065/checks/field_margin.py`
+Run `OPENBLAS_NUM_THREADS=1 python3 experiments/E-065/field_margin.py`
 (Python + NumPy; checked with NumPy 1.26.4). `--check` runs the independent
 numerical and limiting-case checks. Output JSON is reproducible, not retained.
 Deterministic grid, no seed, random population or probability/yield claim.

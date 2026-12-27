@@ -13,7 +13,7 @@ plus reusable pickup fingers. Sharing fewer lines imposes a real scheduling
 cost. No complete machine earns contact refinement or printing.
 
 Input main `61835b6`. Reproduce with
-`python3 experiments/E-220/checks/support.py` (stdlib, stdout only).
+`python3 experiments/E-220/support.py` (stdlib, stdout only).
 Evidence: **mechanism hypothesis, exact ideal support/state replay, combinatorial
 bounds and assumed schedule/manufacturing scenarios**. Self-review; no finite
 assembly CAD, physical measurements, purchased quotations or process priors.

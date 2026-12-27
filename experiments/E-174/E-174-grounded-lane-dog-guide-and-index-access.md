@@ -17,7 +17,7 @@ tooth addressing or all positive locks. Stop at the assigned retention rejection
 gate; no full-machine CAD, printing or purchase.
 
 Input main `1c0a7aa`, E-173; LAB-284. Reproduce:
-`python3 experiments/E-174/checks/retention.py`.
+`python3 experiments/E-174/retention.py`.
 Evidence: finite rigid polygons/boxes, unilateral frictionless load scenario,
 interval calculations and inherited conditional scheduling; self-review only.
 No process calibration, compliant/contact dynamics, physical measurements,

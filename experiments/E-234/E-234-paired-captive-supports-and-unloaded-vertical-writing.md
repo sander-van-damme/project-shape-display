@@ -15,7 +15,7 @@ reducing the shared-head allocation from $65 to $20 gives $594. No machine is
 selected and no print is justified.
 
 Input main `de15f3c`; reproduce with
-`python3 experiments/E-234/checks/screen.py` (stdlib, stdout only).
+`python3 experiments/E-234/screen.py` (stdlib, stdout only).
 Evidence: **hypotheses, ideal replay and assumed geometry/force/time/cost bounds;
 self-review**. No CAD, quotes, process priors or measurements. Five heights
 0/10/20/30/40 mm are a comparison alphabet, not a resolution choice.

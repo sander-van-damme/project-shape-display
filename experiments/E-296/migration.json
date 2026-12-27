@@ -1,0 +1,22 @@
+{
+  "baseline": "b403d801ad346805fb8e5bcb14ca7ff7d7742922",
+  "scope": "Path and documentation migration only. Original evidence hashes retained. No CAD or print requalification.",
+  "paths": {
+    "experiments/E-296/E-296-compact-matrix-clutch-selection.md": {
+      "original": "331c6b1a8e1bd554d9cb8d35cad7ce9cdedecc2a15b10bd78bab3306e1b7816d",
+      "relocated": "894b730bd2ee2ad2a339827e741b1c71509b58891e761e9cc1b5472c9aadd7c2"
+    },
+    "experiments/E-296/CAD-README.md": {
+      "original": "6df853437f53f1d8261262181347c6968c745f9de1f40497f1d950541d58a940",
+      "relocated": "f4efef6eefaa2b43252b286fd0442b6f0f35f4f4ca993769495e1a487189c447"
+    },
+    "experiments/E-296/design-report.md": {
+      "original": "40a6d20bd272848a80552fe7eb14060fecdb880d752cf54a713a69f8fb8a21b6",
+      "relocated": "4b70ba6b63a98129df352a968b851a3d7b801f9516457a09c57c155ad4dadf20"
+    },
+    "experiments/E-296/verify_package.py": {
+      "original": "f00c744208978526a5230d359419ffc41340c9a301e476317517fd84dcbb9d18",
+      "relocated": "6a6e94a13c43ec2a95f2ffe81c9fcf9eab5e76d5c1570f4c324376223ecf01a2"
+    }
+  }
+}

@@ -15,7 +15,7 @@ shaft-phase simulation of that embodiment. Stiffer followers and a grounded
 frame/return design are required before contact/dynamic analysis.
 
 Input main `c64de1f`. Replay:
-`python3 experiments/E-102/checks/tiered_support.py`.
+`python3 experiments/E-102/tiered_support.py`.
 Evidence: finite swept envelopes, exact solid collision intervals and linear
 elastic calculations; self-review only. No physical measurements, sourced
 manufacturing prior, CAD export, contact solver or print request. All dimensions

@@ -13,7 +13,7 @@ or machine is accepted. Broadcast safe-state reset remains a conditional functio
 this rejects one implementation, not bistability or shared clearing in general.
 
 Input main `a4b890b`; LAB-289. Reproduce:
-`python3 experiments/E-177/checks/keeper.py`.
+`python3 experiments/E-177/keeper.py`.
 Evidence: generated convex-prism/box sections, ideal constrained quasistatic
 contact, linear beam calculations and explicit bounded scenarios; self-review.
 No fabricated parts, process calibration, full CAD, dynamic contact, independent

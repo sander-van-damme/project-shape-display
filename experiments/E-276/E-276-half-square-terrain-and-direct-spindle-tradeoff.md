@@ -7,7 +7,7 @@ builds-on: [E-257, E-258, E-272, E-275]
 
 **Retain 12.7-mm pitch as a conditional, lower-part-count alternative; do not select the enlarged-cap/same-stem embodiment.** A 32×32 board has 1,024 threaded pairs versus 4,096/6,400. The existing independently driven, 25.4-mm-spaced direct head can address it without the parked rack/band/friction couplings. But simply widening tops while retaining 4.4-mm square stems and 4.64-mm guides permits a nominal adjacent-cap collision. A naive coarse wall conversion also closes a known doorway to half a game square. Protecting the opening is possible by changing wall geometry; this is not automatically acceptable gameplay.
 
-Reproduce `python3 experiments/E-276/checks/coarse.py --check`; omit `--check` for tables; `--figure /path/comparison.svg` exports the comparison. Source uses standard Python plus inherited NumPy. Evidence is **semantic rasterization, finite geometry, calculated schedules and explicitly unquoted allocations**. Self-review; no physical qualification, price refresh, preferred pitch, print or purchase.
+Reproduce `python3 experiments/E-276/coarse.py --check`; omit `--check` for tables; `--figure /path/comparison.svg` exports the comparison. Source uses standard Python plus inherited NumPy. Evidence is **semantic rasterization, finite geometry, calculated schedules and explicitly unquoted allocations**. Self-review; no physical qualification, price refresh, preferred pitch, print or purchase.
 
 ## Play geometry before timing
 
@@ -86,7 +86,7 @@ The topology change reduces threads, assembly touches and work per reveal; it do
 ## Grid-line walls require a separate floor-interface decision
 
 **Exact geometric extension**, responding to14-Oct owner advice. Reproduce
-`python3 experiments/E-276/checks/wall_clearance.py`;
+`python3 experiments/E-276/wall_clearance.py`;
 `--figure /path/wall-clearance.svg` draws the corridor and adjacent squares.
 Earlier source-map openings are not reinterpreted as grid-line walls.
 

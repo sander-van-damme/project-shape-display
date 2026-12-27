@@ -6,7 +6,7 @@ builds-on: [E-277, E-263]
 # Long-screw batch deposition and release
 
 **The 90° profile removes upright screw support paths, but does not establish a
-whole-pair production route.** `experiments/E-279/checks/screw_batch.py` uses E-277's pinned dependencies
+whole-pair production route.** `experiments/E-279/screw_batch.py` uses E-277's pinned dependencies
 and `--bosl2/--slicer/--output/--analyze-only` arguments. Nine actual slices on
 2026-10-14 compare three identical 64×3.2-mm threaded shanks at 10-mm spacing,
 .2-mm layers/.45 extrusion width, no brim, the existing comparison profile.

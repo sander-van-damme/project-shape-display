@@ -13,7 +13,7 @@ crossing forces nor guarantees spring return. One strong corner still returns
 in the restricted model; the braid principle is unresolved, not universally
 rejected. No machine selection, sourcing, print or purchase is earned.
 
-Input main `01c0ce3`. Replay: `python3 experiments/E-160/checks/braid.py`
+Input main `01c0ce3`. Replay: `python3 experiments/E-160/braid.py`
 (Python with NumPy; tested 1.26.4). Evidence: generated finite strand centerlines,
 polyline separation checks, elastic/work bounds, conditional return integration,
 and analytical support/access witnesses; self-review only. **This is a prescribed

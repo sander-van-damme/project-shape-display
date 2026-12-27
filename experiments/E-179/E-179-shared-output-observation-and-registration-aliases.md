@@ -13,7 +13,7 @@ the tested lower strip blocks the upper view. Retain shared height sensing and
 multi-view output sensing as conditional functions; no architecture is selected.
 
 Input main `76b98d8`; LAB-293. Reproduce with
-`python3 experiments/E-179/checks/observation.py` (standard library;
+`python3 experiments/E-179/observation.py` (standard library;
 imports E-178's vector, box and timing routines). Evidence: finite specular rays,
 opaque boxes, deterministic aperture search, exact projection counterexample and
 analytical interpolation bounds. Self-review only; no optical render, physical

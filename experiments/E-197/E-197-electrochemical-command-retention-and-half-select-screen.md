@@ -10,7 +10,7 @@ release work and full-board write/erase time discriminate the embodiments below.
 Independent gas and low-work flags remain conditional; no machine/print selected.
 
 Initial input main `8b45df6`; strain/control extension input `64ef162`. Reproduce:
-`python3 experiments/E-197/checks/command_memory.py`.
+`python3 experiments/E-197/command_memory.py`.
 Evidence: sourced observations, analytical/state screens and self-review; no
 contact CAD, calibrated constitutive/process prior, project measurement or BOM.
 Scenario bounds establish no hardware/yield/lifetime qualification.

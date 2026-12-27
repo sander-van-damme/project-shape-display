@@ -17,7 +17,7 @@ full-machine CAD, purchases or printing; change to positive mechanical support
 through a moving escapement rather than tune another unsupported coupler.
 
 Input main `7533b5e`; LAB-238. Reproduce with Python 3/NumPy:
-`OPENBLAS_NUM_THREADS=1 python3 experiments/E-138/checks/magnetic_head.py`.
+`OPENBLAS_NUM_THREADS=1 python3 experiments/E-138/magnetic_head.py`.
 JSON is disposable. Evidence: primary-source mechanism/material references,
 finite-surface magnetostatic quadrature, analytical bounds and self-review.
 No manufactured geometry, calibrated X1C prior, dynamic arrest model, price quote,

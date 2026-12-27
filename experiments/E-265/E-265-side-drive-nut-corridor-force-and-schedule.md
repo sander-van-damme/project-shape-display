@@ -13,7 +13,7 @@ Even the coarse roller needs a credible force reaction and independent selective
 engagement. There is no qualified system advantage or fabrication recommendation.
 This is a bounded screen, not a rejection of all side-driven rotating nuts.
 
-Reproduce: `python3 experiments/E-265/checks/side_access.py`
+Reproduce: `python3 experiments/E-265/side_access.py`
 (`--check` for controls). Standard library, disposable JSON. Evidence: exact
 cylinder/capsule envelope calculations, elastic beam calculations and conditional
 schedules; self-review only. No physical measurements, fitted process priors,

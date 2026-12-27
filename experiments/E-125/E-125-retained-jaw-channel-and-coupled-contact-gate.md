@@ -29,7 +29,7 @@ tolerance sweep of this section.
 Input main `b0fe596`. Reproduce, using only Python's standard library:
 
 ```
-python3 experiments/E-125/checks/retained.py
+python3 experiments/E-125/retained.py
 ```
 
 Evidence: generated finite polygon prisms, exact relative translational sweeps,

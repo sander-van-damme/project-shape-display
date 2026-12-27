@@ -13,7 +13,7 @@ remain conditional; their ranking changes with constitutive and manufacturing
 bounds. No general rejection of EPMs, nonlinear selectors or ratchets; no machine,
 fabrication or purchase selected.
 
-Input main `30b802a`. Reproduce: `python3 experiments/E-183/checks/remanence.py`
+Input main `30b802a`. Reproduce: `python3 experiments/E-183/remanence.py`
 (standard library; disposable JSON). Evidence: sourced material ranges, invented
 circuit geometry, recoil/relay calculations, state enumeration and board bounds.
 Self-review only; no field/contact FEA, assembly CAD, actual hysteresis calibration,

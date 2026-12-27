@@ -14,7 +14,7 @@ This is a scoped contact-model rejection, not a rejection of structural memory
 or a finding about measured PLA friction. No printing or strength optimization.
 
 Input main `68617ae`. Run
-`python3 experiments/E-071/checks/datum_restraint.py`;
+`python3 experiments/E-071/datum_restraint.py`;
 `--all` emits 90 bounded scenarios and rejection reasons. Standard library,
 deterministic analytical inequalities and nominal finite box sweeps; no random
 seed, solver mesh, physical measurements or calibrated material priors.

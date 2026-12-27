@@ -11,7 +11,7 @@ hides a real edge cap from one imager at all three pitches. This obstruction
 holds with perfect images, whereas a shallow coarse scene retains useful
 geometric access. No camera, decoder, accuracy, print or purchase is selected.
 
-Reproduce `python3 experiments/E-294/checks/E-294.py` (standard Python).
+Reproduce `python3 experiments/E-294/E-294.py` (standard Python).
 Evidence: sourced component specifications, analytical bounds and 7,536 finite
 ray/box cross-checks; self-review, not hardware validation. This changes E-293's
 moving four-cap reader to a fixed whole-board observation, eliminating its

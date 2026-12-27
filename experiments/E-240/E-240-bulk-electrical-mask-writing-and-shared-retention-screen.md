@@ -23,7 +23,7 @@ No print, architecture selection or general rejection of electrically written
 physical masks follows.
 
 Input main `1a2129b`. Reproduce:
-`python3 experiments/E-240/checks/screen.py` (stdlib, stdout only;
+`python3 experiments/E-240/screen.py` (stdlib, stdout only;
 imports E-239/E-236). Evidence: **calculations, discrete state enumeration,
 labelled competing bounds and dated supplier observations; self-review**.
 No CAD, circuit transient solution, measured process distribution, assembled

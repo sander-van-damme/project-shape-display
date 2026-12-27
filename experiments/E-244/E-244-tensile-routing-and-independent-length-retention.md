@@ -14,7 +14,7 @@ A common actuator can close many grips; a common continuous cord cannot replace
 those independent constraints. No machine is selected.
 
 Input main `3345b91`. Reproduce:
-`python3 experiments/E-244/checks/screen.py`.
+`python3 experiments/E-244/screen.py`.
 Evidence: **architecture hypotheses, exact linear-constraint calculations, ideal
 handoff replay and bounded geometry/time/force allocations; self-review**.
 No measurements, finite CAD, calibrated priors or quotes. All numerical inputs

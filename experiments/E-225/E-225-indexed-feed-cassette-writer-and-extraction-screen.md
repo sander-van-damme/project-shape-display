@@ -14,7 +14,7 @@ support on the existing plain bar bottom fails both parking and upper-rail
 clearance. No complete machine earns further local development or printing.
 
 Input main `297c990`. Reproduce:
-`python3 experiments/E-225/checks/indexed.py`.
+`python3 experiments/E-225/indexed.py`.
 Evidence: **mechanism hypotheses, exact finite-interval checks, ideal state
 replay and schedule/stock calculations with explicitly assumed bounds**.
 Self-review, no physical measurement, assembly CAD, process prior or purchased

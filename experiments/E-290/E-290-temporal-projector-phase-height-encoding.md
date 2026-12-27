@@ -7,7 +7,7 @@ builds-on: [E-289]
 
 
 **Temporal coding cancels static gain, but a clean phase waveform does not
-qualify height.** Run `python3 experiments/E-290/checks/E-290.py`.
+qualify height.** Run `python3 experiments/E-290/E-290.py`.
 A shared programmable projector replaces the sheet. On a stationary pixel,
 `I_j=A+C*cos(phi+2*pi*j/n)` lets Fourier quadrature cancel constant ambient A
 and positive gain C, avoiding spatial-centroid bias under direct linear return.

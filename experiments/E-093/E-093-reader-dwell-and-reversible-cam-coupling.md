@@ -22,7 +22,7 @@ deck and direct writer before commissioning another local mechanism. Do not
 keep granting each missing latch, clutch and proof as a free interface.
 
 Input main `90322c1`. Reproduce with
-`python3 experiments/E-093/checks/cam_coupling.py`.
+`python3 experiments/E-093/cam_coupling.py`.
 Evidence: deterministic planar contact, bounded kinematics and quasistatic
 support replay; self-review only. No fabricated parts, measured priors,
 probabilistic yield, force sizing or hardware qualification. All geometry is in

@@ -6,7 +6,7 @@ builds-on: [E-291]
 # Fixed-focus depth and diffraction screen
 
 **Paraxial wave-optics calculation, not measured lens performance.** Run
-`python3 experiments/E-292/checks/E-292.py`. This tests the
+`python3 experiments/E-292/E-292.py`. This tests the
 E-291 finite-depth obligation, not another code or threshold. Assume a spatially
 incoherent monochromatic 550-nm projector, uniform unobstructed circular pupil,
 fixed focus, on-axis small field, and perfect camera. Omit aberrations, temporal

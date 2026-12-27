@@ -14,7 +14,7 @@ column-carried height storage/grounded support as a changed combination. Keep
 larger, remotely packaged carousels as a conditional comparison, not a product.
 
 Input main `fcb4d17`. Reproduce:
-`python3 experiments/E-097/checks/stop_synthesis.py`.
+`python3 experiments/E-097/stop_synthesis.py`.
 Evidence: generated convex polygon prisms, finite overlap volumes, interval
 bounds and deterministic search; self-review only. No measured process prior,
 strength/contact-force solution, qualified indexer, assembled writer or hardware.

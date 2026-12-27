@@ -37,9 +37,9 @@ path. Reference states are alternatives, not simultaneous occupancy.
 From the repository root:
 
 ```sh
-python3 experiments/E-035/checks/a010_carriage_gate_check.py
-PYTHONPATH=experiments/E-035/checks python3 experiments/E-035/checks/a010_carriage_independent_recheck.py
-openscad --export-format binstl -o /dev/null experiments/E-035/checks/a010_bounded_carriage.scad
+python3 experiments/E-035/a010_carriage_gate_check.py
+PYTHONPATH=experiments/E-035 python3 experiments/E-035/a010_carriage_independent_recheck.py
+openscad --export-format binstl -o /dev/null experiments/E-035/a010_bounded_carriage.scad
 ```
 
 The checks produce reproducible **PASS** results for aperture radial

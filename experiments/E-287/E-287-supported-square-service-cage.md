@@ -11,7 +11,7 @@ but a trapped-body repair still requires extensive teardown. Evidence: analytica
 statics, linear plate FEA, rigid envelopes and allocated interfaces; self-reviewed,
 not physical qualification. No purchase/new print; E-281 remains optional.
 
-Reproduce with `python3 experiments/E-287/checks/E-287.py`,
+Reproduce with `python3 experiments/E-287/E-287.py`,
 `E-287-sheet.py --check` and `E-287-plate.py --check` in the same directory.
 The latter needs NumPy2.5.4/SciPy1.18.1/scikit-fem12.0.2 (tested versions).
 Source preserves further numerical detail; generated outputs are disposable.
@@ -172,7 +172,7 @@ Stop whole-guide sleeve/lock/fit development; one fault must not inherit free te
 
 **Flat rows have a nominal handoff window; mixed-height rows do not inherit it.**
 Park this passive two-plane fixture, not all downward service. Reproduce with
-`python3 experiments/E-287/checks/E-287-transfer.py`:32,040 interval cases,
+`python3 experiments/E-287/E-287-transfer.py`:32,040 interval cases,
 endpoint controls and dimensional bounds. Analytical envelopes, not contact/CAD
 or hardware qualification.
 

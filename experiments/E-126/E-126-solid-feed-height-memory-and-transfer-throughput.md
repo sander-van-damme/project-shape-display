@@ -16,7 +16,7 @@ machine. Input main `723b71a`; no physical measurements or hardware qualificatio
 Reproduce with Python standard library:
 
 ```
-python3 experiments/E-126/checks/solid_feed.py
+python3 experiments/E-126/solid_feed.py
 ```
 
 Evidence: analytical bounds, generated sphere/blade swept-section checks and an

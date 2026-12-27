@@ -13,7 +13,7 @@ Output seating alone cannot authorize another packet. No complete machine, accep
 outage displacement, fabrication candidate or hardware reliability is established.
 
 Input main `2eb573f`; LAB-246. Reproduce with Python 3 standard library:
-`python3 experiments/E-146/checks/permission.py` (disposable JSON).
+`python3 experiments/E-146/permission.py` (disposable JSON).
 Evidence: generated rectangular solids, exact interval certificates, finite state
 counterexamples and lumped elastic impact bounds; self-review, no external review,
 calibrated process prior, assembly CAD, physical measurement or purchased BOM.

@@ -11,7 +11,7 @@ captured lateral reaction changes its force margin. Stop a free-tail stationary
 capstan as height memory; an explicitly retained tail remains possible but pays a
 large reversal-force penalty. Neither warrants fabrication or a new selected architecture.
 
-Input main `90ac217`. Reproduce: `python3 experiments/E-163/checks/screen.py`.
+Input main `90ac217`. Reproduce: `python3 experiments/E-163/screen.py`.
 Evidence: source analogies, analytical equilibrium, finite planar aperture polygons,
 deterministic bounded scenarios and self-review. No calibrated manufacturing prior,
 complete CAD, elastic/contact dynamics, measurements or independent review. JSON is

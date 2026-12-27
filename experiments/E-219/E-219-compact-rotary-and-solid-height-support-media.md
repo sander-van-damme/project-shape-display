@@ -12,7 +12,7 @@ of handling lanes. Neither earns writer/contact refinement or printing. These
 are scoped failures, not rejection of rotary or solid-length memory principles.
 
 Input main `e36bdd7`. Reproduce:
-`python3 experiments/E-219/checks/media.py` (stdlib, stdout only).
+`python3 experiments/E-219/media.py` (stdlib, stdout only).
 Evidence: **constructed geometry, exact discrete enumeration and calculations
 with labelled assumptions**; self-review. No CAD, sourced process distributions,
 quotes or physical measurements. Five heights 0/10/20/30/40 mm are a comparison

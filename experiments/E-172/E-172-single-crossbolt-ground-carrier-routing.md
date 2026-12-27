@@ -14,8 +14,8 @@ One fewer selector has not established a complete-machine advantage. No further
 crossbolt guides/brake geometry, printing, purchases or machine selection.
 
 Inputs `6af327f` / LAB-281 and extension `75b842d` / LAB-282. Reproduce:
-`python3 experiments/E-172/checks/routing.py` and
-`python3 experiments/E-172/checks/scheduling.py` (standard library).
+`python3 experiments/E-172/routing.py` and
+`python3 experiments/E-172/scheduling.py` (standard library).
 Evidence: finite rectangular solids, quasistatic contact, deterministic bounds,
 event/state replay and conditional timing/cost calculations; self-review only.
 No physical measurements, process priors, sourced prices, qualified forces/rates,

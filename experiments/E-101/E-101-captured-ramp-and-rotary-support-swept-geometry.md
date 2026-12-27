@@ -12,7 +12,7 @@ cam axes. Stop force/valve refinement of these two layouts. Reopen through
 changed ground-return routing or axis tiers, not another full-width rail sweep.
 
 Input main `ad68a58`. Reproduce:
-`python3 experiments/E-101/checks/support_geometry.py`.
+`python3 experiments/E-101/support_geometry.py`.
 Evidence: generated finite contact geometry, solid-box intersections and
 analytical bounds; self-review. No CAD export, contact solver, sourced process
 prior, physical measurement or hardware acceptance. Dimensions below are

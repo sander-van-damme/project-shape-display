@@ -14,7 +14,7 @@ ordinary upper guide collides. The changed principle is real; a competitive
 complete machine has not been established. No printing is justified.
 
 Input main `2a55395`. Reproduce with standard Python:
-`python3 experiments/E-249/checks/screen.py` (imports E-167's convex
+`python3 experiments/E-249/screen.py` (imports E-167's convex
 polygon intersection). Evidence: **calculation, nominal rigid-section enumeration
 and bounded envelopes; self-review**. No contact dynamics, CAD, process priors,
 priced BOM, measured load capacity or physical qualification. Five levels

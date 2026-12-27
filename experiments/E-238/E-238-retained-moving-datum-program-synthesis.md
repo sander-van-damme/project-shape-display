@@ -15,7 +15,7 @@ to 160 channels/$508.60 but leave only .15-mm margin at the .35-mm adverse
 error bound. No local decoder, tooth, keeper, scanner or print is selected.
 
 Input main `4c48018`. Reproduce with
-`python3 experiments/E-238/checks/screen.py` (stdlib; stdout only).
+`python3 experiments/E-238/screen.py` (stdlib; stdout only).
 Evidence: **exact finite synthesis, ideal support replay and calculations under
 labelled assumptions; self-review**. No sourced process distribution, quoted BOM,
 finite routed CAD, contact dynamics or physical measurement. Five heights

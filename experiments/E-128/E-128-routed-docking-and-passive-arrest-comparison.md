@@ -17,7 +17,7 @@ BOM or fabrication; this is a contact/geometry counterexample result.
 Input main `3c26e91`. Run:
 
 ```
-python3 experiments/E-128/checks/docking_arrest.py
+python3 experiments/E-128/docking_arrest.py
 ```
 
 Python 3/NumPy; imports E-127's retained polygon/gear source. Output is disposable

@@ -15,7 +15,7 @@ or all frequency-selective supports. Keep the screw and E-148 field jaw as contr
 no machine, physical qualification, print, purchase or staffing selected.
 
 Input main `26858a3`. Reproduce with Python/NumPy and a C++17 compiler:
-`python3 experiments/E-150/checks/probe.py`.
+`python3 experiments/E-150/probe.py`.
 Compile products/JSON are disposable, in run-owned scratch when available.
 Evidence: sourced modeling principles, assigned-parameter elastic/contact simulation,
 finite contact envelopes and analytical bounds. Self-review only. This is a

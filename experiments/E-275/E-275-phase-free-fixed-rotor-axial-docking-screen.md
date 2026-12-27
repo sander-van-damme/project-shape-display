@@ -7,7 +7,7 @@ builds-on: [E-274, E-273, E-272, E-270, E-269]
 
 **PARK the fixed-rotor, sliding-square-shaft, axial friction construction.** Fixing the band drums removes E-274's axial band rub; circular underside friction removes E-273's common rigid-socket phase condition. Those are real topology changes. They do not supply adequate contact force, a no-lift resident reaction, tolerant internal coupling or recoverable height readback. At assumed torque .35 Nmm and friction .3, the optimistic effective radius1.5 mm requires **.778 N** with frictionless supports, versus an inherited .785-N throw figure before any losses. A uniform-pressure3.2-mm full face instead requires **1.094 N**. Neither is a measured friction result or force rating.
 
-Reproduce `python3 experiments/E-275/checks/docking.py --check`; omit the flag for tables. Requires Python/NumPy. Evidence: **assumptions, contact bounds, finite envelopes and ideal fault replay**, self-reviewed. No CAD fit, safe speed or physical qualification. The contact/selection failure stops gameplay/local/preparation/stress and whole bought/assembly ledger updates; E-270–274 retain their scopes.
+Reproduce `python3 experiments/E-275/docking.py --check`; omit the flag for tables. Requires Python/NumPy. Evidence: **assumptions, contact bounds, finite envelopes and ideal fault replay**, self-reviewed. No CAD fit, safe speed or physical qualification. The contact/selection failure stops gameplay/local/preparation/stress and whole bought/assembly ledger updates; E-270–274 retain their scopes.
 
 ## Constructed selectable power path
 

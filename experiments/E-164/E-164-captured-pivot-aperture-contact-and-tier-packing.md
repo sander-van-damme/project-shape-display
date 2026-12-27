@@ -14,7 +14,7 @@ This is a constructed packing option, not a minimum depth or a complete lock.
 No inventory advantage over a returned jaw or A-019 laminate has been established.
 
 Input main `707f9eb`. Reproduce:
-`python3 experiments/E-164/checks/probe.py`.
+`python3 experiments/E-164/probe.py`.
 Evidence: analytic finite solids, quasistatic equilibrium, explicit coherent bounds
 and self-review. No measurement, calibrated prior, compliant contact, dynamic return,
 manufacturing yield, complete CAD or independent review. JSON output is disposable.

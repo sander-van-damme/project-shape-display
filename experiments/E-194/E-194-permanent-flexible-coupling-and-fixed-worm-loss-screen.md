@@ -15,7 +15,7 @@ light-load/low-friction corner. No machine selected; no print or purchase propos
 Input main `86ddd4e`. Reproduce with Python 3 + NumPy:
 
 ```
-OPENBLAS_NUM_THREADS=1 python3 experiments/E-194/checks/coupling.py
+OPENBLAS_NUM_THREADS=1 python3 experiments/E-194/coupling.py
 ```
 
 Evidence: finite envelopes, analytical dynamics/energy and self-review; no contact

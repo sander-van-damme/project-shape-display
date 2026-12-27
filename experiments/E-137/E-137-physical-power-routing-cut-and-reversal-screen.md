@@ -14,7 +14,7 @@ one direction; opposite parallel checks restore them. This is a scoped circuit
 failure, not rejection of all hydraulic, directed or nonlinear routing.
 
 Input main `74dec07`; LAB-237. Reproduce with Python 3 + NumPy:
-`OPENBLAS_NUM_THREADS=1 python3 experiments/E-137/checks/routing_cut.py`.
+`OPENBLAS_NUM_THREADS=1 python3 experiments/E-137/routing_cut.py`.
 Retain source; JSON is disposable. Evidence: graph enumeration, linear-network
 calculation, analytical bounds and self-review. No CAD, dynamic contact/CFD,
 calibrated fabrication prior, price quote, hardware measurement or yield claim.

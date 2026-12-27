@@ -67,7 +67,7 @@ Commands run from the repository root:
 ```sh
 python3 experiments/E-018/analysis/coupon_protocol.py --check
 openscad --export-format binstl -o /dev/null -D 'part="assembly"' experiments/E-018/cad/four_plane_mask_coupon.scad
-python3 experiments/E-046/checks/compatibility_screen.py
+python3 experiments/E-046/compatibility_screen.py
 ./repo check
 ```
 

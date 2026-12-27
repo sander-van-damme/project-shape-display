@@ -10,7 +10,7 @@ park manual casting before mold-detail optimization.** Unlike E-280 screw-only
 casting, this removes dominant body deposition and the nut/body joint. Shared
 core tooling or supplied finished bodies must also remove handling. Calculated
 scenarios, not mold CAD, a quote, material selection or physical qualification.
-Run `python3 experiments/E-284/checks/process.py`.
+Run `python3 experiments/E-284/process.py`.
 
 ## Construction and complete mechanism
 
@@ -157,7 +157,7 @@ not qualified by published service guidance.** Retain it as a conditional suppli
 process, not an order-ready part or a demonstrated cheaper machine. This changes
 the manufacturing route of the same integral body; it does not create another
 local mechanism. Reproduce bounds with
-`python3 experiments/E-284/checks/supplied.py`.
+`python3 experiments/E-284/supplied.py`.
 
 The proposed PA12 body is printed separately from the resident screw, cleaned
 and gauged by the supplier, then installed individually. No mold/core removal,

@@ -15,7 +15,7 @@ No powered-pawl comparison, writer routing, machine schedule or fabrication
 is earned before that boundary is resolved.
 
 Input main `b7ec21b`. Reproduce with
-`python3 experiments/E-117/checks/tapered_transfer.py`.
+`python3 experiments/E-117/tapered_transfer.py`.
 Standard-library deterministic finite-section geometry and analytical bounds;
 no random seed, material/process prior, measurement, dynamic contact solver,
 3D assembly acceptance or hardware qualification. All errors, friction and

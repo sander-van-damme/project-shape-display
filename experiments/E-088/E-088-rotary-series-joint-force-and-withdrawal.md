@@ -12,7 +12,7 @@ a spring and angular return stops exposes force, recoil and parking conflicts.
 There is no complete writer survivor or hardware qualification.
 
 Input main `e76b180`. Reproduce:
-`python3 experiments/E-088/checks/series_joint.py`.
+`python3 experiments/E-088/series_joint.py`.
 Source imports E-087's convex polygon operations. Dimensions, errors, elastic
 properties, loads, force/stress limits and timing are **explicit assumed
 scenarios**, not sourced X1C priors or physical measurements. This is one joint

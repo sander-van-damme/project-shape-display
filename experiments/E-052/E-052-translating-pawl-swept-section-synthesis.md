@@ -24,7 +24,7 @@ improvement from this screen.
 
 ## Geometry, uncertainty and transitions
 
-Run `python3 experiments/E-052/checks/pawl_sweep.py` (standard
+Run `python3 experiments/E-052/pawl_sweep.py` (standard
 library). Units mm. A vertical web of width `w` carries five rectangular teeth
 at 10-mm spacing over 40-mm travel, protruding `r`. A rectangular pawl of lateral
 length `L` slides toward the web to overlap a tooth by nominal `o`, with its top

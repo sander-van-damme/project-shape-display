@@ -12,7 +12,7 @@ Do not count modularization as solved: grounded supports cannot hold a rail
 that must translate 2.5 mm. No print, procurement or architecture selection.
 
 Input main `242b2db`; reproduce with
-`python3 experiments/E-062/checks/rail_bound.py`.
+`python3 experiments/E-062/rail_bound.py`.
 Evidence: linear elastic calculation with discrete point loads, not CAD,
 contact simulation, calibrated material data or physical measurements.
 This bounded investigation asks whether shared-line bending alone consumes

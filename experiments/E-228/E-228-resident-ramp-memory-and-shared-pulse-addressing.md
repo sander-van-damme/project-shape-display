@@ -7,7 +7,7 @@ builds-on: [E-216, E-217, E-220, E-221, E-222, E-227, E-139, E-156, A-019, E-165
 
 **Park the resident-ramp embodiment. Retain six-pulse crossed-support programming for one complete shared-mask writer screen, not local mechanism development.** Moving height memory into 6,400 permanent ramps removes shoe acquisition/reset, but adds swept depth, sliding force and supports without removing independent head retention. A simpler control instead reduces E-220's bank selectors from 1,280 to **480**, conditionally, by changing the physical stroke code. Neither is a selected machine; no fabrication or hardware performance is established.
 
-Input main `37b2dca`. Reproduce with `python3 experiments/E-228/checks/screen.py` (stdlib, stdout only). Evidence: **architecture hypotheses, exact ideal state replay, bounded calculations and constrained integer synthesis; self-review**. All non-product numerical inputs are assumptions, not sourced process priors or prices. Five levels at 0/10/20/30/40 mm are comparison workloads, not an approved height-resolution restriction.
+Input main `37b2dca`. Reproduce with `python3 experiments/E-228/screen.py` (stdlib, stdout only). Evidence: **architecture hypotheses, exact ideal state replay, bounded calculations and constrained integer synthesis; self-review**. All non-product numerical inputs are assumptions, not sourced process priors or prices. Five levels at 0/10/20/30/40 mm are comparison workloads, not an approved height-resolution restriction.
 
 ## Obligations reconstructed before choosing a transaction
 

@@ -15,7 +15,7 @@ product. The feasible-machine Pareto set remains empty.
 
 Original input main `aec242d`; finite deck itinerary revised from E-095 at
 `5b6151a`. Reproduce with
-`python3 experiments/E-094/checks/system_budget.py`.
+`python3 experiments/E-094/system_budget.py`.
 Evidence: deterministic schedule/budget calculation using E-089/E-083 source,
 explicit uncertainty scenarios and self-review; no new contact model, sourced
 prices, measured manufacturing priors, hardware timing or independent validation.

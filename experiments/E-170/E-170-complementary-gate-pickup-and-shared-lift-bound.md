@@ -16,7 +16,7 @@ the fixed plate. These are distinct geometric failures, not a rejection of all
 shared power or column rotation. No machine selection or printing follows.
 
 Input main `6f6b8ee`; LAB-278. Reproduce:
-`python3 experiments/E-170/checks/transfer.py`.
+`python3 experiments/E-170/transfer.py`.
 Standard-library finite polygon clipping, independent separating-axis checks,
 analytical set inclusion and optimistic schedule arithmetic. Self-review only;
 no contact dynamics, calibrated manufacturing prior, material allowable,

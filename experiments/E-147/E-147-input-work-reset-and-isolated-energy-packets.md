@@ -11,7 +11,7 @@ Source disconnection, nonrepeat and arrest are separate requirements. No machine
 selection, accepted outage travel or fabrication follows.
 
 Input main `8f0239c`; LAB-247. Reproduce with Python 3 standard library:
-`python3 experiments/E-147/checks/authority.py`.
+`python3 experiments/E-147/authority.py`.
 Evidence: explicit connection intervals, finite reset-state search, conservative
 energy ledgers and analytical bounds. Self-review; no assembly CAD, calibrated
 process distributions, contact dynamics, measurements or independent validation.

@@ -24,7 +24,7 @@ out of the tooth plane; they require separate 3D packing and interference checks
 
 ## Model and independent bound
 
-Run `python3 experiments/E-053/checks/guide_bound.py`.
+Run `python3 experiments/E-053/guide_bound.py`.
 It imports E-052's swept evaluator and replays its twenty unequal five-state
 transitions for fitting witnesses. Nine deterministic combinations use error
 `e=0.15/0.35/0.60 mm` and engaged guide span `g=0/0.4/0.9 mm`; no random seed.

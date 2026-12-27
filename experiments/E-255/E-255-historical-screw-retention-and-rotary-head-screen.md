@@ -20,7 +20,7 @@ drives or a complete purchasable BOM. Trial5 is not the identified successful pr
 
 Evidence: source inspection, analytical bounds, schedules, ideal replay and supplier
 observations; **self-review, no new physical tests**. Reproduce with
-`python3 experiments/E-255/checks/screen.py`; stdout is disposable.
+`python3 experiments/E-255/screen.py`; stdout is disposable.
 Rates/costs are assumptions; E-254's convenience sample is not representative play.
 
 ## Recovered mechanism and dependency boundary

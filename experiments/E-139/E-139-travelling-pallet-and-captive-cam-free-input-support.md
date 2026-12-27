@@ -16,7 +16,7 @@ outage motion. Stage 02 specifies no acceptable outage drop; none is invented.
 Input main `7baed94`. Reproduce with Python 3 and NumPy:
 
 ```
-python3 experiments/E-139/checks/support.py
+python3 experiments/E-139/support.py
 ```
 
 Evidence: **finite offset-wall/roller geometry, contact-force calculations,

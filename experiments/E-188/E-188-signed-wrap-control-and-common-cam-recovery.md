@@ -15,7 +15,7 @@ unproved. No complete machine, purchased actuator or printing is accepted.
 Input main `239e958`; LAB-309. Reproduce with Python 3 standard library:
 
 ```
-python3 experiments/E-188/checks/control.py
+python3 experiments/E-188/control.py
 ```
 
 Evidence: primary-source topology, analytical band equilibrium, imposed planar

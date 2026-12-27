@@ -26,12 +26,12 @@ Select **one guided 30° friction cone per pixel**, with a captured full-length 
 
 ## Evidence and delivery
 
-[Downloadable engineering report PDF](checks/E-304-engineering-report.pdf) combines the investigation, drawings, verification limits and owner test instructions.
+[Downloadable engineering report PDF](E-304-engineering-report.pdf) combines the investigation, drawings, verification limits and owner test instructions.
 
-- [Previous failures and architecture/engagement comparison](checks/evidence-and-selection.md): physical owner observations separated from CAD and untested hypotheses; single cone, flat face, guided teeth, two clutches in series, collet and wrap alternatives.
-- [Full-length selector study](checks/selector-study.md): bending, torsion, local shear, buckling, axial shortening, supports, manufacturing, rod joints and thermal effects.
-- [Concrete mechanism, tolerances, force paths, component and cost budget](checks/mechanism-and-budget.md). Broad full-system screening allowance€1,300–3,800 excludes labour and is not a vendor-qualified actuator/BOM quote.
-- [Primary sources and observed stock prices](checks/sources.md), [reproducible calculations/CAD/checks](checks/reproduce.md), [verification record](checks/verification.md).
+- [Previous failures and architecture/engagement comparison](evidence-and-selection.md): physical owner observations separated from CAD and untested hypotheses; single cone, flat face, guided teeth, two clutches in series, collet and wrap alternatives.
+- [Full-length selector study](selector-study.md): bending, torsion, local shear, buckling, axial shortening, supports, manufacturing, rod joints and thermal effects.
+- [Concrete mechanism, tolerances, force paths, component and cost budget](mechanism-and-budget.md). Broad full-system screening allowance€1,300–3,800 excludes labour and is not a vendor-qualified actuator/BOM quote.
+- [Primary sources and observed stock prices](sources.md), [reproducible calculations/CAD/checks](reproduce.md), [verification record](verification.md).
 - [One owner test package](../../owner-print-tests/2026-10-25-guided-matrix-clutch/test.md), including actual STLs, configured X1 Carbon Bambu 3MF, tolerance samples, shared drive, drawings and blank results form. Its explicit status governs printing; a generated archive alone is not READY.
 
 **Stop:** one meaningful validation package prepared. No issue, purchase, automatic print campaign or further development is initiated. Owner feedback and an explicit decision are required before continuation.

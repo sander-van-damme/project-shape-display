@@ -7,7 +7,7 @@ builds-on: [E-277, E-276, E-260]
 
 **Park the sampled M4/open-tube full-board combination before joint CAD.** It removes printed mating threads and inaccessible cavity support, but adds purchased stock, two end joins and a nut insertion per column. At half-square pitch, the four-output S50 control rises from31.07 to75.98 s for the worst local reveal at the same assumed850 rpm. Favorable assembled purchasing scenario is$1714, not a delivered quote. Faster qualified drives and cheaper controlled stock could change the decision; metal threads as a principle are not rejected.
 
-Run `python3 experiments/E-278/checks/stock.py --check`; omit flag for all tables. **Evidence:** supplier listings checked2026-10-14, conditional schedule replay, rigid bounds and labor allocations; self-review, no CAD/contact simulation or physical measurements. E-276/E-277 printed controls remain conditional too.
+Run `python3 experiments/E-278/stock.py --check`; omit flag for all tables. **Evidence:** supplier listings checked2026-10-14, conditional schedule replay, rigid bounds and labor allocations; self-review, no CAD/contact simulation or physical measurements. E-276/E-277 printed controls remain conditional too.
 
 ## Changed construction and sourced boundaries
 

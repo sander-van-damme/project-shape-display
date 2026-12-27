@@ -15,7 +15,7 @@ earns a complete machine, cost, outage or reliability pass.
 Input main `7e61db6`; LAB-307. Reproduce with Python 3 standard library:
 
 ```
-python3 experiments/E-187/checks/transfer.py
+python3 experiments/E-187/transfer.py
 ```
 
 Evidence: finite **axial sections**, analytical interval bounds, signed lumped

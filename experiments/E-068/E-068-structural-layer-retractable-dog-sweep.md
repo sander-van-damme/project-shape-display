@@ -13,7 +13,7 @@ unload travel or individually sequenced latch release. Enlarging its acquisition
 mouth alone cannot supply that compliance.
 
 Input main `0e218d8`. Reproduce with
-`python3 experiments/E-068/checks/dog_sweep.py`; `--all` emits every
+`python3 experiments/E-068/dog_sweep.py`; `--all` emits every
 case and rejection. Standard-library deterministic enumeration, no random seed.
 Evidence: finite extruded box sweeps, independent geometric bounds and necessary
 transfer/timing calculations. No complete CAD, contact solver, physical data,

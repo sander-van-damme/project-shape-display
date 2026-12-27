@@ -14,7 +14,7 @@ gates: 2,560 gates / eight heads / 29.403 s**, even granting unbuilt routing and
 continuous arrest. Compact media is a useful hypothesis, not a selected machine.
 
 Input main `43e051d`. Reproduce:
-`python3 experiments/E-224/checks/rails.py`.
+`python3 experiments/E-224/rails.py`.
 Evidence: **mechanism construction, ideal support replay, necessary geometric
 inequalities and schedule/stock calculations under labelled bounds**. Self-review;
 no assembly CAD, measured process envelope, actuator quotation or physical pass.

@@ -18,7 +18,7 @@ No print or hardware-performance claim follows.
 
 Input main `7c3511f`; deterministic rigid geometry calculation, not physical
 measurement, dynamic/contact equilibrium, FEA or calibrated manufacturing data.
-Run `python3 experiments/E-055/checks/angular_slot.py`.
+Run `python3 experiments/E-055/angular_slot.py`.
 
 ## Construction and independent check
 

@@ -7,7 +7,7 @@ builds-on: [E-267, E-259, E-270]
 
 **Coarse offset channels have a conditional spatial route; the tested fine-pitch route fails. Sixteen catalog encoder channels exceed $1500 even at the favorable whole-machine allocation.** Bare motors preserve a conditional coarse $1500 research comparison, with substantial unquoted transmission, feedback, support and readback work. Stop before pulley, coupler or guide refinement. Retain one direct encoder spindle as a slower, simpler control. No hardware selection, print, purchase or safe RPM follows.
 
-Reproduce `python3 experiments/E-271/checks/routing.py --check`; omit the flag for layouts/ledgers, add `--slower` for serial timing. Evidence: catalog inputs, conservative swept boxes and allocations; self-review, not CAD fit, manufacture or physical qualification.
+Reproduce `python3 experiments/E-271/routing.py --check`; omit the flag for layouts/ledgers, add `--slower` for serial timing. Evidence: catalog inputs, conservative swept boxes and allocations; self-review, not CAD fit, manufacture or physical qualification.
 
 ## Actual catalog envelopes first
 

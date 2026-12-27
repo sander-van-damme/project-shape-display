@@ -16,7 +16,7 @@ This is a conditional time/cost intersection, not an available drive or a
 qualified machine. No product architecture is selected.
 
 Input main `407e41e`. Reproduce:
-`python3 experiments/E-083/checks/bank_schedule.py`.
+`python3 experiments/E-083/bank_schedule.py`.
 Standard-library deterministic state replay, force bounds and accounting; no
 random seed, empirical manufacturing distribution, field/contact solver, CAD
 assembly or measurement. All force, strength, mass, acceleration and cost

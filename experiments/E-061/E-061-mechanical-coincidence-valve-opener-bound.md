@@ -10,7 +10,7 @@ floating equal-arm beam; stop refining its two-series-fluid-gate embodiment.
 This calculation establishes a nonempty bounded kinematic window, not a
 pitch-compatible mechanism, seal qualification or architecture selection.
 Input main `f94b693`; reproduce with
-`python3 experiments/E-061/checks/coincidence_bound.py`.
+`python3 experiments/E-061/coincidence_bound.py`.
 No sourced process priors, physical measurements, CAD or contact simulation.
 All dimensions, forces and uncertainty intervals below are exploratory bounds.
 

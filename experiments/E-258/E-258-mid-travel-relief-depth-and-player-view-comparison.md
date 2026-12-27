@@ -22,7 +22,7 @@ Only their original three windows are timed here; the additional dungeon/cave ex
 are qualitative checks. Evidence is deterministic geometry/scheduling and labelled
 machine-wide uncertainty bounds; no new physical measurement or observed-play trial.
 
-Reproduce `python3 experiments/E-258/checks/player_view.py`.
+Reproduce `python3 experiments/E-258/player_view.py`.
 `--figures DIR` additionally uses matplotlib to emit a three-page PDF and PNGs:
 river and ravine A/B/C at both pitches, then physical depth and walls. All faces are
 actual cell tops/risers at equal XYZ scale. A/B deliberately end in the **same shape**:

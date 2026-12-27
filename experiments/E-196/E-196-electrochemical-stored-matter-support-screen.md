@@ -13,7 +13,7 @@ A micron chemical switch controlling a dry support is a different, unbuilt route
 No architecture, purchase or print selected.
 
 Input main `84da421`. Reproduce:
-`python3 experiments/E-196/checks/stored_matter.py`.
+`python3 experiments/E-196/stored_matter.py`.
 Standard library; deterministic analytical/finite-section screening, self-review.
 No electrochemical transport simulation, assembled CAD, calibrated process prior,
 measurement, lifetime qualification or sourced BOM. All loads, strength, error,

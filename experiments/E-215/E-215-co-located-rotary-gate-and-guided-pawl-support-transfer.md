@@ -13,7 +13,7 @@ spanner also crosses lower lugs. These are scoped contact/access contradictions,
 not bans on co-location, rotating supports, axial writing or sliding pawls.
 No dimensional/material optimization, purchase or fabrication is justified.
 
-Input main `e96a7d4`. Reproduce: `python experiments/E-215/checks/transfer.py`
+Input main `e96a7d4`. Reproduce: `python experiments/E-215/transfer.py`
 (standard library). Evidence: finite rectangular/circular prisms, exact axial
 unions, analytic contact/clipping bounds, sampled nominal ring motion and
 necessary signed force/timing/cost calculations. **Self-review only**; no measured

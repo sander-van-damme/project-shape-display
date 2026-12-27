@@ -12,7 +12,7 @@ corners. A new transverse-pin route clears two adjacent outputs but intersects a
 third unchanged row. Failures apply to these embodiments, not all screws or friction
 materials. No complete machine is admitted; no printing or purchase is justified.
 
-Input main `b790ab9`. Reproduce: `python3 experiments/E-132/checks/heads.py`.
+Input main `b790ab9`. Reproduce: `python3 experiments/E-132/heads.py`.
 Standard library; JSON is reproducible and not retained. Evidence: finite rigid
 output/contact prisms, conservative drive envelopes, analytical dynamics and
 numerical consistency checks. No complete drive CAD, qualified capture/controller,

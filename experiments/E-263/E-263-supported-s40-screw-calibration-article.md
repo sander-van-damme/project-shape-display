@@ -53,14 +53,14 @@ not an FDM distribution. Stop on forced assembly; no fine-adjustment campaign.
 
 ## Reproduction and preserved negative controls
 
-Source: `experiments/E-263/checks/article.scad`, `export.py`, `check.py`.
+Source: `experiments/E-263/article.scad`, `export.py`, `check.py`.
 Use a clean BOSL2 checkout136e6367e65d52196a3ea51d03156f8b622c60fc namedBOSL2;
 export verifies revision/clean status. Original OpenSCAD2023.09.11, Python
 NumPy/trimesh/manifold3d. In a scratch output directory:
 
 ```
-python3 experiments/E-263/checks/export.py --bosl2 /path/BOSL2 --output /scratch/exports
-python3 experiments/E-263/checks/check.py /scratch/exports --pack /scratch/old-comparator.stl
+python3 experiments/E-263/export.py --bosl2 /path/BOSL2 --output /scratch/exports
+python3 experiments/E-263/check.py /scratch/exports --pack /scratch/old-comparator.stl
 ```
 
 This reproduces retired geometry, **not a print instruction**. CGAL ASCII last-digit
@@ -105,7 +105,7 @@ The original owner feedback was committed at b9ab170 (former `.agents/advice/fee
 No result about actual print yield follows. Retire the old offer and remove its
 STL; keep CAD/checks and this evidence. No replacement is READY or required now.
 
-Reproduce `python3 experiments/E-263/checks/manufacturing.py`.
+Reproduce `python3 experiments/E-263/manufacturing.py`.
 It reads the exact old plate from Git at d0e2470, without dependencies or retained
 output. Mesh envelope checks across91 horizontal roll angles and an independent
 analytical calculation agree. Guide intervals are independently reconstructed

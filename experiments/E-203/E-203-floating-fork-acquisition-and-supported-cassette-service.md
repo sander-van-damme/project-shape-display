@@ -16,7 +16,7 @@ access from another plane. These are scoped embodiment failures, not bans on
 floating forks, tapered transfer, direct sliders or row cassettes.
 
 Input main `b6011cd`; LAB-330. Reproduce with
-`python3 experiments/E-203/checks/fork_service.py`.
+`python3 experiments/E-203/fork_service.py`.
 Standard-library finite solids, exact translational box sweeps, E-202 clipped
 frustum paths, analytical contact bounds and support-connectivity controls.
 Self-review only; no measurements, probabilistic yield, contact dynamics,

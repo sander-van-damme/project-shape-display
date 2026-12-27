@@ -17,7 +17,7 @@ multiple elevators and independent heads need separate models.
 
 ## Mechanism and exact search
 
-Input `f43fb78`; run `python3 experiments/E-051/checks/elevator_bound.py`.
+Input `f43fb78`; run `python3 experiments/E-051/elevator_bound.py`.
 One elevator carries 80/160 independently selectable rigid grippers at equal
 vertical offset. Capture at old height precedes local pawl release; the column
 follows the elevator until its target, where support transfers to its pawl.
@@ -72,7 +72,7 @@ abstract graph. No geometry, yield or hardware validation is claimed.
 
 ## Capture policy and symmetric loaded-surface limits
 
-Input `3e4b033`; run `python3 experiments/E-051/checks/capture_load.py`.
+Input `3e4b033`; run `python3 experiments/E-051/capture_load.py`.
 All 64 capture assignments on the sweep were enumerated. Release at first
 subsequent target weakly minimizes mass; later release only adds occupied
 segments. Delaying downward cells until descent gives attached counts

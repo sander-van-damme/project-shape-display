@@ -14,7 +14,7 @@ needs 640 across eight. A shared sweep instead restores 6,400 resident catches.
 None earns local contact development or printing.
 
 Input main `48b75b5`. Reproduce:
-`python3 experiments/E-221/checks/writer.py` (stdlib, stdout only).
+`python3 experiments/E-221/writer.py` (stdlib, stdout only).
 Evidence: **mechanism hypotheses, exact ideal state replay and necessary-condition
 calculations using explicitly assumed bounds**. Self-review; no constructed
 assembly, process distributions, vendor quotations or physical measurements.

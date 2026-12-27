@@ -15,7 +15,7 @@ is a complete selector. Further dimensional tuning does not resolve the missing
 conditional recapture operation.
 
 Input main `2be0701`. Reproduce:
-`python3 experiments/E-119/checks/split_cage.py`.
+`python3 experiments/E-119/split_cage.py`.
 Deterministic standard-library boxes, affine translation paths, contact equilibrium
 and interval bounds; no random sampling, sourced priors, hardware measurements,
 CAD release or qualification. Dimensions and errors are **epistemic scenarios**,

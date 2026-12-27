@@ -13,7 +13,7 @@ latch. Keep positive mechanical coincidence as the isolation control, with its
 existing reset/force/channel costs. No architecture, purchase or print selected.
 
 Input main `4d5ad7e`. Reproduce:
-`python3 experiments/E-135/checks/wave_screen.py` (Python + NumPy).
+`python3 experiments/E-135/wave_screen.py` (Python + NumPy).
 Evidence: primary-source discovery, exact linear-response calculations,
 96 deterministic coupled-bank scenarios, exact transient oscillator propagation,
 and necessary-condition accounting. No measured X1C priors, stochastic yield,

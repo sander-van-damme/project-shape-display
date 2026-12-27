@@ -15,7 +15,7 @@ neither rejects all Weston brakes nor accepts an outage drop or complete machine
 Input main `754bb3d`. Reproduce with Python 3 and NumPy:
 
 ```
-OPENBLAS_NUM_THREADS=1 python3 experiments/E-140/checks/brake.py
+OPENBLAS_NUM_THREADS=1 python3 experiments/E-140/brake.py
 ```
 
 Evidence: sourced operating principles, signed analytical mechanics, deterministic

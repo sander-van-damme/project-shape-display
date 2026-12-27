@@ -16,7 +16,7 @@ no geometry, motor capability, priced assembly or physical qualification passes.
 Input main `a791ec4`. Reproduce with Python standard library:
 
 ```
-python3 experiments/E-190/checks/transport.py
+python3 experiments/E-190/transport.py
 ```
 
 Evidence: deterministic state replay, finite solid collision, exact scheduling

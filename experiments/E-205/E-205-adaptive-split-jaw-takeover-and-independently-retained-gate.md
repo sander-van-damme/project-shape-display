@@ -15,7 +15,7 @@ assembly advantage. Neither is a complete supported handoff. Reconsider shared
 return/load-seat combinations from E-166 before further underside access work.
 
 Input main `5b00d5c`; LAB-332. Reproduce:
-`python3 experiments/E-205/checks/takeover.py` (standard library;
+`python3 experiments/E-205/takeover.py` (standard library;
 imports retained E-204/E-203/E-202 primitives). Finite rectangular geometry,
 contact-footprint reconstruction, bounded elasticity and self-review. No physical
 measurements, calibrated probability distributions, material qualification,

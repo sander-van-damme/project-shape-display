@@ -1,6 +1,6 @@
 ## Fixed witness camera: simultaneous board-to-reader datum
 
-Run `python3 experiments/E-293/checks/E-293-witness.py` (NumPy).
+Run `python3 experiments/E-293/E-293-witness.py` (NumPy).
 **Ideal pinhole geometry and exact sensitivity witnesses, not measured accuracy.**
 A separate fixed overhead camera can observe the moving reader and board together,
 removing the common vertical-motion blindness of riding references. This is a

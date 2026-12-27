@@ -6,7 +6,7 @@ builds-on: [E-282, E-278, E-276, E-262, E-277]
 # Closed-stock bodies with retained printed screws
 
 
-**Retain hollow aluminium stock with the printed lead-3 pair as a conditional comparator.** This separates E-278's expensive sampled ASA body from its slow purchased M4 thread. It removes the maker-made longitudinal seam and channel deposition,not the two end joints. Run `python3 experiments/E-283/checks/closed_stock.py`. Sourced listings and calculations,self-review;no CAD assembly or physical qualification.
+**Retain hollow aluminium stock with the printed lead-3 pair as a conditional comparator.** This separates E-278's expensive sampled ASA body from its slow purchased M4 thread. It removes the maker-made longitudinal seam and channel deposition,not the two end joints. Run `python3 experiments/E-283/closed_stock.py`. Sourced listings and calculations,self-review;no CAD assembly or physical qualification.
 
 Sources checked2026-10-14:
 
@@ -48,7 +48,7 @@ Lead3 preserves only the *kinematic* S40/S50 comparison:local26.84/31.07 s,scene
 
 ### Shared end-assembly screen
 
-`python3 experiments/E-283/checks/end_assembly.py` adds a finite
+`python3 experiments/E-283/end_assembly.py` adds a finite
 single-operator/carrier schedule. **Calculated scenarios, not measured production
 rates or CAD/contact proof.** Two constructions keep the resident screw/height
 memory and replace neither the thread nor the drive:
@@ -109,7 +109,7 @@ monotonic carrier benefit and invariant manual work.
 
 ### Automation investment ceiling
 
-`python3 experiments/E-283/checks/automation_budget.py` inverts that
+`python3 experiments/E-283/automation_budget.py` inverts that
 ledger before investing in a feeder. **Necessary calculated bounds, not a
 constructed automated process.** Retain accepted-pair installation, cutting,
 4–12 h general setup and 2–4 h joining-fixture setup. Add an illustrative 60 s of

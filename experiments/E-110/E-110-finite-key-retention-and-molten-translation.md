@@ -12,7 +12,7 @@ optimization as if containment were solved.** Retain it conditionally pending
 a finite drainage/return/seal mechanism, or change to an encapsulated thermal
 lock that acts on a retracting mechanical support. Neither is a machine pass.
 
-Reproduce: `python3 experiments/E-110/checks/keyed_collar.py`;
+Reproduce: `python3 experiments/E-110/keyed_collar.py`;
 `--all` emits all 648 deterministic cases and overlapping rejection reasons.
 No random seed, measured material properties, physical evidence, CAD release,
 or calibrated X1C tolerance model is present. This is generated piecewise

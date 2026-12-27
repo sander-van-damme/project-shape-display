@@ -7,7 +7,7 @@ builds-on: [E-271, E-267, E-270]
 
 **One-square spindle spacing removes E-271's inter-channel transmission conflict without changing the resident screw pairs. It does not preserve the sixteen-output head's local-reveal speed.** Retain a direct spindle as a mechanism/door-change control; do not select a multi-spindle machine or refine its docking hardware from this screen.
 
-Reproduce `python3 experiments/E-272/checks/direct.py --check`; omit the flag for full ledgers/workloads. Evidence: finite envelopes, constructive schedules and catalog-plus-assumption economics; self-reviewed, not physical qualification. No print, purchase, safe RPM or cap decoder is established.
+Reproduce `python3 experiments/E-272/direct.py --check`; omit the flag for full ledgers/workloads. Evidence: finite envelopes, constructive schedules and catalog-plus-assumption economics; self-reviewed, not physical qualification. No print, purchase, safe RPM or cap decoder is established.
 
 ## Changed construction and full-scale obligations
 

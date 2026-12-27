@@ -14,7 +14,7 @@ fabrication or hardware reliability is accepted.
 Input main `2e53a18`. Reproduce with Python 3 + NumPy:
 
 ```
-OPENBLAS_NUM_THREADS=1 python3 experiments/E-185/checks/profiles.py --sweep
+OPENBLAS_NUM_THREADS=1 python3 experiments/E-185/profiles.py --sweep
 ```
 
 Evidence: deterministic profile calculations; self-review only. No contact CAD,

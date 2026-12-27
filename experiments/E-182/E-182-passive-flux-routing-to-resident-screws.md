@@ -13,7 +13,7 @@ magnetic selectors or quantified acceptable disturbance; dynamics remain unsolve
 No machine selection, fabrication or purchase.
 
 Input main `7859d6d`; LAB-297 after E-181. Run standard Python:
-`python3 experiments/E-182/checks/flux.py` (imports E-156; disposable
+`python3 experiments/E-182/flux.py` (imports E-156; disposable
 JSON). Evidence: sourced principles, lumped circuits, exact extrema, uncertainty
 boxes, signed screw calculations and scheduling. Self-review only; no field FEA,
 pole CAD, manufacturing prior, measurement, independent validation or yield.

@@ -18,7 +18,7 @@ Engineering input `6fde094`; reconciled with mission/stage-02 changes in
 `2591458`: representative gameplay is the <30-s target; dense stress is separate;
 a credible $1,000–$1,500 demonstrator can merit research, without meeting the
 final $500 goal. Reproduce:
-`python3 experiments/E-253/checks/screen.py` (stdlib; imports E-251).
+`python3 experiments/E-253/screen.py` (stdlib; imports E-251).
 Evidence: **mechanism hypothesis, analytical section geometry, ideal replay and
 scenario calculations; self-review**. No finite assembly, measured tolerances,
 procurement BOM or physical qualification. Five 10-mm-spaced heights are a

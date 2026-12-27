@@ -13,7 +13,7 @@ Even the two-leaf case owes guided upward feed, return and independent clamping.
 No complete architecture, process capability or fabrication is selected.
 
 Input main `ac50711`; LAB-268. Reproduce with
-`python3 experiments/E-165/checks/probe.py` (standard library;
+`python3 experiments/E-165/probe.py` (standard library;
 JSON is disposable). Evidence: generated finite sections, analytical bounds and
 self-review. Not equilibrium/contact simulation, fabrication CAD, measurements,
 calibrated priors or independent review.

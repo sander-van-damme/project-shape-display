@@ -14,7 +14,7 @@ moving shutters** and needs **560 shared writer channels / $771.20 assumed bough
 allocation / 27.687 s** in the screened schedule. No CAD, latch refinement or print.
 
 Input main `7c812c5`. Reproduce with
-`python experiments/E-233/checks/screen.py` (stdlib, stdout only).
+`python experiments/E-233/screen.py` (stdlib, stdout only).
 Evidence: **architecture hypotheses, finite-envelope calculations, ideal state
 replay and allocation scenarios; self-review**. No prices, calibrated
 process distributions or physical measurements. Non-product inputs are assumptions.

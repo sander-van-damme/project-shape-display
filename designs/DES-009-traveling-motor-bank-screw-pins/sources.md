@@ -40,7 +40,7 @@ De maatfoto uit de gevraagde commit, de huidige [E-301-maatfoto](../../owner-pri
 
 | Bronfamilie | Canonieke ingang / wat hieruit is overgenomen |
 |---|---|
-| E-295 | [Experiment](../../experiments/E-295/E-295-compact-screw-drive-development.md), [compacte geometrie](../../experiments/E-295/checks/research/compact-geometry.md), [latere fysieke passing](../../owner-print-tests/2026-10-15-compact-screw-fit/test.md): 4,4/5,08-mm basis, draad en relief, vijf handcycli |
+| E-295 | [Experiment](../../experiments/E-295/E-295-compact-screw-drive-development.md), [compacte geometrie](../../experiments/E-295/research/compact-geometry.md), [latere fysieke passing](../../owner-print-tests/2026-10-15-compact-screw-fit/test.md): 4,4/5,08-mm basis, draad en relief, vijf handcycli |
 | E-297 en verwante alternatieven | [Experiment](../../experiments/E-297/E-297-two-half-row-column-clutch-print-tests.md); alle zes selector-/koppelingspakketten staan in de [experimentenkaart](experiments.md). Ontwerpstatus en gedeeltelijke negatieve E-298-observaties blijven gescheiden |
 | E-301 | [Experiment](../../experiments/E-301/E-301-pico-w-motorcontroller.md), [leidend fysiek verslag](../../owner-print-tests/2026-10-17-microstepper-screw-pin/pico/resultaten.md), [motorbronketen](../../owner-print-tests/2026-10-17-microstepper-screw-pin/sources.md): huidige elektrische proef en motorpinbewijs |
 | E-302 | [Experiment](../../experiments/E-302/E-302-improved-microstepper-test-frame.md), [mechanische bronnen](../../owner-print-tests/2026-10-18-microstepper-frame-v2/sources.md), [softwarehandleiding](../../owner-print-tests/2026-10-18-microstepper-frame-v2/software/handleiding.md): laatste CAD-/print-/softwarestand zonder nieuwe fysieke claim |

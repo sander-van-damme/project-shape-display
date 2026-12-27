@@ -14,7 +14,7 @@ and released. No such complete mechanism is established here. Do not reopen the
 failed synchronous dog or select a cable machine on these bounds.
 
 Input main `c5f9244`. Reproduce:
-`python3 experiments/E-120/checks/tendon_bounds.py`.
+`python3 experiments/E-120/tendon_bounds.py`.
 Deterministic generated rectangular routing corridors and necessary rotary-service
 budgets, standard library; self-review. No sourced cable properties, prices,
 process priors, finite pulley/lock geometry, CAD or physical measurements.

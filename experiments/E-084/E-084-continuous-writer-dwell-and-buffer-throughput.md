@@ -14,7 +14,7 @@ that to 62.46 m/s² at 0.1820 m/s before turns, transitions and sensing. These a
 kinematic demands, not achieved motion or an accepted mechanism.
 
 Input `16975d8`. Reproduce:
-`python3 experiments/E-084/checks/continuous_writer.py`.
+`python3 experiments/E-084/continuous_writer.py`.
 Initial deterministic analytical screen for ADR-014's successor opportunity;
 no empirical priors, geometry acceptance, manufacturing yield or hardware
 measurement. It introduces timing/contact bounds, not a completed architecture.

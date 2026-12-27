@@ -15,7 +15,7 @@ and cost reference variables, not automatic product gates.
 Evidence: manual annotations, assumed conversion/play sequences, calculations and
 conditional schedules; self-review, no observed play or hardware qualification.
 Input `92aa01c`, owner guidance `e5308d0`. Reproduce historical results with
-`python3 experiments/E-254/checks/analyze.py`. `sample.json` retains
+`python3 experiments/E-254/analyze.py`. `sample.json` retains
 provenance/hashes/crops/polygons; `heightmaps.json` retains four80×80 arrays with
 10-mm digit units. `--write-maps` deliberately refreshes them; stdout is disposable.
 
@@ -88,7 +88,7 @@ supersedes the proposed visual river/physical ravine policy. It does not select
 rubble, bridge construction, depth, neutral height, pitch or actuator. Lowering
 water below retained ground can create banks without minimum-height rest.
 
-Reproduce `python3 experiments/E-254/checks/playable_variants.py`.
+Reproduce `python3 experiments/E-254/playable_variants.py`.
 Optional `--figure /path/terrain-choices.png` requires matplotlib and generates the
 four player-view schematics. Source annotations and historical stored arrays remain
 byte-unchanged. New arrays derive from semantic labels, not additional map samples.

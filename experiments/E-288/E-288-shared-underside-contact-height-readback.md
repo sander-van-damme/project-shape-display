@@ -15,7 +15,7 @@ measured alignment/contact-force evidence, including post-release height.
 
 Evidence: analytic rigid envelopes, quasi-static counterexamples and allocated
 schedule/cost/operations, self-checked by
-`python3 experiments/E-288/checks/E-288.py`. Not CAD/contact simulation,
+`python3 experiments/E-288/E-288.py`. Not CAD/contact simulation,
 sensor specifications, process capability or physical qualification. E-281 stays
 optional and unperformed; no print, purchase, supplier contact or owner question.
 

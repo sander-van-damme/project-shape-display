@@ -14,7 +14,7 @@ selection as a physical principle. An ideal inelastic seat changes the result;
 its restitution, clearance and reset path are now decision-driving inputs.
 
 Input main `e3fb785`. Reproduce with
-`python3 experiments/E-075/checks/pulse_isolation.py`.
+`python3 experiments/E-075/pulse_isolation.py`.
 Source emits the full deterministic population and reproducible open-loop pulse
 witnesses. No random seed, fabrication or external material/field priors. All
 parameter ranges below are labelled hypothetical bounds, not X1C process data.
