@@ -8,8 +8,8 @@ historisch bewijs; er is geen gecorrigeerd printpakket vrijgegeven.
 
 A–D zijn nu benaderend gemeten: K A≈1,5/B≈2,75; L A≈2/B≈3,25;
 beide C≈0,25 en D≈3 mm. Eigenaar bevestigt dat L **meer** dan3 mm is;
-de eerdere tegenspraak is opgelost. Zie [centrale registratie](../../../../08-integrated-designs/DES-009-traveling-motor-bank-screw-pins/motor-variants-limits.md)
-en [machineleesbare metingen](../../metadata/owner-motor-measurements.json).
+de eerdere tegenspraak is opgelost. Zie [centrale registratie](../../../../designs/DES-009-traveling-motor-bank-screw-pins/motor-variants-limits.md)
+en [machineleesbare metingen](../owner-motor-measurements.json).
 Geen nieuwe meting van A–D nodig voor deze nominale herbeoordeling.
 
 Met huisbasis Z2 en huistop Z11,2: K-tanden Z12,7–13,95;
@@ -24,7 +24,7 @@ bij maximale lift K0 en L0,45 mm overlap. Beide halen dan de eerdere voorlopige
 0,6-mm testgrens niet. Het huis/dekconflict moet dus worden opgelost met een
 opnieuw berekende ring-/dek-/koppelingketen; niet door een blinde1-mm verschuiving.
 Reproduceerbare berekening: `scripts/review_axial_measurements.py`, uitvoer
-[axiale meetbeoordeling](../../metadata/axial-measurement-review.json).
+[axiale meetbeoordeling](../axial-measurement-review.json).
 
 **Taakstatus: nog niet afgerond.** Maatbasis en foutdetectie zijn bijgewerkt;
 productie-CAD/STL/3MF nog niet gecorrigeerd. Er resteert geen blokkade door de
@@ -37,8 +37,8 @@ Onderstaande oorspronkelijke tabel en audit blijven als gedateerd bewijs bewaard
 
 ## Maatbasis vóór CAD-wijzigingen
 
-Bronnen: [PM08-2 PDF, p.1](../../../../08-integrated-designs/DES-009-traveling-motor-bank-screw-pins/historical/trial-0/micro-stepper-datasheet.pdf)
-(visueel gelezen, inclusief tekening), [bronvergelijking](../../../../08-integrated-designs/DES-009-traveling-motor-bank-screw-pins/motor-variants-limits.md),
+Bronnen: [PM08-2 PDF, p.1](../../../../designs/DES-009-traveling-motor-bank-screw-pins/historical/trial-0/micro-stepper-datasheet.pdf)
+(visueel gelezen, inclusief tekening), [bronvergelijking](../../../../designs/DES-009-traveling-motor-bank-screw-pins/motor-variants-limits.md),
 eigenaarbericht 20 oktober, [fysieke resultaten](../../resultaten.md), bestaande CAD en scripts.
 PDF is de beste technische referentie, maar geen bewijs van OEM-identiteit.
 Geen maten uit fotoverhoudingen of CADforum afgeleid. Alle waarden in mm.
@@ -68,7 +68,7 @@ Geen maten uit fotoverhoudingen of CADforum afgeleid. Alle waarden in mm.
 Vast framevlak Z0 → motorsteun Z2 → metalen bovenvlak **Z11,2**.
 Vanaf dat bovenvlak: boss-top `11,2+h`, tandonderkant `b=11,2+g0`,
 tandbovenkant `t=11,2+g1`, hoogste as/tandpunt `u=11,2+max(s,g1)`.
-`h,g0,g1,s` zijn onbekend en staan als null in [motor-interface.json](../../metadata/motor-interface.json).
+`h,g0,g1,s` zijn onbekend en staan als null in [motor-interface.json](../motor-interface.json).
 De PDF-uitsteek zou, *indien dezelfde referentie en motor*, een top Z15,15–15,45
 geven. Dit is geen vastgestelde t voor de eigen motor, noch een tandlengte.
 
@@ -109,7 +109,7 @@ in een vrijgegeven nieuwe mechanische uitvoering.
 met nominale Ø8 en aanvullende Ø8,2-envelope. Onbemate flens/boss/PCB/tanden
 worden expliciet als ontbrekend gemeld, nooit als vrijloop-pass. Daardoor is dit
 nog geen volledig OEM-motormodel; het volume dat zeker aanwezig is bewijst al de fout.
-Rapport [motor-interface-review.json](../../metadata/motor-interface-review.json) bevat
+Rapport [motor-interface-review.json](../motor-interface-review.json) bevat
 beide helften afzonderlijk, motor/rotor/ring, oude PCB-envelope, spacers, rotatie
 per graad over360° bij lift0 en0,3, gekoppelde volledige3-mm slag, aanslag en
 ringcontact. Sampling is geen analytisch bewijs tussen standen. Cylindrische

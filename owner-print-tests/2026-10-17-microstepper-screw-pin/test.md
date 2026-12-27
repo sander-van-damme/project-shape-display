@@ -1,6 +1,6 @@
 # Microstappenmotor → één compacte schroefpin
 
-> **Maatcorrectie 20 oktober 2026:** huis circa Ø8 ×9,2 mm, kale as circa Ø0,8 mm; twee benaderend gemeten tandwieluitstekingen. Zie [actuele eigenaarmetingen](../../08-integrated-designs/DES-009-traveling-motor-bank-screw-pins/motor-variants-limits.md). Oude 8,2-mm huishoogte/Ø1,5-mm as en catalogusuitstekingen hieronder zijn historische brongegevens, geen actuele motorafmetingen. Bestaande CAD wordt hiermee niet aangepast of vrijgegeven.
+> **Maatcorrectie 20 oktober 2026:** huis circa Ø8 ×9,2 mm, kale as circa Ø0,8 mm; twee benaderend gemeten tandwieluitstekingen. Zie [actuele eigenaarmetingen](../../designs/DES-009-traveling-motor-bank-screw-pins/motor-variants-limits.md). Oude 8,2-mm huishoogte/Ø1,5-mm as en catalogusuitstekingen hieronder zijn historische brongegevens, geen actuele motorafmetingen. Bestaande CAD wordt hiermee niet aangepast of vrijgegeven.
 
 > **E-301 — aanbevolen voor de beschikbare elektronica:** gebruik de
 > [Pico W-handleiding](pico/handleiding.md), het [nieuwe schema](pico/wiring.svg)
@@ -9,7 +9,7 @@
 > bij **Vref ~0,80 V en S 100**. De succesvolle bedrading had **EN naar GND**,
 > in afwijking van het oorspronkelijke UART-only-schema met zwevende EN.
 > Kracht, snelheid en nauwkeurigheid zijn niet gekwantificeerd.
-> [E-301](../../06-experiments/E-301-pico-w-motorcontroller.md).
+> [E-301](../../experiments/E-301/E-301-pico-w-motorcontroller.md).
 >
 > De onderstaande print-/montagegegevens blijven geldig als bestaande bron.
 > De oudere elektronische instructies/commando-uitleg hieronder beschrijven de
@@ -21,7 +21,7 @@
 **Laatst beoordeeld:** 2026-10-18\
 **Vraag:** kan de bestaande Ø8 × 8,2-mm motor de bewezen compacte schroefpin
 droog, betrouwbaar en met bruikbare snelheid in beide richtingen bewegen?\
-**Bron:** [E-295](../../06-experiments/E-295-compact-screw-drive-development.md),
+**Bron:** [E-295](../../experiments/E-295/E-295-compact-screw-drive-development.md),
 [motorbronnen en driverkeuze](sources.md).
 
 Voor de limiet van drie READY-aanbiedingen zijn de oudere clutch-fit-,

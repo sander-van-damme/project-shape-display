@@ -51,7 +51,7 @@ CAD of ontwikkelwerk toegevoegd. Geef een werkend Bambu-executable/launcherscrip
 en zijn officiële `resources`-map mee:
 
 ```sh
-python tools/curated-experiment-checks/E-299/printing/build_project.py \
+python experiments/E-299/checks/printing/build_project.py \
   --bambu /pad/naar/bambu-studio --resources /pad/naar/resources \
   --scratch /tmp/microstepper-slice \
   --stl owner-print-tests/2026-10-17-microstepper-screw-pin/microstepper-rig.stl \

@@ -16,9 +16,9 @@ blijven bewaard in de before-handedness-fix-archieven; gebruik die niet.
 
 ## Maatbasis en bronnen
 
-[Eigenaarmetingen](../../08-integrated-designs/DES-009-traveling-motor-bank-screw-pins/motor-variants-limits.md),
+[Eigenaarmetingen](../../designs/DES-009-traveling-motor-bank-screw-pins/motor-variants-limits.md),
 [machineleesbare registratie](metadata/owner-motor-measurements.json),
-[PM08-2 PDF p.1](../../08-integrated-designs/DES-009-traveling-motor-bank-screw-pins/historical/trial-0/micro-stepper-datasheet.pdf).
+[PM08-2 PDF p.1](../../designs/DES-009-traveling-motor-bank-screw-pins/historical/trial-0/micro-stepper-datasheet.pdf).
 De PDF-foto en vooraanzichten tonen twee lipjes; hun precieze contour/dikte is
 niet bemaat. PDF visueel gelezen, niet op schaal uitgemeten. OEM-identiteit
 onbewezen. Meetlatwaarden zijn benaderingen; geen verzonnen fabricagetolerantie.

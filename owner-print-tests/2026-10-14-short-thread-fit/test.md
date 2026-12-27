@@ -10,7 +10,7 @@
 
 **Reden:** vijf geprinte schroef/moerparen fysiek met de hand getest; varianten verschillen duidelijk in gevoelde weerstand. De compacte pinarchitectuur is nog niet bewezen.
 
-**Technische bron:** [E-281](https://github.com/sander-van-damme/project-shape-display/blob/main/06-experiments/E-281-short-thread-repeatability-print-test.md), voortbouwend op E-277/E-279.
+**Technische bron:** [E-281](https://github.com/sander-van-damme/project-shape-display/blob/main/experiments/E-281/E-281-short-thread-repeatability-print-test.md), voortbouwend op E-277/E-279.
 
 ## 1. Waarom deze test? — CTO
 

@@ -13,7 +13,7 @@
         8.6
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-297/cad/parts/rotor-tight-print.stl"
+    "source": "experiments/E-297/checks/cad/parts/rotor-tight-print.stl"
   },
   {
     "name": "rotor-tight",
@@ -29,7 +29,7 @@
         8.6
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-297/cad/parts/rotor-tight-print.stl"
+    "source": "experiments/E-297/checks/cad/parts/rotor-tight-print.stl"
   },
   {
     "name": "comb-tight",
@@ -45,7 +45,7 @@
         4.6
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-297/cad/parts/comb-tight-print.stl"
+    "source": "experiments/E-297/checks/cad/parts/comb-tight-print.stl"
   },
   {
     "name": "coupon-shaft",
@@ -61,7 +61,7 @@
         7.1899999999999995
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-297/cad/parts/coupon-shaft-print.stl"
+    "source": "experiments/E-297/checks/cad/parts/coupon-shaft-print.stl"
   },
   {
     "name": "coupon-shaft",
@@ -77,7 +77,7 @@
         7.1899999999999995
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-297/cad/parts/coupon-shaft-print.stl"
+    "source": "experiments/E-297/checks/cad/parts/coupon-shaft-print.stl"
   },
   {
     "name": "rotor-nominal",
@@ -93,7 +93,7 @@
         8.6
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-297/cad/parts/rotor-nominal-print.stl"
+    "source": "experiments/E-297/checks/cad/parts/rotor-nominal-print.stl"
   },
   {
     "name": "rotor-nominal",
@@ -109,7 +109,7 @@
         8.6
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-297/cad/parts/rotor-nominal-print.stl"
+    "source": "experiments/E-297/checks/cad/parts/rotor-nominal-print.stl"
   },
   {
     "name": "comb-nominal",
@@ -125,7 +125,7 @@
         4.6
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-297/cad/parts/comb-nominal-print.stl"
+    "source": "experiments/E-297/checks/cad/parts/comb-nominal-print.stl"
   },
   {
     "name": "coupon-shaft",
@@ -141,7 +141,7 @@
         7.1899999999999995
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-297/cad/parts/coupon-shaft-print.stl"
+    "source": "experiments/E-297/checks/cad/parts/coupon-shaft-print.stl"
   },
   {
     "name": "coupon-shaft",
@@ -157,7 +157,7 @@
         7.1899999999999995
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-297/cad/parts/coupon-shaft-print.stl"
+    "source": "experiments/E-297/checks/cad/parts/coupon-shaft-print.stl"
   },
   {
     "name": "rotor-nominal",
@@ -173,7 +173,7 @@
         8.6
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-297/cad/parts/rotor-nominal-print.stl"
+    "source": "experiments/E-297/checks/cad/parts/rotor-nominal-print.stl"
   },
   {
     "name": "rotor-nominal",
@@ -189,7 +189,7 @@
         8.6
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-297/cad/parts/rotor-nominal-print.stl"
+    "source": "experiments/E-297/checks/cad/parts/rotor-nominal-print.stl"
   },
   {
     "name": "comb-nominal",
@@ -205,7 +205,7 @@
         4.6
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-297/cad/parts/comb-nominal-print.stl"
+    "source": "experiments/E-297/checks/cad/parts/comb-nominal-print.stl"
   },
   {
     "name": "coupon-shaft",
@@ -221,7 +221,7 @@
         7.1899999999999995
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-297/cad/parts/coupon-shaft-print.stl"
+    "source": "experiments/E-297/checks/cad/parts/coupon-shaft-print.stl"
   },
   {
     "name": "coupon-shaft",
@@ -237,7 +237,7 @@
         7.1899999999999995
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-297/cad/parts/coupon-shaft-print.stl"
+    "source": "experiments/E-297/checks/cad/parts/coupon-shaft-print.stl"
   },
   {
     "name": "rotor-loose",
@@ -253,7 +253,7 @@
         8.6
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-297/cad/parts/rotor-loose-print.stl"
+    "source": "experiments/E-297/checks/cad/parts/rotor-loose-print.stl"
   },
   {
     "name": "rotor-loose",
@@ -269,7 +269,7 @@
         8.6
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-297/cad/parts/rotor-loose-print.stl"
+    "source": "experiments/E-297/checks/cad/parts/rotor-loose-print.stl"
   },
   {
     "name": "comb-loose",
@@ -285,7 +285,7 @@
         4.6
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-297/cad/parts/comb-loose-print.stl"
+    "source": "experiments/E-297/checks/cad/parts/comb-loose-print.stl"
   },
   {
     "name": "coupon-shaft",
@@ -301,7 +301,7 @@
         7.1899999999999995
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-297/cad/parts/coupon-shaft-print.stl"
+    "source": "experiments/E-297/checks/cad/parts/coupon-shaft-print.stl"
   },
   {
     "name": "coupon-shaft",
@@ -317,6 +317,6 @@
         7.1899999999999995
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-297/cad/parts/coupon-shaft-print.stl"
+    "source": "experiments/E-297/checks/cad/parts/coupon-shaft-print.stl"
   }
 ]

@@ -1,6 +1,6 @@
 # Motoridentiteit en ontwerpkeuze
 
-> **Maatcorrectie 20 oktober 2026:** huis circa Ø8 ×9,2 mm, kale as circa Ø0,8 mm; twee benaderend gemeten tandwieluitstekingen. Zie [actuele eigenaarmetingen](../../08-integrated-designs/DES-009-traveling-motor-bank-screw-pins/motor-variants-limits.md). Oude 8,2-mm huishoogte/Ø1,5-mm as en catalogusuitstekingen hieronder zijn historische brongegevens, geen actuele motorafmetingen. Bestaande CAD wordt hiermee niet aangepast of vrijgegeven.
+> **Maatcorrectie 20 oktober 2026:** huis circa Ø8 ×9,2 mm, kale as circa Ø0,8 mm; twee benaderend gemeten tandwieluitstekingen. Zie [actuele eigenaarmetingen](../../designs/DES-009-traveling-motor-bank-screw-pins/motor-variants-limits.md). Oude 8,2-mm huishoogte/Ø1,5-mm as en catalogusuitstekingen hieronder zijn historische brongegevens, geen actuele motorafmetingen. Bestaande CAD wordt hiermee niet aangepast of vrijgegeven.
 
 Bronnen gelezen op 17 oktober 2026; geen gemeten motorkoppel of fysieke printclaim.
 
@@ -63,7 +63,7 @@ raadpleeg juist dat PCB-schema. Een TMC2209 heeft een andere chip-ID en wordt
 door deze firmware geweigerd. Verbind uitsluitend de gelabelde aansluitingen.
 
 Softwarebron: [TMCStepper 0.7.3](https://github.com/teemuatlut/TMCStepper/tree/v0.7.3).
-Printbron: [E-295](../../06-experiments/E-295-compact-screw-drive-development.md)
+Printbron: [E-295](../../experiments/E-295/E-295-compact-screw-drive-development.md)
 en de [bestaande compacte passing](../2026-10-15-compact-screw-fit/test.md).
 De drie soepel bevonden nominale exemplaren zijn eigenaarobservaties uit de
 opdracht; nieuw motorkoppel, nieuwe printpassing en belastbaarheid blijven open.

@@ -13,7 +13,7 @@
         13.260000228881836
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/frame-left-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/frame-left-print.stl"
   },
   {
     "name": "frame-right#1",
@@ -29,7 +29,7 @@
         13.260000228881836
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/frame-right-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/frame-right-print.stl"
   },
   {
     "name": "frame-center#1",
@@ -45,7 +45,7 @@
         5.079999923706055
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/frame-center-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/frame-center-print.stl"
   },
   {
     "name": "row-selector#1",
@@ -61,7 +61,7 @@
         4.599999904632568
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/row-selector-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/row-selector-print.stl"
   },
   {
     "name": "row-selector#2",
@@ -77,7 +77,7 @@
         4.599999904632568
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/row-selector-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/row-selector-print.stl"
   },
   {
     "name": "row-selector#3",
@@ -93,7 +93,7 @@
         4.599999904632568
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/row-selector-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/row-selector-print.stl"
   },
   {
     "name": "row-selector#4",
@@ -109,7 +109,7 @@
         4.599999904632568
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/row-selector-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/row-selector-print.stl"
   },
   {
     "name": "point48#1",
@@ -125,7 +125,7 @@
         8.6
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/point48-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/point48-print.stl"
   },
   {
     "name": "point48#2",
@@ -141,7 +141,7 @@
         8.6
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/point48-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/point48-print.stl"
   },
   {
     "name": "point48#3",
@@ -157,7 +157,7 @@
         8.6
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/point48-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/point48-print.stl"
   },
   {
     "name": "point48#4",
@@ -173,7 +173,7 @@
         8.6
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/point48-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/point48-print.stl"
   },
   {
     "name": "point48#5",
@@ -189,7 +189,7 @@
         8.6
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/point48-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/point48-print.stl"
   },
   {
     "name": "point48#6",
@@ -205,7 +205,7 @@
         8.6
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/point48-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/point48-print.stl"
   },
   {
     "name": "point48#7",
@@ -221,7 +221,7 @@
         8.6
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/point48-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/point48-print.stl"
   },
   {
     "name": "point48#8",
@@ -237,7 +237,7 @@
         8.6
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/point48-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/point48-print.stl"
   },
   {
     "name": "input-shaft#1",
@@ -253,7 +253,7 @@
         10.720000267028809
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/input-shaft-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/input-shaft-print.stl"
   },
   {
     "name": "input-shaft#2",
@@ -269,7 +269,7 @@
         10.720000267028809
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/input-shaft-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/input-shaft-print.stl"
   },
   {
     "name": "input-shaft#3",
@@ -285,7 +285,7 @@
         10.720000267028809
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/input-shaft-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/input-shaft-print.stl"
   },
   {
     "name": "input-shaft#4",
@@ -301,7 +301,7 @@
         10.720000267028809
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/input-shaft-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/input-shaft-print.stl"
   },
   {
     "name": "screw#1",
@@ -317,7 +317,7 @@
         26.31999969482422
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/screw-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/screw-print.stl"
   },
   {
     "name": "screw#2",
@@ -333,7 +333,7 @@
         26.31999969482422
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/screw-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/screw-print.stl"
   },
   {
     "name": "screw#3",
@@ -349,7 +349,7 @@
         26.31999969482422
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/screw-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/screw-print.stl"
   },
   {
     "name": "screw#4",
@@ -365,7 +365,7 @@
         26.31999969482422
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/screw-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/screw-print.stl"
   },
   {
     "name": "pin#1",
@@ -381,7 +381,7 @@
         18.0
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/pin-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/pin-print.stl"
   },
   {
     "name": "pin#2",
@@ -397,7 +397,7 @@
         18.0
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/pin-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/pin-print.stl"
   },
   {
     "name": "pin#3",
@@ -413,7 +413,7 @@
         18.0
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/pin-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/pin-print.stl"
   },
   {
     "name": "pin#4",
@@ -429,7 +429,7 @@
         18.0
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/pin-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/pin-print.stl"
   },
   {
     "name": "hand-key#1",
@@ -445,7 +445,7 @@
         10.989999771118164
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/hand-key-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/hand-key-print.stl"
   },
   {
     "name": "stop-spacer#1",
@@ -461,7 +461,7 @@
         2.4000000953674316
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/stop-spacer-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/stop-spacer-print.stl"
   },
   {
     "name": "stop-spacer#2",
@@ -477,7 +477,7 @@
         2.4000000953674316
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/stop-spacer-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/stop-spacer-print.stl"
   },
   {
     "name": "stop-spacer#3",
@@ -493,7 +493,7 @@
         2.4000000953674316
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/stop-spacer-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/stop-spacer-print.stl"
   },
   {
     "name": "stop-spacer#4",
@@ -509,7 +509,7 @@
         2.4000000953674316
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/stop-spacer-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/stop-spacer-print.stl"
   },
   {
     "name": "stop-spacer#5",
@@ -525,7 +525,7 @@
         2.4000000953674316
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/stop-spacer-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/stop-spacer-print.stl"
   },
   {
     "name": "stop-spacer#6",
@@ -541,7 +541,7 @@
         2.4000000953674316
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/stop-spacer-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/stop-spacer-print.stl"
   },
   {
     "name": "stop-spacer#7",
@@ -557,7 +557,7 @@
         2.4000000953674316
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/stop-spacer-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/stop-spacer-print.stl"
   },
   {
     "name": "stop-spacer#8",
@@ -573,7 +573,7 @@
         2.4000000953674316
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/stop-spacer-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/stop-spacer-print.stl"
   },
   {
     "name": "reaction-jig#1",
@@ -589,6 +589,6 @@
         4.39
       ]
     ],
-    "source": "tools/curated-experiment-checks/E-298/cad/parts/reaction-jig-print.stl"
+    "source": "experiments/E-298/checks/cad/parts/reaction-jig-print.stl"
   }
 ]

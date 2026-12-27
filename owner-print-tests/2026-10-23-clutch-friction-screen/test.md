@@ -4,7 +4,7 @@
 **Priority:** none; no deadline or scheduled printing.  
 **Last reviewed:** 2026-10-23.  
 **Reason:** three existing READY offers remain untouched. This is the single optional physical package commissioned for E-303; its deferral is queue management, not a slicer failure.  
-**Technical source:** [E-303 investigation](../../tools/curated-experiment-checks/E-303/engineering-report.md).
+**Technical source:** [E-303 investigation](../../experiments/E-303/checks/engineering-report.md).
 
 ## 1. Why this test?
 

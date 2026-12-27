@@ -54,7 +54,7 @@ C≈0,25 mm en D≈3 mm voor beide. A/B/C gemeten vanaf het metalen
 huisbovenvlak, exclusief boss; D is bossdiameter. A=tandonderkant,
 B=tandbovenkant, C=boss-top. Motoren delen volgens eigenaar een connector.
 
-De centrale [registratie van varianten K/L](../../08-integrated-designs/DES-009-traveling-motor-bank-screw-pins/motor-variants-limits.md#1a-eigen-motorpaar--benaderende-eigenaarmetingen-20-oktober-2026)
+De centrale [registratie van varianten K/L](../../designs/DES-009-traveling-motor-bank-screw-pins/motor-variants-limits.md#1a-eigen-motorpaar--benaderende-eigenaarmetingen-20-oktober-2026)
 legt de bron, meetvlakken en onzekerheid vast. A/B-paren volgen de
 berichtvolgorde. Eigenaar corrigeert “minder” naar **meer**: B≈3,25 mm voor L
 is niet meer tegenstrijdig. Geen verzonnen

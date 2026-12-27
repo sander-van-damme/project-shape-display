@@ -11,7 +11,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.collections import LineCollection
 P=Path(__file__).resolve().parents[1];R=P.parents[1]
-s=importlib.util.spec_from_file_location('v',R/'tools/curated-experiment-checks/E-298/printing/validate-project.py');v=importlib.util.module_from_spec(s);s.loader.exec_module(v)
+s=importlib.util.spec_from_file_location('v',R/'experiments/E-298/checks/printing/validate-project.py');v=importlib.util.module_from_spec(s);s.loader.exec_module(v)
 a=argparse.ArgumentParser();a.add_argument('--project',type=Path,required=True);a.add_argument('--report',type=Path,required=True);a.add_argument('--atlas',type=Path);a=a.parse_args()
 with zipfile.ZipFile(a.project) as z:
  settings=json.loads(z.read('Metadata/project_settings.config'));gcode=z.read('Metadata/plate_1.gcode').decode();bounds,instances,points,triangles=v.project_bounds(z)

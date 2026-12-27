@@ -6,7 +6,7 @@
 
 **Laatst beoordeeld:** 15 november2026.
 
-**Technische bron:** [DES-010](../../08-integrated-designs/DES-010-central-motor-selectable-cone-bank/DES-010-central-motor-selectable-cone-bank.md), expliciete eigenaarsopdracht; DES-009 blijft historische basis.
+**Technische bron:** [DES-010](../../designs/DES-010-central-motor-selectable-cone-bank/DES-010-central-motor-selectable-cone-bank.md), expliciete eigenaarsopdracht; DES-009 blijft historische basis.
 
 **Vraag:** kan één gemeenschappelijke aandrijving twee aangrenzende schroeven onafhankelijk bedienen, volledig loslaten en naar een volgende rij reizen? Daarnaast: kan een zelfgewikkelde, mechanisch vergrendelde selector de benodigde schakelarbeid leveren?
 

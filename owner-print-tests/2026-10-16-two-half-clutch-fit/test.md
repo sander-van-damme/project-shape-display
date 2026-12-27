@@ -4,7 +4,7 @@
 **Prioriteit:** geen — printaanbod geparkeerd voor de gerichte [micro-motorproef](../2026-10-17-microstepper-screw-pin/test.md); geen nieuw resultaat of CAD-wijziging\
 **Laatst beoordeeld:** 2026-10-17\
 **Reden:** complete X1C-3MF opgeslagen, opnieuw geopend en gesliced; kritische paden gecontroleerd. Fysieke passing is nog onbekend.  
-**Technische bron:** [E-297](../../06-experiments/E-297-two-half-row-column-clutch-print-tests.md).
+**Technische bron:** [E-297](../../experiments/E-297/E-297-two-half-row-column-clutch-print-tests.md).
 
 ## 1. Waarom deze test?
 
@@ -16,7 +16,7 @@ Een soepele E-295-schroefdraad bewijst deze nieuwe passing niet. Gebruik geen ta
 
 [**Printproject: clutch-fit.3mf**](clutch-fit.3mf) — één kleine plaat, **20 delen**, ongeveer **44 min 08 s / 1,94 g PLA** volgens Bambu Studio 02.08.02.61. Werkelijke printtijd en massa zijn onbekend. Plaat: 137,60 × 21,00 × 8,60 mm. Open als **project**, behoud de oriëntatie en opgeslagen instellingen; geen CAD of Python compileren.
 
-![Onderdelenkaart Test A](../../tools/curated-experiment-checks/E-297/drawings/plate-a.png)
+![Onderdelenkaart Test A](../../experiments/E-297/checks/drawings/plate-a.png)
 
 | Set / kaartnummers | Twee rotoren | Meenemer | Twee handassen | Radiale DD-/vorkrelief | Totale axiale flensspeling |
 |---|---|---|---|---:|---:|
@@ -35,7 +35,7 @@ De nummers staan in de onderdeelkaart en objectnamen; haal de sets één voor é
 
 **Extra:** handen, pen en vier kleine bakjes/zakjes; een liniaal of aanwezige schuifmaat is optioneel. Niet forceren of functionele profielen nabewerken.
 
-![Flensvangst en raster](../../tools/curated-experiment-checks/E-297/drawings/collar-and-pitch.png)
+![Flensvangst en raster](../../experiments/E-297/checks/drawings/collar-and-pitch.png)
 
 ## 3. Montage en test
 

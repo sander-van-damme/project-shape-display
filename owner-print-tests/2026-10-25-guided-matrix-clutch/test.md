@@ -4,7 +4,7 @@
 
 **Priority:** none. **Reviewed:** 2026-10-25.
 
-**Source:** [E-304](../../06-experiments/E-304-guided-full-length-row-column-clutch.md). DES-009 remains the primary design. No print is scheduled and no purchase is requested.
+**Source:** [E-304](../../experiments/E-304/E-304-guided-full-length-row-column-clutch.md). DES-009 remains the primary design. No print is scheduled and no purchase is requested.
 
 ## 1. Why this test?
 
@@ -27,9 +27,9 @@ Variants are identified by the saved object names and plate map, not tiny unread
 - **Orientation:** row caps and columns roof-down; followers flat back-down so ligaments contact the bed; input rotors cone-tip-down; terrain pins closed-top-down/bore-up; output screws upright cup-up on their supplied scaffold; frame and keeper strips laid on their specified sides; row bases and the 100-mm beam base-down. Threaded cavities have no slicer supports.
 - **Estimated time/material:** 7 h 34 min 27 s /21.60 g PLA, from the saved slice; not physical observations.
 - **Extra items:** ordinary tape for external keeper/cap tabs, fine marker, ruler; optional scale and known small masses. Rods are **not needed** for the 2×2 test. Optional stock for the beam is twoØ2-mm rods about 100 mm long; record material and diameter. Do not buy rods solely because they appear in CAD.
-- **Validation blocker:** the nominal pin bore remains open, but two wall layers have unresolved deposited-path gaps. The file is supplied for review, not as a verified printable pass. See [verification](../../tools/curated-experiment-checks/E-304/verification.md). **Validation:** see `metadata/guided-matrix-clutch-build.json`, `geometry-review.json`, `slicer-review.json` and `reslice-comparison.json`. Printability and mechanism performance remain different evidence levels.
+- **Validation blocker:** the nominal pin bore remains open, but two wall layers have unresolved deposited-path gaps. The file is supplied for review, not as a verified printable pass. See [verification](../../experiments/E-304/checks/verification.md). **Validation:** see `metadata/guided-matrix-clutch-build.json`, `geometry-review.json`, `slicer-review.json` and `reslice-comparison.json`. Printability and mechanism performance remain different evidence levels.
 
-The directory also contains component STLs, parametric CAD in `cad/`, reproducible build/review tools in `scripts/`, metadata and SVG illustrations. Engineering STEP/assembly geometry and calculations live under `tools/curated-experiment-checks/E-304/` in the repository.
+The directory also contains component STLs, parametric CAD in `cad/`, reproducible build/review tools in `scripts/`, metadata and SVG illustrations. Engineering STEP/assembly geometry and calculations live under `experiments/E-304/checks/` in the repository.
 
 ## 3. Assembly and test
 

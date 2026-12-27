@@ -53,4 +53,4 @@ Alle 80 gecontroleerde rotor-neklagen zijn gesloten; alle 160 tand-/laagcombinat
 
 De beperkte proef moet axiale vangst, rotatiefrictie, schuifpassing, laagsterkte, aangrijpen en vrijgeven fysiek toetsen. FDM kan hoeken afronden, brugdaken laten doorhangen en toleranties per exemplaar veranderen. Gebruik de testuitkomst, geen schatting van printerprecisie, om een passing te kiezen.
 
-[Herkomst en hashes](build-provenance.json) · [Reproduceerbare builder en padcontrole](../../tools/curated-experiment-checks/E-297/printing/reproduction.md). Controle is uitgevoerd met de Bambu-CLI, softwaregerenderde Bambu-previews en onafhankelijke inspectie van de echte G-code. Geen interactieve GUI-handcontrole, printerverbinding of fysieke print uitgevoerd.
+[Herkomst en hashes](build-provenance.json) · [Reproduceerbare builder en padcontrole](../../experiments/E-297/checks/printing/reproduction.md). Controle is uitgevoerd met de Bambu-CLI, softwaregerenderde Bambu-previews en onafhankelijke inspectie van de echte G-code. Geen interactieve GUI-handcontrole, printerverbinding of fysieke print uitgevoerd.

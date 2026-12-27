@@ -8,7 +8,7 @@
 **Prioriteit:** geen\
 **Laatst beoordeeld:** 2026-10-15\
 **Reden:** de compacte draadpassing moet eerst soepel en reproduceerbaar blijken; deze uitgewerkte demonstratie is geen tweede actieve printopdracht.\
-**Technische bron:** [E-295](../../06-experiments/E-295-compact-screw-drive-development.md), [CAD-bron](demo.scad), gedeelde [draadbron](../2026-10-15-compact-screw-fit/thread-kernel.scad).
+**Technische bron:** [E-295](../../experiments/E-295/E-295-compact-screw-drive-development.md), [CAD-bron](demo.scad), gedeelde [draadbron](../2026-10-15-compact-screw-fit/thread-kernel.scad).
 
 ## 1. Waarom deze test? — CTO
 

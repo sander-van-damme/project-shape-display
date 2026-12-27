@@ -3,7 +3,7 @@
 **Status:** RETIRED — op 19 oktober 2026 vervangen door [v3](../2026-10-19-microstepper-frame-v3/test.md) na nieuwe eigenaarfeedback over vastlopen, losse motor en verschuivende helften. Historisch printpakket en resultaten behouden.\
 **Prioriteit:** geen; geen automatische printopdracht of deadline.\
 **Laatst beoordeeld:** 19 oktober 2026.\
-**Technische bron:** [E-302](../../06-experiments/E-302-improved-microstepper-test-frame.md).
+**Technische bron:** [E-302](../../experiments/E-302/E-302-improved-microstepper-test-frame.md).
 
 ## 1. Eigenaarfeedback en wijziging
 

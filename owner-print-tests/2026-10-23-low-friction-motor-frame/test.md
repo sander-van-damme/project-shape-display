@@ -4,7 +4,7 @@
 
 **Priority: none (no print job). Reviewed: 23 October 2026.**
 
-Technical basis: [E-302](../../06-experiments/E-302-improved-microstepper-test-frame.md), [current v3](../2026-10-19-microstepper-frame-v3/cad/rig.scad), repository `c06a663`, and the owner's firsthand report received today. This is one finite diagnostic, not another request to test v3 for the first time.
+Technical basis: [E-302](../../experiments/E-302/E-302-improved-microstepper-test-frame.md), [current v3](../2026-10-19-microstepper-frame-v3/cad/rig.scad), repository `c06a663`, and the owner's firsthand report received today. This is one finite diagnostic, not another request to test v3 for the first time.
 
 **Recommendation: isolate guide binding from screw/rotor alignment on the existing assembly before printing replacement halves.** The owner reports a roughly 40–50 mm pin rising about **15 mm**, confirms the **long screw**, and says all print artifacts were removed. Material was also shaved from the rotor base with a knife **after** the unsuccessful tests. The latest CAD audit permits 15 mm nominal travel for a virtual footless 50-mm pin/long-screw pair, but does not reproduce the unknown knife cuts or qualify physical friction. The original v3 package was checked for only 3 mm with its print foot retained. The long guide, changing support and competing axes remain the leading suspects; a foot hard stop or short screw is not the primary explanation of this clarified test.
 
